@@ -7,3 +7,5 @@ Welcome to the Team9Project wiki!
 **Brandon Williams:** Checking in.
 
 **Jimmy Ho:** Here.
+
+**Nic Carroll** Here too.
