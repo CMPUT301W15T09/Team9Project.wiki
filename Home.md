@@ -9,3 +9,5 @@ Welcome to the Team9Project wiki!
 **Jimmy Ho:** Here.
 
 **Nic Carroll** Here too.
+
+**Steven Chang:** Hello friends.
