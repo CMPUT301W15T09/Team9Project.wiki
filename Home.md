@@ -5,3 +5,5 @@ Welcome to the Team9Project wiki!
 **Andrew Zhong:** Reporting for duty.
 
 **Brandon Williams:** Checking in.
+
+**Jimmy Ho:** Here.
