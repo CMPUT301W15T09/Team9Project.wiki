@@ -41,3 +41,17 @@
 2.1 | Placeholder message is displayed indicating that the user should add an expense claim.
 2.2 | User adds an expense claim (Use Case 1.1)
 2.2 | Application returns to step 2.
+
+#### 1.3 View Details for an Expense Claim
+
+**Participating Actors:** Claimant  
+**Goal:** Claimant sees detailed and complete information for an expense claim. This includes starting and ending dates of travel, destination(s) of travel, status, tags, a listing of expense items, and the total currency amounts.  
+**Trigger:** Claimant taps on an expense claim from the expense claims list.  
+**Precondition:** None.  
+**Postcondition:** Detailed information for the expense claim is displayed.  
+**User Stories Referenced:** US01.03.01  
+
+   |    Basic Flow      
+---|---------------------
+1  | Claimant taps on an expense claim from the expense claims list.
+2  | Detailed information for the expense claim is displayed.
