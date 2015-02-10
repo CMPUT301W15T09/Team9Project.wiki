@@ -78,3 +78,19 @@
 2  | Detailed information for the expense claim is displayed.
 3  | User makes changes to the information.
 4  | Application persists the changes.
+
+### 1.5. Delete an Expense Claim
+
+**Participating Actors:** Claimant  
+**Goal:** Claimant can delete an expense claim.  
+**Trigger:** Claimant taps and holds on an expense claim from the list and taps the delete button from the contextual action bar.  
+**Precondition:** None.  
+**Postcondition:** Claim is removed from the list, and does not appear on subsequent launches of the application (i.e. the deletion is persisted)  
+**User Stories Referenced:** US01.05.01  
+
+   |    Basic Flow      
+---|---------------------
+1  | Claimant taps and holds on an expense claim from the list.
+2  | Application shows the contextual action bar.
+3  | User taps on the delete button from the contextual action bar.
+4  | Claim is removed from the list.
