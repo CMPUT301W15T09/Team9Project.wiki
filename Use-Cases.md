@@ -56,7 +56,7 @@
 1  | Claimant taps on an expense claim from the expense claims list.
 2  | Detailed information for the expense claim is displayed.
 
-### 1.4. Edit an Expense Claim
+#### 1.4. Edit an Expense Claim
 
 **Participating Actors:** Claimant  
 **Goal:** Claimant can edit an expense claim, including:
@@ -79,7 +79,7 @@
 3  | User makes changes to the information.
 4  | Application persists the changes.
 
-### 1.5. Delete an Expense Claim
+#### 1.5. Delete an Expense Claim
 
 **Participating Actors:** Claimant  
 **Goal:** Claimant can delete an expense claim.  
