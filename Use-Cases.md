@@ -42,10 +42,10 @@
 2.2 | User adds an expense claim (Use Case 1.1)
 2.2 | Application returns to step 2.
 
-#### 1.3 View Details for an Expense Claim
+#### 1.3. View Details for an Expense Claim
 
 **Participating Actors:** Claimant  
-**Goal:** Claimant sees detailed and complete information for an expense claim. This includes starting and ending dates of travel, destination(s) of travel, status, tags, a listing of expense items, and the total currency amounts.  
+**Goal:** Claimant sees detailed and complete information for an expense claim. This includes starting and ending dates of travel, destination(s) of travel, status, tags, a listing of expense items, total currency amounts, and comments from an approver if the claim was approved or returned.
 **Trigger:** Claimant taps on an expense claim from the expense claims list.  
 **Precondition:** None.  
 **Postcondition:** Detailed information for the expense claim is displayed.  
@@ -55,3 +55,26 @@
 ---|---------------------
 1  | Claimant taps on an expense claim from the expense claims list.
 2  | Detailed information for the expense claim is displayed.
+
+### 1.4. Edit an Expense Claim
+
+**Participating Actors:** Claimant  
+**Goal:** Claimant can edit an expense claim, including:
+
+* Changing the starting/ending travel dates
+* Adding/editing/deleting expense items
+* Adding/editing/deleting tags
+* Adding/editing/deleting destinations
+* Changing the status
+
+**Trigger:** Claimant taps on an expense claim from the expense claims list.  
+**Precondition:** Claim is editable (i.e. the claim is in progress or has been returned)  
+**Postcondition:** Detailed information for the claim is displayed and the user can make changes to that information.  
+**User Stories Referenced:** US01.04.01, US03.02.01, US04.01.01, US04.06.01, US04.07.01, US07.01.01  
+
+   |    Basic Flow      
+---|---------------------
+1  | Claimant taps on an editable expense claim from the expense claims list.
+2  | Detailed information for the expense claim is displayed.
+3  | User makes changes to the information.
+4  | Application persists the changes.
