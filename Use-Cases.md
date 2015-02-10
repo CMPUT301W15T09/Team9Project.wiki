@@ -1,7 +1,6 @@
 ### 1. Expense Claims
 #### 1. Create Expense Claim
 
-**Use Case Name:** CreateExpenseClaim  
 **Participating Actors:** Claimant  
 **Goal:** Claimant creates an expense claim that records their name, starting date of travel, and ending date of travel.  
 **Trigger:** Claimant chooses the "Add Claim" option from the main menu.  
