@@ -101,11 +101,11 @@
 #### 4.1 Create Expense Item
 
 **Participating Actors:** Claimant
-**Goal:** Claimant creates an expense item that records the expense category, a textual description, amount spent, unit of currency, incompleteness indicator, the date that the expense was incurred, and an optional photographic receipt.
+**Goal:** Claimant creates an expense item that records the expense category, a textual description, amount spent, unit of currency, incompleteness indicator, the date that the expense was incurred, and an optional photographic receipt.  
 **Trigger:** Claimant chooses the "Add Item" option from the expense menu.  
-**Precondition:** Claim item already exists.
-**Postcondition:** On success, the claimant is returned to the claim item and the newly created expense item will be created and displayed in the list of expense items.
-**User Stories Referenced:** US04.01.01, US04.02.01, US04.03.01, US06.01.01, US06.04.01 
+**Precondition:** Claim item already exists.  
+**Postcondition:** On success, the claimant is returned to the claim item and the newly created expense item will be created and displayed in the list of expense items.  
+**User Stories Referenced:** US04.01.01, US04.02.01, US04.03.01, US06.01.01, US06.04.01  
 
    |    Basic Flow      
 ---|---------------------
@@ -132,30 +132,30 @@
 #### 4.2. List Expense Items
 
 **Participating Actors:** Claimant  
-**Goal:** Claimant sees a list of expense items for a claim, in order of entry, showing for each expense item: the date the expense was incurred, the category, the textual description, amount spent, unit of currency, whether there is a photographic receipt, and incompleteness indicator.
-**Trigger:** Claimant taps on an expense claim from the expense claims list.
+**Goal:** Claimant sees a list of expense items for a claim, in order of entry, showing for each expense item: the date the expense was incurred, the category, the textual description, amount spent, unit of currency, whether there is a photographic receipt, and incompleteness indicator.  
+**Trigger:** Claimant taps on an expense claim from the expense claims list.  
 **Precondition:** Claimant has added at least one expense item.  
 **Postcondition:** List of expense items is displayed.  
 **User Stories Referenced:** US05.01.01  
 
    |    Basic Flow      
 ---|---------------------
-1  | Claimant taps on an expense claim from the expense claim list.
-2  | Claimant sees a list of expense claims.
+1  | Claimant taps on an expense claim from the expense claim list.  
+2  | Claimant sees a list of expense claims.  
 
     |    Exceptions      
 ----|---------------------
-2   | If claimant has no expense claims
-2.1 | No expense items are listed.
-2.2 | User adds an expense item (Use Case 4.1)
-2.2 | Application returns to step 2.
+2   | If claimant has no expense claims  
+2.1 | No expense items are listed.  
+2.2 | User adds an expense item (Use Case 4.1)  
+2.2 | Application returns to step 2.  
 
 #### 4.3. View Details for an Expense Item
 
 **Participating Actors:** Claimant  
-**Goal:** Claimant sees detailed and complete information for an expense item. This includes starting and ending date the expense was incurred, a category, a textual description, category, incompleteness indicator amount spent, unit of currency, and an optional photographic receipt.
+**Goal:** Claimant sees detailed and complete information for an expense item. This includes starting and ending date the expense was incurred, a category, a textual description, category, incompleteness indicator amount spent, unit of currency, and an optional photographic receipt.  
 **Trigger:** Claimant taps on an expense item from the expense items list.  
-**Precondition:** The expense item exists.
+**Precondition:** The expense item exists.  
 **Postcondition:** Detailed information for the expense item is displayed.  
 **User Stories Referenced:** US04.05.01  
 
@@ -176,7 +176,7 @@
 * Add/Edit/Delete any attached photographic receipt
 
 **Trigger:** Claimant taps on an expense item from the expense items list.  
-**Precondition:** Claim is editable (i.e. the claim is in progress or has been returned) and the expense item exists.
+**Precondition:** Claim is editable (i.e. the claim is in progress or has been returned) and the expense item exists.  
 **Postcondition:** Detailed information for the item is displayed and the user can make changes to that information.  
 **User Stories Referenced:** US01.04.01, US04.01.01, US04.06.01, US04.07.01, US06.01.01, US06.02.01, US06.03.01, US06.04.01, US07.01.01  
 
@@ -198,7 +198,7 @@
 **Participating Actors:** Claimant  
 **Goal:** Claimant can delete an expense item.
 **Trigger:** Claimant taps and holds on an expense item from the list and taps the delete button from the contextual action bar.  
-**Precondition:** Claim is editable (i.e. the claim is in progress or has been returned) and the expense item exists.  
+**Precondition:** Claim is editable (i.e. the claim is in progress or has been returned) and the expense item exists.
 **Postcondition:** Expense is removed from the list, and does not appear on subsequent launches of the application (i.e. the deletion is persisted)  
 **User Stories Referenced:** US01.04.01, US04.07.01  
 
