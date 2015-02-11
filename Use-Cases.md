@@ -196,9 +196,9 @@
 #### 4.5. Delete an Expense Item
 
 **Participating Actors:** Claimant  
-**Goal:** Claimant can delete an expense item.
+**Goal:** Claimant can delete an expense item.  
 **Trigger:** Claimant taps and holds on an expense item from the list and taps the delete button from the contextual action bar.  
-**Precondition:** Claim is editable (i.e. the claim is in progress or has been returned) and the expense item exists.
+**Precondition:** Claim is editable (i.e. the claim is in progress or has been returned) and the expense item exists.  
 **Postcondition:** Expense is removed from the list, and does not appear on subsequent launches of the application (i.e. the deletion is persisted)  
 **User Stories Referenced:** US01.04.01, US04.07.01  
 
