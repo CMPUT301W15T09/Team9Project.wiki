@@ -94,3 +94,117 @@
 2  | Application shows the contextual action bar.
 3  | User taps on the delete button from the contextual action bar.
 4  | Claim is removed from the list.
+
+**note: I started numbering the following use cases according to the user stories, they should be edited later**
+
+### 4. Expense Items
+#### 4.1 Create Expense Item
+
+**Participating Actors:** Claimant
+**Goal:** Claimant creates an expense item that records the expense category, a textual description, amount spent, unit of currency, incompleteness indicator, the date that the expense was incurred, and an optional photographic receipt.
+**Trigger:** Claimant chooses the "Add Item" option from the expense menu.  
+**Precondition:** Claim item already exists.
+**Postcondition:** On success, the claimant is returned to the claim item and the newly created expense item will be created and displayed in the list of expense items.
+**User Stories Referenced:** US04.01.01, US04.02.01, US04.03.01, US06.01.01, US06.04.01 
+
+   |    Basic Flow      
+---|---------------------
+1  | Application displays an **empty** field for the name and description and a date with the **current date already filled** for both.
+2  | Claimant taps the name field and enters the name; the same applies for the description.
+3  | Claimant taps the category spinner and selects a category from the drop-down menu.
+4  | Claimant taps the amount field and enters the cost of the expense, and also selects a unit of currency from the drop-down menu.
+5  | Claimant taps the date field to open the date picker dialog and select a new date, if the date differs from the current date.
+6  | Claimant may optionally check off the incomplete box to indicate that the expense item is incomplete.
+7  | Claimant may optionally tap the photographic receipt field to take a photo of a receipt.
+8  | Claimant taps the Done button to confirm the creation of the expense item.
+9  | Application returns to the claim item summary, which now contains the newly created expense item.
+
+     |    Exceptions
+-----|---------------------
+7a   | If the photo is not successfully taken by the camera app
+7a.1 | Application returns to the expense detail view without saving the photo.
+7b   | If the photo is greater than 65535 bytes in size.
+7b.1 | A visual message is displayed, informing the user that the file is too large and was not saved.
+7b.2 | Application returns to the expense detail view without saving the photo.
+8    | If claimant taps Cancel button instead of Done button
+8.1  | Application returns to claim summary without adding the new expense item.
+
+#### 4.2. List Expense Items
+
+**Participating Actors:** Claimant  
+**Goal:** Claimant sees a list of expense items for a claim, in order of entry, showing for each expense item: the date the expense was incurred, the category, the textual description, amount spent, unit of currency, whether there is a photographic receipt, and incompleteness indicator.
+**Trigger:** Claimant taps on an expense claim from the expense claims list.
+**Precondition:** Claimant has added at least one expense item.  
+**Postcondition:** List of expense items is displayed.  
+**User Stories Referenced:** US05.01.01  
+
+   |    Basic Flow      
+---|---------------------
+1  | Claimant taps on an expense claim from the expense claim list.
+2  | Claimant sees a list of expense claims.
+
+    |    Exceptions      
+----|---------------------
+2   | If claimant has no expense claims
+2.1 | No expense items are listed.
+2.2 | User adds an expense item (Use Case 4.1)
+2.2 | Application returns to step 2.
+
+#### 4.3. View Details for an Expense Item
+
+**Participating Actors:** Claimant  
+**Goal:** Claimant sees detailed and complete information for an expense item. This includes starting and ending date the expense was incurred, a category, a textual description, category, incompleteness indicator amount spent, unit of currency, and an optional photographic receipt.
+**Trigger:** Claimant taps on an expense item from the expense items list.  
+**Precondition:** The expense item exists.
+**Postcondition:** Detailed information for the expense item is displayed.  
+**User Stories Referenced:** US04.05.01  
+
+   |    Basic Flow      
+---|---------------------
+1  | Claimant taps on an expense item from the expense items list.
+2  | Detailed information for the expense item is displayed.
+
+#### 4.4. Edit an Expense Item
+
+**Participating Actors:** Claimant  
+**Goal:** Claimant can edit an expense item, including:
+
+* Changing the name and textual description
+* Changing the expense category
+* Changing the date incurred
+* Changing the amount spent and unit of currency
+* Add/Edit/Delete any attached photographic receipt
+
+**Trigger:** Claimant taps on an expense item from the expense items list.  
+**Precondition:** Claim is editable (i.e. the claim is in progress or has been returned) and the expense item exists.
+**Postcondition:** Detailed information for the item is displayed and the user can make changes to that information.  
+**User Stories Referenced:** US01.04.01, US04.01.01, US04.06.01, US04.07.01, US06.01.01, US06.02.01, US06.03.01, US06.04.01, US07.01.01  
+
+   |    Basic Flow      
+---|---------------------
+1  | Claimant taps on an editable expense item from the expense items list.
+2  | Detailed information for the expense item is displayed.
+3  | User makes changes to the information.
+4  | Application persists the changes.
+
+    |    Exceptions
+----|---------------------
+3   | If the claimant tries to take/change the photographic receipt that is greater than 65535 bytes in size
+3.1 | A visual message is displayed, informing the user that the file is too large and was not saved.
+3.2 | Application returns to the expense detail view without making changes.
+
+#### 4.5. Delete an Expense Item
+
+**Participating Actors:** Claimant  
+**Goal:** Claimant can delete an expense item.
+**Trigger:** Claimant taps and holds on an expense item from the list and taps the delete button from the contextual action bar.  
+**Precondition:** Claim is editable (i.e. the claim is in progress or has been returned) and the expense item exists.  
+**Postcondition:** Expense is removed from the list, and does not appear on subsequent launches of the application (i.e. the deletion is persisted)  
+**User Stories Referenced:** US01.04.01, US04.07.01  
+
+   |    Basic Flow      
+---|---------------------
+1  | Claimant taps and holds on an expense item from the list.
+2  | Application shows the contextual action bar.
+3  | User taps on the delete button from the contextual action bar.
+4  | Expense is removed from the list.
