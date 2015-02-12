@@ -28,8 +28,7 @@ public void testExpenseClaim() {
 
 		claim.addItem(item);
 		assert (claim.getItems().size() == 1);
-		
-                claim.addItem(item2);
+		claim.addItem(item2);
 		assert (claim.getItems().size() == 2);
 		
 	}
