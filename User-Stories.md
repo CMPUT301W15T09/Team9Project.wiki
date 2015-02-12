@@ -19,7 +19,20 @@ More java code here
 As a claimant, I want to make one or more expense items for an expense claim, each of which has a date the expense was incurred, a category, a textual description, amount spent, and unit of currency.
 
 ```java
-More java code here
+public void testExpenseClaim() {
+		// As a claimant, I want to view an expense item and its details.
+		// add an expense and then check to see if its inside the claim list
+		ExpenseClaim claim = new ExpenseClaim(null, null, null, null, null);
+		ExpenseItem item = new ExpenseItem(null, null, null, null, null);
+		ExpenseItem item2 = new ExpenseItem(null, null, null, null, null);
+
+		claim.addItem(item);
+		assert (claim.getItems().size() == 1);
+		
+                claim.addItem(item2);
+		assert (claim.getItems().size() == 2);
+		
+	}
 ```
 
 ##US04.02.01
