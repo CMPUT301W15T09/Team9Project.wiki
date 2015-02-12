@@ -102,102 +102,105 @@
 ### 3. Tags
 #### 3.1. Create alphanumeric tags to an expense claim
 
-**Participating Actors:** Claimant  
-**Goal:** Claimant gives a expense claim one more more alphanumeric tags to be organized in groups
-**Trigger:** Claimant chooses the "Add to group” option from the expense
-**Precondition:** Claimant already has expense claim and  may or may not have a tag name already created and a claim group that they want to add to
-**Postcondition:** On success, the claimant is returned to the main listing of expense claims with the tag added, and tags shown and group shown.
+**Participating Actors:** Claimant    
+**Goal:** Claimant gives a expense claim one more more alphanumeric tags to be organized in groups.    
+**Trigger:** Claimant chooses the "Add to group” option from the expense.    
+**Precondition:** Claimant already has expense claim and  may or may not have a tag name already created and a claim group that they want to add to.    
+**Postcondition:** On success, the claimant is returned to the main listing of expense claims with the tag added, and tags shown and group shown.    
 **User Stories Referenced:** US03.01.01
 
    |    Basic Flow      
----|---------------------
-1  | Application displays **empty** field to add a new group name.
-2  | Claimant taps the field and enters the name of the group.
-3  | Claimant taps OK button to confirm selection of the name.
-4  | Application returns to the view of the expense.
+---|---------------------     
+1  | Application displays **empty** field to add a new group name.    
+2  | Claimant taps the field and enters the name of the group.    
+3  | Claimant taps OK button to confirm selection of the name.    
+4  | Application returns to the view of the expense.     
 
-    |    Exceptions
-----|---------------------
-1   | If claimant wishes to add a new group claimant taps ‘Add to Existing Group’ Button.
-1.1 | Application displays existing groups to select from.
-1.2 | Claimant taps the group to add to.
-1.4 | Application returns to view of the expense.
-3   | Claimant taps Cancel button.
-3.1 | Application to returns to view of the expense.
+    |    Exceptions        
+----|---------------------     
+1   | If claimant wishes to add a new group claimant taps ‘Add to Existing Group’ Button.     
+1.1 | Application displays existing groups to select from.     
+1.2 | Claimant taps the group to add to.     
+1.4 | Application returns to view of the expense.     
+3   | Claimant taps Cancel button.     
+3.1 | Application to returns to view of the expense.     
 
 
 #### 3.2. Managing tags
 
-**Participating Actors:** Claimant  
-**Goal:** Claimant can available list tags, add a tag, rename a tag or delete a tag
-**Trigger:** Claimant chooses the “Manage tags” option from the expense
-**Precondition:** Claimant has tags they want to add, delete or rename
-**Postcondition:** On success, tags are shown on the expense
+**Participating Actors:** Claimant    
+**Goal:** Claimant can available list tags, add a tag, rename a tag or delete a tag.    
+**Trigger:** Claimant chooses the “Manage tags” option from the expense.    
+**Precondition:** Claimant has tags they want to add, delete or rename.    
+**Postcondition:** On success, tags are shown on the expense.    
 **User Stories Referenced:** US03.02.01
 
-**Adding a Tag**
+**Adding a Tag**  
+    
+   |    Basic Flow       
+---|---------------------      
+1  | Claimant chooses “Add a New Tag” Button.      
+2  | Application displays an **empty** field for tag.      
+3  | Claimant taps the tags field and enters the tag name.      
+4  | Claimant taps the OK button to confirm the addition of the tag.      
+5  | Application returns to the view of tags.      
+
+    |    Exceptions      
+----|---------------------      
+4   | If claimant taps Cancel button instead of OK button.     
+4.1 | Application returns to view of expense without adding a tag.     
+
+**Renaming a tag**    
+ 
    |    Basic Flow      
----|---------------------
-1  | Claimant chooses “Add a New Tag” Button.
-2  | Application displays an **empty** field for tag.
-3  | Claimant taps the tags field and enters the tag name.
-4  | Claimant taps the OK button to confirm the addition of the tag. 
-5  | Application returns to the view of tags.
+---|---------------------      
+1  | Claimant chooses “Rename Tag” option on a tag.     
+2  | Application displays the existing field for tag.      
+3  | Claimant taps the tags field and edits the tag name.     
+4  | Claimant taps the OK button to confirm the renaming of the tag.      
+5  | Application returns to the view of tags.     
 
-    |    Exceptions
-----|---------------------
-4   | If claimant taps Cancel button instead of OK button.
-4.1 | Application returns to view of expense without adding a tag.
+    |    Exceptions       
+----|---------------------      
+4   | If claimant taps Cancel button instead of OK button.     
+4.1 | Application returns to view of tags without renaming a tag.      
 
-**Renaming a tag**
-   |    Basic Flow      
----|---------------------
-1  | Claimant chooses “Rename Tag” option on a tag.
-2  | Application displays the existing field for tag.
-3  | Claimant taps the tags field and edits the tag name
-4  | Claimant taps the OK button to confirm the renaming of the tag. 
-5  | Application returns to the view of tags.
+**Deleting a tag**    
+  
+   |    Basic Flow       
+---|---------------------      
+1  | Claimant chooses “Delete tag” option on a tag.       
+2  | Application displays confirmation dialog box to confirm deletion of tag.      
+3  | Claimant taps the OK button to confirm the deletion of the tag.        
+5  | Application returns to the view of tags.      
 
-    |    Exceptions
-----|---------------------
-4   | If claimant taps Cancel button instead of OK button.
-4.1 | Application returns to view of tags without renaming a tag.
-
-**Deleting a tag**
-   |    Basic Flow      
----|---------------------
-1  | Claimant chooses “Delete tag” option on a tag.
-2  | Application displays confirmation dialog box to confirm deletion of tag.
-3  | Claimant taps the OK button to confirm the deletion of the tag. 
-5  | Application returns to the view of tags.
-
-    |    Exceptions
-----|---------------------
-3   | If claimant taps Cancel button instead of OK button.
-3.1 | Application returns to view of tags without deleting a tag.
+    |    Exceptions       
+----|---------------------       
+3   | If claimant taps Cancel button instead of OK button.     
+3.1 | Application returns to view of tags without deleting a tag.     
 
 
 
 #### 3.3. Filter expense claims by tags
 
-**Participating Actors:** Claimant  
-**Goal:** Claimant wants to display different expense claims depending on filter
-**Trigger:** Claimant chooses the “Filter expenses” from the expense menu
-**Precondition:** Claimant already has expenses with tags added and knows what tags they want to filter for
-**Postcondition:** On success, the claimant is returned with the list of expenses with the tags they wanted 
+**Participating Actors:** Claimant    
+**Goal:** Claimant wants to display different expense claims depending on filter.     
+**Trigger:** Claimant chooses the “Filter expenses” from the expense menu.    
+**Precondition:** Claimant already has expenses with tags added and knows what tags they want to filter for.      
+**Postcondition:** On success, the claimant is returned with the list of expenses with the tags they wanted.      
 **User Stories Referenced:** US03.03.01
 
    |    Basic Flow      
----|---------------------
-1  | Application displays **empty** field to filter expenses
-2  | Claimant taps the field and enters the tag wanted.
-3  | Claimant taps OK button to confirm selection.
-4  | Application returns to view of expenses with the selected tag.
+---|---------------------       
+1  | Application displays **empty** field to filter expenses.      
+2  | Claimant taps the field and enters the tag wanted.      
+3  | Claimant taps OK button to confirm selection.     
+4  | Application returns to view of expenses with the selected tag.     
 
-    |    Exceptions
-----|---------------------
-3   | If claimant taps Cancel button instead of OK button.
-3.1 | Application returns to view of expenses without being filtered
+    |    Exceptions      
+----|---------------------      
+3   | If claimant taps Cancel button instead of OK button.     
+3.1 | Application returns to view of expenses without being filtered.     
 
 
 
