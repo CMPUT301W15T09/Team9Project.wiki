@@ -14,6 +14,122 @@ As a claimant, I want an expense claim to record one or more destinations of tra
 More java code here
 ```
 
+
+##US03.01.01
+
+As a claimant, I want to give an expense claim zero or more alphanumeric tags, so that claims can be organized by me into groups.     
+
+```java
+	public void testAddClaimToGroups() {
+		String tag1 = "tag 1";
+		String tag5 = "tag 5";
+		String tag3 = "tag 3";
+		Claim claim = new Claim();
+		Claim claim2 = new Claim();
+		Claim claim3 = new Claim();
+		
+		claim.addTag(tag1);
+		claim2.addTag(tag5);
+		claim3.addTag(tag3);
+		
+		ClaimGroup group = new ClaimGroup();
+		ClaimGroup group2 = new ClaimGroup();
+		
+		
+		assertNull(group.list());
+		assertNull(group2.list());
+		
+		
+		group.add(claim);
+		group.add(claim2);
+
+		List<Claim> check1 = new ArrayList<Claim>();
+		check1.add(claim);
+		check1.add(claim2);
+		assertArrayEquals(check1, group.list);
+		
+		
+		group2.add(claim3);
+		
+		List<Claim> check2 = new ArrayList<Claim>;
+		check2.add(claim3);
+		assertArrayEquals(check2, group2.list);
+	}
+```
+
+##US03.02.01
+
+As a claimant, I want to manage my personal use of tags by listing the available tags, adding a tag, renaming a tag, and deleting a tag.    
+
+```java
+	public void testManipulateTags() {
+		Tags tag = new Tags();
+		
+		assertNull(tags.listTags());
+		
+		
+		tags.addTag(tag1);
+		tags.addTag(tag5);
+		
+		List<String> check = new ArrayList<String>();
+		check.add(tag1);
+		check.add(tag5);
+		assertArrayEquals(check, tags.listTags());
+		
+		
+		tags.renameTag(tag1, tag3);
+		
+		check.set(check.indexOf(tag1), tag5);
+		assertArrayEquals(check,tag.listTags());
+		
+		
+		tags.removeTag(tag3);
+		check.remove(tag3);
+		assertArrayEquals(check, tags.ListTag());
+	}
+```
+
+##US03.03.01
+
+As a claimant, I want to filter the list of expense claims by tags, to show only those claims that have at least one tag matching any of a given set of one or more filter tags.    
+ 
+```java
+	public void testMatchTags() {
+		String tag1 = "tag 1";
+		String tag5 = "tag 5";
+		String tag3 = "tag 3";
+		Claim claim = new Claim();
+		Claim claim2 = new Claim();
+		Claim claim3 = new Claim();
+		
+		claim.addTag(tag1);
+		claim2.addTag(tag5);
+		claim3.addTag(tag3);
+		
+		ClaimGroup group = new ClaimGroup();
+		ClaimGroup group2 = new ClaimGroup();
+				
+
+		ClaimGroup filteredGroup = new ClaimGroup();
+		
+		group.add(claim);
+		group.add(claim2);
+		group2.add(claim3);
+		
+		filteredGroup = group.filter(tag1);
+
+		List<Claim> check = new ArrayList<Claim>();
+		check2.add(claim2);
+		assertArrayEquals(check, group2.list);
+		
+		
+		filteredGroup = group2.filter(tag3);
+
+		assertNull(group2.list); //Null if there's nothing in the group 
+	}
+```
+
+
 ##US04.01.01
 
 As a claimant, I want to make one or more expense items for an expense claim, each of which has a date the expense was incurred, a category, a textual description, amount spent, and unit of currency.
