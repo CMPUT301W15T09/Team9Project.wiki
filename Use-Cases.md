@@ -21,6 +21,10 @@
 4   | If claimant taps Cancel button instead of Done button
 4.1 | Application returns to main expenses list without adding the new expense claim.
 
+```java
+Some java code here
+```
+
 #### 1.2. List Expense Claims
 
 **Participating Actors:** Claimant  
@@ -41,6 +45,10 @@
 2.1 | Placeholder message is displayed indicating that the user should add an expense claim.
 2.2 | User adds an expense claim (Use Case 1.1)
 2.2 | Application returns to step 2.
+
+```java
+Some java code here
+```
 
 #### 1.3. View Details for an Expense Claim
 
