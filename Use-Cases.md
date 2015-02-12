@@ -64,6 +64,10 @@ Some java code here
 1  | Claimant taps on an expense claim from the expense claims list.
 2  | Detailed information for the expense claim is displayed.
 
+```java
+Some java code here
+```
+
 #### 1.4. Edit an Expense Claim
 
 **Participating Actors:** Claimant  
@@ -87,6 +91,10 @@ Some java code here
 3  | User makes changes to the information.
 4  | Application persists the changes.
 
+```java
+Some java code here
+```
+
 #### 1.5. Delete an Expense Claim
 
 **Participating Actors:** Claimant  
@@ -105,7 +113,9 @@ Some java code here
 
 **note: I started numbering the following use cases according to the user stories, they should be edited later**
 
-
+```java
+Some java code here
+```
 
 ### 3. Tags
 #### 3.1. Create alphanumeric tags to an expense claim
@@ -133,6 +143,9 @@ Some java code here
 3   | Claimant taps Cancel button.     
 3.1 | Application to returns to view of the expense.     
 
+```java
+Some java code here
+```
 
 #### 3.2. Managing tags
 
@@ -187,7 +200,9 @@ Some java code here
 3   | If claimant taps Cancel button instead of OK button.     
 3.1 | Application returns to view of tags without deleting a tag.     
 
-
+```java
+Some java code here
+```
 
 #### 3.3. Filter expense claims by tags
 
@@ -210,7 +225,9 @@ Some java code here
 3   | If claimant taps Cancel button instead of OK button.     
 3.1 | Application returns to view of expenses without being filtered.     
 
-
+```java
+Some java code here
+```
 
 ### 4. Expense Items
 #### 4.1 Create Expense Item
@@ -244,6 +261,10 @@ Some java code here
 8    | If claimant taps Cancel button instead of Done button
 8.1  | Application returns to claim summary without adding the new expense item.
 
+```java
+Some java code here
+```
+
 #### 4.2. List Expense Items
 
 **Participating Actors:** Claimant  
@@ -265,6 +286,10 @@ Some java code here
 2.2 | User adds an expense item (Use Case 4.1)  
 2.2 | Application returns to step 2.  
 
+```java
+Some java code here
+```
+
 #### 4.3. View Details for an Expense Item
 
 **Participating Actors:** Claimant  
@@ -278,6 +303,10 @@ Some java code here
 ---|---------------------
 1  | Claimant taps on an expense item from the expense items list.
 2  | Detailed information for the expense item is displayed.
+
+```java
+Some java code here
+```
 
 #### 4.4. Edit an Expense Item
 
@@ -308,6 +337,10 @@ Some java code here
 3.1 | A visual message is displayed, informing the user that the file is too large and was not saved.
 3.2 | Application returns to the expense detail view without making changes.
 
+```java
+Some java code here
+```
+
 #### 4.5. Delete an Expense Item
 
 **Participating Actors:** Claimant  
@@ -323,3 +356,7 @@ Some java code here
 2  | Application shows the contextual action bar.
 3  | User taps on the delete button from the contextual action bar.
 4  | Expense is removed from the list.
+
+```java
+Some java code here
+```
