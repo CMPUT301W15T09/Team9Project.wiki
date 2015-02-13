@@ -262,7 +262,7 @@ Some java code here
 8.1  | Application returns to claim summary without adding the new expense item.
 
 ```java
-Some java code here
+Test 4_1
 ```
 
 #### 4.2. List Expense Items
