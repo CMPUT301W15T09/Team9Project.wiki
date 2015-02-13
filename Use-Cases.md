@@ -670,5 +670,5 @@ When connected with the internet again, have the updated details pushed.
 3   |  System pushes changes once internet conenctivity is established
 
 ```java
-Test 8_1
+Test 6_1
 ```
