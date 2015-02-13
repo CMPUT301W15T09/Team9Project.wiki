@@ -523,7 +523,7 @@ Test 3_7
 4.2b | Application opens to the expense items view without submitting.
 
 ```java
-4_1
+Test 4_1
 ```
 
 #### 4.2. View Approval Details
@@ -547,7 +547,7 @@ Test 3_7
 2.2 | No info present for approver name or comments.
 
 ```Java
-4_2
+Test 4_2
 ```
 
 ### 5. Expense Claims/ Approval
