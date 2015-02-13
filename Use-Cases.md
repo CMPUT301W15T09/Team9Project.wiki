@@ -21,9 +21,7 @@
 4   | If claimant taps Cancel button instead of Done button
 4.1 | Application returns to main expenses list without adding the new expense claim.
 
-```java
-Some java code here
-```
+**NEED TEST REFERENCES HERE**
 
 #### 1.2. List Expense Claims
 
@@ -46,9 +44,7 @@ Some java code here
 2.2 | User adds an expense claim (Use Case 1.1)
 2.2 | Application returns to step 2.
 
-```java
-Some java code here
-```
+**NEED TEST REFERENCES HERE**
 
 #### 1.3. View Details for an Expense Claim
 
@@ -64,9 +60,7 @@ Some java code here
 1  | Claimant taps on an expense claim from the expense claims list.
 2  | Detailed information for the expense claim is displayed.
 
-```java
-Some java code here
-```
+**NEED TEST REFERENCES HERE**
 
 #### 1.4. Edit an Expense Claim
 
@@ -91,9 +85,7 @@ Some java code here
 3  | User makes changes to the information.
 4  | Application persists the changes.
 
-```java
-Some java code here
-```
+**NEED TEST REFERENCES HERE**
 
 #### 1.5. Delete an Expense Claim
 
@@ -111,14 +103,10 @@ Some java code here
 3  | User taps on the delete button from the contextual action bar.
 4  | Claim is removed from the list.
 
-**note: I started numbering the following use cases according to the user stories, they should be edited later**
-
-```java
-Some java code here
-```
+**NEED TEST REFERENCES HERE**
 
 ### 3. Tags
-#### 3.1. Create alphanumeric tags to an expense claim
+#### 3.1. Add Alphanumeric Tags to an Expense Claim
 
 **Participating Actors:** Claimant    
 **Goal:** Claimant gives a expense claim one more more alphanumeric tags to be organized in groups.    
@@ -143,11 +131,9 @@ Some java code here
 3   | Claimant taps Cancel button.     
 3.1 | Application to returns to view of the expense.     
 
-```java
-Some java code here
-```
+**NEED TEST REFERENCES HERE**
 
-#### 3.2.1 Adding a tag
+#### 3.2.1. Adding a Tag
 
 **Participating Actors:** Claimant    
 **Goal:** Claimant can add a tag to expense.      
@@ -169,11 +155,9 @@ Some java code here
 4   | If claimant taps Cancel button instead of OK button.     
 4.1 | Application returns to view of expense without adding a tag.     
 
-```java
-Some java code here
-```
+**NEED TEST REFERENCES HERE**
 
-#### 3.2.2 Renaming a tag
+#### 3.2.2. Renaming a Tag
 
 **Participating Actors:** Claimant    
 **Goal:** Claimant can rename a tag.   
@@ -195,11 +179,9 @@ Some java code here
 4   | If claimant taps Cancel button instead of OK button.     
 4.1 | Application returns to view of tags without renaming a tag.     
 
-```java
-Some java code here
-```
+**NEED TEST REFERENCES HERE**
  
-#### 3.2.3 Deleting a tag
+#### 3.2.3. Deleting a Tag
 
 **Participating Actors:** Claimant    
 **Goal:** Claimant can delete a tag.    
@@ -220,11 +202,9 @@ Some java code here
 3   | If claimant taps Cancel button instead of OK button.     
 3.1 | Application returns to view of tags without deleting a tag.     
 
-```java
-Some java code here
-```
+**NEED TEST REFERENCES HERE**
 
-#### 3.3. Filter expense claims by tags
+#### 3.3. Filter Expense Claims by Tags
 
 **Participating Actors:** Claimant    
 **Goal:** Claimant wants to display different expense claims depending on filter.     
@@ -245,12 +225,10 @@ Some java code here
 3   | If claimant taps Cancel button instead of OK button.     
 3.1 | Application returns to view of expenses without being filtered.     
 
-```java
-Some java code here
-```
+**NEED TEST REFERENCES HERE**
 
 ### 4. Expense Items
-#### 4.1 Create Expense Item
+#### 4.1. Create Expense Item
 
 **Participating Actors:** Claimant
 **Goal:** Claimant creates an expense item that records the expense category, a textual description, amount spent, unit of currency, incompleteness indicator, the date that the expense was incurred, and an optional photographic receipt.  
@@ -381,8 +359,9 @@ Test 4_6
 Test 4_7
 ```
 
-##7 Claim Statuses
-###7.1 Submit Claim 
+### 7. Claim Statuses
+#### 7.1. Submit Claim 
+
 **Participating Actors:** Claimant   
 **Goal:** Claimant submits a claim for approval.  
 **Trigger:** Claimant taps and holds on a claim from the list and taps the submit button from the contextual action bar.  
@@ -406,54 +385,9 @@ Test 4_7
 4.1b | A visual message is displayed, informing the user that expense items are incomplete.
 4.2b | Application opens to the expense items view without submitting.
 
-```java
+**NEED TEST REFERENCES HERE**
 
-public void testSubmit(){
-		ExpenseClaim claim = new ExpenseClaim("Test Claim","Test",new Date(), new Date(), ExpenseClaim.Status.IN_PROGRESS);
-		submitClaim(claim);
-		ExpenseClaimDetailActivity activity = loadClaim(claim);
-		assertEquals("Claim submitted?", activity.findViewById(R.id.tv_status).toString(), ExpenseClaim.Status.SUBMITTED);
-	}
-	public void testSubmitEmpty(){
-		ExpenseClaim claim = new ExpenseClaim();
-		submitClaim(claim);
-		ExpenseClaimDetailActivity activity = loadClaim(claim);
-		assertEquals("Claim not submitted?", activity.findViewById(R.id.tv_status), ExpenseClaim.Status.IN_PROGRESS);
-	}
-	
-	public void testExpenses(){
-		Boolean complete = true;
-		ExpenseClaim claim = new ExpenseClaim("Test Claim","Test",new Date(), new Date(), ExpenseClaim.Status.IN_PROGRESS);
-		List<ExpenseItem> list = claim.getItems();
-		submitClaim(claim);
-		ExpenseClaimDetailActivity activity = loadClaim(claim);
-		for(int x=0;x<list.size();x++){
-			if(!list.get(x).getComplete()){
-				complete = false;
-			}
-		}
-		if(complete){
-			assertEquals("Claim submitted?", activity.findViewById(R.id.tv_status), ExpenseClaim.Status.SUBMITTED);
-		} else {
-			assertEquals("Claim submitted?", activity.findViewById(R.id.tv_status), ExpenseClaim.Status.IN_PROGRESS);
-		}
-	}
-
-private ExpenseClaimDetailActivity loadClaim(ExpenseClaim claim){
-		Intent intent = new Intent();
-		intent.putExtra(ExpenseClaimDetailActivity.EXTRA_EXPENSE_CLAIM, claim);
-		setActivityIntent(intent);
-		return (ExpenseClaimDetailActivity) getActivity();
-		
-	}
-	
-	private void submitClaim(ExpenseClaim claim){
-		assertNotNull(activity.findViewById(com.indragie.cmput301as1.R.id.action_email));
-		((Button) activity.findViewById(com.indragie.cmput301as1.R.id.action_email)).performClick();
-	}
-```
-
-###7.2 View Approval Details
+#### 7.2. View Approval Details
 **Participating Actors:** Claimant  
 **Goal:** View the details returned by the approver from a submitted claim.  
 **Trigger:** Claimant taps and holds on a claim from the list and taps the details button from the contextual action bar.  
@@ -474,29 +408,11 @@ private ExpenseClaimDetailActivity loadClaim(ExpenseClaim claim){
 4.1 | Claim details screen is displayed.
 4.2 | No info present for approver name or comments.
 
-```java
-public void testDetails(){
-		String name = "Joe";
-		String comment = "Try again";
-		ExpenseClaim claim = new ExpenseClaim("Test Claim","Test",new Date(), new Date(), ExpenseClaim.Status.IN_PROGRESS);
-		claim.setApproverName(name); //to be implemented
-		claim.setComment(comment); //to be implemented
-		ExpenseClaimDetailActivity activity = loadClaim(claim);
-		assertEquals("Name complete?", activity.findViewById(R.id.tv_ApproverName), name);
-		assertEquals("Comments complete?", activity.findViewById(R.id.tv_comments), name);
-		
-	}
-	
-	private ExpenseClaimDetailActivity loadClaim(ExpenseClaim claim){
-		Intent intent = new Intent();
-		intent.putExtra(ExpenseClaimDetailActivity.EXTRA_EXPENSE_CLAIM, claim);
-		setActivityIntent(intent);
-		return (ExpenseClaimDetailActivity) getActivity();
-		
-```
+**NEED TEST REFERENCES HERE**
 
-##8 Expense Claims/ Approval
-###8.1 List all submitted expense claims
+### 8. Expense Claims/ Approval
+#### 8.1. List all submitted expense claims
+
 **Use Case Name:** ListSubmittedExpenseClaims.  
 **Participating Actors:** Approver.  
 **Goal:** List all submitted expense claims and their details. Details includes: status, claimant name, starting date of travel, destination(s) of travel, claim status, total currency amounts, approver's name.  
@@ -517,7 +433,10 @@ public void testDetails(){
 ----|---------------------
 4   | No claims have been submitted
 
-###8.2 Sort the viewing order of expense claims
+**NEED TEST REFERENCES HERE**
+
+#### 8.2 Sort the viewing order of expense claims
+
 **Use Case Name:** ChangeExpenseClaimListOrder.  
 **Participating Actors:** Approver.  
 **Goal:** Approver can change the listing order of expense claims by date of travel or order of entry. From there it can be further sorted into more recent or oldest.   
@@ -542,14 +461,16 @@ public void testDetails(){
 ----|---------------------
 4   | Invalid travel dates
 
-###8.3 Edit comments and receipts of expense claims
-**Use Case Name:**	AddToExpenseClaim  
-**Participating Actors:**	Approver  
-**Goal:**	A photographic receipt or comment is added to a expense claim by the approver  
-**Trigger:**	Approver taps the add button.   
-**Precondition:**	The expense claim is not approved yet.    
-**Postcondition:**	A photographic receipt or comment is successfully attached to the expense claim.  
-**User Stories Referenced:**	US08.05.01, US08.07.01  
+**NEED TEST REFERENCES HERE**
+
+#### 8.3 Edit Comments and Receipts of Expense Claims
+**Use Case Name:** AddToExpenseClaim  
+**Participating Actors:** Approver  
+**Goal:** A photographic receipt or comment is added to a expense claim by the approver  
+**Trigger:** Approver taps the add button.   
+**Precondition:** The expense claim is not approved yet.    
+**Postcondition:** A photographic receipt or comment is successfully attached to the expense claim.  
+**User Stories Referenced:** US08.05.01, US08.07.01  
 
     |    Basic Flow
 ----|---------------------
@@ -565,15 +486,17 @@ public void testDetails(){
 6.2  |System opens up a text field for the user
 7.2  |User types their comment confirms their comment
 
+**NEED TEST REFERENCES HERE**
 
-###8.4 Decide the fate of a expense claim  by approving or disapproving it
-**Use Case Name:**	ChangeExpenseClaimStatus  
-**Participating Actors:**	Approver  
-**Goal:**	Change the submitted expense claim status to either approved or unapproved. Afterwards, the approver's name is signed to the expense claim automatically.
-**Trigger:**	Approver selects an expense claim which opens up a menu to approve or not approve    
-**Precondition:**	The expense claim is valid and not already approved.  
-**Postcondition:**	The status of the expense claim changes from submitted to approved or not approved. The approver's name is signed tot he expense claim.  
-**User Stories Referenced:**	US08.07.01, US08.08.01  
+#### 8.4 Decide the fate of a expense claim  by approving or disapproving it
+
+**Use Case Name:** ChangeExpenseClaimStatus  
+**Participating Actors:** Approver  
+**Goal:** Change the submitted expense claim status to either approved or unapproved. Afterwards, the approver's name is signed to the expense claim automatically.
+**Trigger:** Approver selects an expense claim which opens up a menu to approve or not approve    
+**Precondition:** The expense claim is valid and not already approved.  
+**Postcondition:** The status of the expense claim changes from submitted to approved or not approved. The approver's name is signed tot he expense claim.  
+**User Stories Referenced:** US08.07.01, US08.08.01  
 
     |    Basic Flow
 ----|---------------------
@@ -581,18 +504,25 @@ public void testDetails(){
 2   |	User opens a menu to decide approved or not approved
 3   |  System changes the status of the expense claim to the user's choice and signing the current approver's name to the expense claim.
 
-##9 Expense Claims/ Offline
-###9.1 Add/edit expense claims offline. When connected with the internet again, have the updated details pushed.
-**Use Case Name:**	WorkOffline  
-**Participating Actors:**	Claimant  
-**Goal:**	Create and change expense claims while offlile. Push changes once connected to internet  
-**Trigger:**	When connectivity to the internet is available.  
-**Precondition:**	User's device is not connected to the internet. Changes to expense claims are made.  
-**Postcondition:**	Claimant's changes are successfully pushed after connecting to the internet  
-**User Stories Referenced:**	US09.01.01
+**NEED TEST REFERENCES HERE**
+
+### 9. Expense Claims/ Offline
+#### 9.1 Add/Edit Expense Claims Offline
+
+When connected with the internet again, have the updated details pushed.
+
+**Use Case Name:** WorkOffline  
+**Participating Actors:** Claimant  
+**Goal:** Create and change expense claims while offlile. Push changes once connected to internet  
+**Trigger:** When connectivity to the internet is available.  
+**Precondition:** User's device is not connected to the internet. Changes to expense claims are made.  
+**Postcondition:** Claimant's changes are successfully pushed after connecting to the internet  
+**User Stories Referenced:** US09.01.01
 
     |    Basic Flow
 ----|---------------------
 1   |	User adds or makes changes to expense claims while offline
 2   |	System saves changes locally
 3   |  System pushes changes once internet conenctivity is established
+
+**NEED TEST REFERENCES HERE**
