@@ -6,7 +6,7 @@
 
 **Incompleteness Flag:** The Incompleteness Flag is an indicator to the user that an item has been added that needs further work on the specific details of that item.
   
-**Tag:** The tag allows the user to sort his/her claims out based on certain descriptions.
+**Tag:** The tag allows the user to sort out his/her claims based on certain descriptions.
    
 **Email:** The Email is an option to email a claim and all its details to the user's email. This will also change the status of the claim.
    
