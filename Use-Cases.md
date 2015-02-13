@@ -147,20 +147,18 @@ Some java code here
 Some java code here
 ```
 
-#### 3.2. Managing tags
+#### 3.2.1 Adding a tag
 
 **Participating Actors:** Claimant    
-**Goal:** Claimant can available list tags, add a tag, rename a tag or delete a tag.    
-**Trigger:** Claimant chooses the “Manage tags” option from the expense.    
-**Precondition:** Claimant has tags they want to add, delete or rename.    
+**Goal:** Claimant can add a tag to expense.      
+**Trigger:** Claimant chooses the “Manage tags” option from the expense.     
+**Precondition:** Claimant has tags they want to add.       
 **Postcondition:** On success, tags are shown on the expense.    
 **User Stories Referenced:** US03.02.01
-
-**Adding a Tag**  
     
    |    Basic Flow       
 ---|---------------------      
-1  | Claimant chooses “Add a New Tag” Button.      
+1  | Claimant chooses “Add a New Tag” Option.      
 2  | Application displays an **empty** field for tag.      
 3  | Claimant taps the tags field and enters the tag name.      
 4  | Claimant taps the OK button to confirm the addition of the tag.      
@@ -171,8 +169,19 @@ Some java code here
 4   | If claimant taps Cancel button instead of OK button.     
 4.1 | Application returns to view of expense without adding a tag.     
 
-**Renaming a tag**    
- 
+```java
+Some java code here
+```
+
+#### 3.2.2 Renaming a tag
+
+**Participating Actors:** Claimant    
+**Goal:** Claimant can rename a tag.   
+**Trigger:** Claimant chooses the “Manage tags” option from the expense.    
+**Precondition:** Claimant has tags they want to rename.    
+**Postcondition:** On success, tags are shown on the expense.    
+**User Stories Referenced:** US03.02.01    
+
    |    Basic Flow      
 ---|---------------------      
 1  | Claimant chooses “Rename Tag” option on a tag.     
@@ -184,10 +193,20 @@ Some java code here
     |    Exceptions       
 ----|---------------------      
 4   | If claimant taps Cancel button instead of OK button.     
-4.1 | Application returns to view of tags without renaming a tag.      
+4.1 | Application returns to view of tags without renaming a tag.     
 
-**Deleting a tag**    
-  
+```java
+Some java code here
+```
+ 
+#### 3.2.1 Deleting a tag
+
+**Participating Actors:** Claimant    
+**Goal:** Claimant can delete a tag.    
+**Trigger:** Claimant chooses the “Manage tags” option from the expense.    
+**Precondition:** Claimant has a tag they want to delete.       
+**Postcondition:** On success, tags are shown on the expense.    
+**User Stories Referenced:** US03.02.01
    |    Basic Flow       
 ---|---------------------      
 1  | Claimant chooses “Delete tag” option on a tag.       
