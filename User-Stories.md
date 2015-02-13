@@ -23,9 +23,9 @@ public void testAddClaimToGroups() {
     String tag1 = "tag 1";
     String tag5 = "tag 5";
     String tag3 = "tag 3";
-    Claim claim = new Claim();
-    Claim claim2 = new Claim();
-    Claim claim3 = new Claim();
+    Claim claim = new Claim("Some claim", new Date(2015, 01, 20), new Date(2015, 01, 31));
+    Claim claim2 = new Claim("Some other claim", new Date(2015, 01, 20), new Date(2015, 01, 25));
+    Claim claim3 = new Claim("Some claim", new Date(2015, 01, 26), new Date(2015, 01, 31));
     
     claim.addTag(tag1);
     claim2.addTag(tag5);
@@ -97,9 +97,9 @@ public void testMatchTags() {
     String tag1 = "tag 1";
     String tag5 = "tag 5";
     String tag3 = "tag 3";
-    Claim claim = new Claim();
-    Claim claim2 = new Claim();
-    Claim claim3 = new Claim();
+    Claim claim = new Claim("Some claim", new Date(2015, 01, 20), new Date(2015, 01, 31));
+    Claim claim2 = new Claim("Some other claim", new Date(2015, 01, 20), new Date(2015, 01, 25));
+    Claim claim3 = new Claim("Some claim", new Date(2015, 01, 26), new Date(2015, 01, 31));
     
     claim.addTag(tag1);
     claim2.addTag(tag5);
