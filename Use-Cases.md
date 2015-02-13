@@ -519,8 +519,8 @@ public void testDetails(){
 ###8.2 Sort the viewing order of expense claims.
 **Use Case Name:** ChangeExpenseClaimListOrder.  
 **Participating Actors:** Approver.  
-**Goal:** Approver can change the listing order of expense claims by date of travel or order of entry. From there it can be further sorted into more recent or oldest.
-**Trigger:** Approver taps sort button in the list of expense claims. 
+**Goal:** Approver can change the listing order of expense claims by date of travel or order of entry. From there it can be further sorted into more recent or oldest.   
+**Trigger:** Approver taps sort button in the list of expense claims.   
 **Precondition:** Valid dates on existing expense claims.  
 **Postcondition:** The expense claims list changes the order to Approver's choice.  
 **User Stories Refrenced:** US08.02.01, US08.04.01  
@@ -542,15 +542,15 @@ public void testDetails(){
 4   | Invalid travel dates
 
 ###8.3 Edit comments and receipts of expense claims.
-**Use Case Name:**	AddToExpenseClaim
-**Participating Actors:**	Approver
-**Goal:**	A photographic reciept and/or comment is added to a expense claim
-**Trigger:**	The approver taps the add button and chooses to add a photo or comment
-**Precondition:**	The expense claim is not approved yet.
-**Postcondition:**	A photographic reciept and/or comment is successfully attached to the expense claim.
+**Use Case Name:**	AddToExpenseClaim  
+**Participating Actors:**	Approver  
+**Goal:**	A photographic reciept and/or comment is added to a expense claim  
+**Trigger:**	The approver taps the add button and chooses to add a photo or comment  
+**Precondition:**	The expense claim is not approved yet.    
+**Postcondition:**	A photographic reciept and/or comment is successfully attached to the expense claim.  
 **User Stories Refrenced:**	US08.05.01, US08.07.01  
 
-    |    Exceptions
+    |    Basic Flow
 ----|---------------------
 1   |User selects an expense claim from the list
 2   |System opens up the expense claim and its details
@@ -566,15 +566,15 @@ public void testDetails(){
 
 
 ###8.4 Decide the fate of the expense claim  by approving or disapproving it.
-**Use Case Name:**	ChangeExpenseClaimStatus
-**Participating Actors:**	Approver
-**Goal:**	Change the submitted expense claim status to either approved or unapproved
-**Trigger:**	Approver selects an expense claim which opens up a menu to approve or not approve
-**Precondition:**	The expense claim is valid and not already approved.
-**Postcondition:**	The status of the expense claim changes from submitted to approved or not approved.
+**Use Case Name:**	ChangeExpenseClaimStatus  
+**Participating Actors:**	Approver  
+**Goal:**	Change the submitted expense claim status to either approved or unapproved  
+**Trigger:**	Approver selects an expense claim which opens up a menu to approve or not approve  
+**Precondition:**	The expense claim is valid and not already approved.  
+**Postcondition:**	The status of the expense claim changes from submitted to approved or not approved.  
 **User Stories Refrenced:**	US08.07.01, US08.08.01  
 
-    |    Exceptions
+    |    Basic Flow
 ----|---------------------
 1   |	User selects an expense claim
 2   |	User scrolls to the bottom to choose approved or not approved
