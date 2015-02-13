@@ -408,47 +408,52 @@ Some java code here
 4.2 | No info present for approver name or comments.
 
 ##8 Expense Claims/ Approval
-###8.1 List all expense claims submitted for approval
+###8.1 List all expense claims submitted.
 **Use Case Name:** ListSubmittedExpenseClaims.  
 **Participating Actors:** Approver.  
-**Goal:** List all expense claims submitted for approval.  
-**Trigger:** Click button that lists all unapproved expense claims.  
-**Precondition:** There are submitted valid unapproved expense claims.  
-**Postcondition:** On success, Approver sees a list of all unapproved expense claims with all info as well.  
-**User Stories Refrenced: ** US08.01.01  
+**Goal:** List all expense claims submitted and their details. Details includes: status, claimant name, starting date of travel, destination(s) of travel, claim status, total currency amounts, approver's name.  
+**Trigger:** Click button that lists all expense claims.  
+**Precondition:** There are submitted valid expense claims.  
+**Postcondition:** On success, Approver sees a list of all expense claims that contains all information about it as well.  
+**User Stories Refrenced:** US08.01.01,  US08.03.01  
 
    |    Basic Flow      
 ---|---------------------
 1  | User logs in as an approver
-2  |User presses button to go to submitted user expense claims list
-3  |System shows a list of expense claims
-4  |User chooses an expense claim to view all info
-5  |System shows all details of chosen expense claim
+2  | User presses button to go to submitted user expense claims list
+3  | System shows a list of expense claims
+4  | User chooses an expense claim to view all info
+5  | System shows all details of chosen expense claim
 
     |    Exceptions
 ----|---------------------
 4   | No claims have been submitted
 
-###8.2 Change the order of how expense claims are listed based on starting date of travel.
-**Use Case Name:**ChangeListOrderDateOfTravel.  
-**Participating Actors:**Approver.  
-**Goal:**Approver can change the order of how the expense claims listed by start of travel date.  
-**Trigger:**Approver chooses oldest to recent or recent to oldest in sort menu.  
-**Precondition:**Valid starting dates on existing expense claims.  
-**Postcondition:**All expense claims change the order to Approver's choice.  
-**User Stories Refrenced:** US08.02.01  
+###8.2 Sort the viewing order of expense claims.
+**Use Case Name:** ChangeExpenseClaimListOrder.  
+**Participating Actors:** Approver.  
+**Goal:** Approver can change the listing order of expense claims by date of travel or order of entry. From there it can be further sorted into more recent or oldest.
+**Trigger:** Approver taps sort button in the list of expense claims. 
+**Precondition:** Valid dates on existing expense claims.  
+**Postcondition:** The expense claims list changes the order to Approver's choice.  
+**User Stories Refrenced:** US08.02.01, US08.04.01  
 
    |    Basic Flow      
 ---|---------------------
-1  |User opens the list of all expense claims
-2  |User opens the sort menu
-3  |System shows menu asking what to sort
-4  |User chooses starting travel date
-5  |System shows two buttons, recent first and oldest first
-6  |User chooses an option
-7  |System sorts the expense claims based on user's choice
+1  | User opens the list of all expense claims
+2  | User opens the sort menu
+3  | System shows menu asking what to sort
+4  | User chooses by travel dates
+4b | User chooses by entry date
+5  | System shows two buttons, most recent and oldest
+6  | User chooses most recent
+6b | User chooses oldest
+7  | System sorts the expense claims based on user's choice
 
     |    Exceptions
 ----|---------------------
-3   | User chooses the wrong option to sort by
 4   | Invalid travel dates
+
+###8.3 Edit comments and receipts of expense claims.
+
+###8.4 Decide the fate of the expense claim  by approving or disapproving it.
