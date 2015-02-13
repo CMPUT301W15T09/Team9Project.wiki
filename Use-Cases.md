@@ -639,7 +639,7 @@ Test 5_3_1 and test 5_3_2
 **Trigger:** Approver selects an expense claim which opens up a menu to approve or disapproved   
 **Precondition:** The expense claim is valid and not already approved.  
 **Postcondition:** The status of the expense claim changes from submitted to approved or disapproved. The approver's name is signed tot he expense claim.  
-**User Stories Referenced:** US08.07.01, US08.08.01  
+**User Stories Referenced:** US08.07.01, US08.08.01, US07.03.01, US07.04.01  
 
     |    Basic Flow
 ----|---------------------
