@@ -386,6 +386,53 @@ Some java code here
 4.1b | A visual message is displayed, informing the user that expense items are incomplete.
 4.2b | Application opens to the expense items view without submitting.
 
+```java
+
+public void testSubmit(){
+		ExpenseClaim claim = new ExpenseClaim("Test Claim","Test",new Date(), new Date(), ExpenseClaim.Status.IN_PROGRESS);
+		submitClaim(claim);
+		ExpenseClaimDetailActivity activity = loadClaim(claim);
+		assertEquals("Claim submitted?", activity.findViewById(R.id.tv_status).toString(), ExpenseClaim.Status.SUBMITTED);
+	}
+	public void testSubmitEmpty(){
+		ExpenseClaim claim = new ExpenseClaim();
+		submitClaim(claim);
+		ExpenseClaimDetailActivity activity = loadClaim(claim);
+		assertEquals("Claim not submitted?", activity.findViewById(R.id.tv_status), ExpenseClaim.Status.IN_PROGRESS);
+	}
+	
+	public void testExpenses(){
+		Boolean complete = true;
+		ExpenseClaim claim = new ExpenseClaim("Test Claim","Test",new Date(), new Date(), ExpenseClaim.Status.IN_PROGRESS);
+		List<ExpenseItem> list = claim.getItems();
+		submitClaim(claim);
+		ExpenseClaimDetailActivity activity = loadClaim(claim);
+		for(int x=0;x<list.size();x++){
+			if(!list.get(x).getComplete()){
+				complete = false;
+			}
+		}
+		if(complete){
+			assertEquals("Claim submitted?", activity.findViewById(R.id.tv_status), ExpenseClaim.Status.SUBMITTED);
+		} else {
+			assertEquals("Claim submitted?", activity.findViewById(R.id.tv_status), ExpenseClaim.Status.IN_PROGRESS);
+		}
+	}
+
+private ExpenseClaimDetailActivity loadClaim(ExpenseClaim claim){
+		Intent intent = new Intent();
+		intent.putExtra(ExpenseClaimDetailActivity.EXTRA_EXPENSE_CLAIM, claim);
+		setActivityIntent(intent);
+		return (ExpenseClaimDetailActivity) getActivity();
+		
+	}
+	
+	private void submitClaim(ExpenseClaim claim){
+		assertNotNull(activity.findViewById(com.indragie.cmput301as1.R.id.action_email));
+		((Button) activity.findViewById(com.indragie.cmput301as1.R.id.action_email)).performClick();
+	}
+```
+
 ###7.2 View Approval Details
 **Participating Actors:** Claimant  
 **Goal:** View the details returned by the approver from a submitted claim.  
