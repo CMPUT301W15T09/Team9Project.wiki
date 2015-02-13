@@ -499,10 +499,10 @@ public void testDetails(){
 **Use Case Name:** ListSubmittedExpenseClaims.  
 **Participating Actors:** Approver.  
 **Goal:** List all expense claims submitted and their details. Details includes: status, claimant name, starting date of travel, destination(s) of travel, claim status, total currency amounts, approver's name.  
-**Trigger:** Click button that lists all expense claims.  
+**Trigger:** Click button that lists all expense claims.   
 **Precondition:** There are submitted valid expense claims.  
 **Postcondition:** On success, Approver sees a list of all expense claims that contains all information about it as well.  
-**User Stories Refrenced:** US08.01.01,  US08.03.01  
+**User Stories Referenced:** US08.01.01,  US08.03.01  
 
    |    Basic Flow      
 ---|---------------------
@@ -523,7 +523,7 @@ public void testDetails(){
 **Trigger:** Approver taps sort button in the list of expense claims.   
 **Precondition:** Valid dates on existing expense claims.  
 **Postcondition:** The expense claims list changes the order to Approver's choice.  
-**User Stories Refrenced:** US08.02.01, US08.04.01  
+**User Stories Referenced:** US08.02.01, US08.04.01  
 
    |    Basic Flow      
 ---|---------------------
@@ -544,11 +544,11 @@ public void testDetails(){
 ###8.3 Edit comments and receipts of expense claims.
 **Use Case Name:**	AddToExpenseClaim  
 **Participating Actors:**	Approver  
-**Goal:**	A photographic reciept and/or comment is added to a expense claim  
-**Trigger:**	The approver taps the add button and chooses to add a photo or comment  
+**Goal:**	A photographic receipt or comment is added to a expense claim  
+**Trigger:**	The approver taps the add button and chooses to add a photo or comment   
 **Precondition:**	The expense claim is not approved yet.    
-**Postcondition:**	A photographic reciept and/or comment is successfully attached to the expense claim.  
-**User Stories Refrenced:**	US08.05.01, US08.07.01  
+**Postcondition:**	A photographic receipt or comment is successfully attached to the expense claim.  
+**User Stories Referenced:**	US08.05.01, US08.07.01  
 
     |    Basic Flow
 ----|---------------------
@@ -569,15 +569,15 @@ public void testDetails(){
 **Use Case Name:**	ChangeExpenseClaimStatus  
 **Participating Actors:**	Approver  
 **Goal:**	Change the submitted expense claim status to either approved or unapproved. Afterwards, the approver's name is signed to the expense claim automatically.
-**Trigger:**	Approver selects an expense claim which opens up a menu to approve or not approve  
+**Trigger:**	Approver selects an expense claim which opens up a menu to approve or not approve    
 **Precondition:**	The expense claim is valid and not already approved.  
 **Postcondition:**	The status of the expense claim changes from submitted to approved or not approved. The approver's name is signed tot he expense claim.  
-**User Stories Refrenced:**	US08.07.01, US08.08.01  
+**User Stories Referenced:**	US08.07.01, US08.08.01  
 
     |    Basic Flow
 ----|---------------------
 1   |	User selects an expense claim
-2   |	User scrolls to the bottom to choose approved or not approved
+2   |	User opens a menu to decide approved or not approved
 3   |  System changes the status of the expense claim to the user's choice and signing the current approver's name to the expense claim.
 
 ##9 Expense Claims/ Offline
@@ -588,10 +588,10 @@ public void testDetails(){
 **Trigger:**	When connectivity to the internet is available.  
 **Precondition:**	User's device is not connected to the internet. Changes to expense claims are made.  
 **Postcondition:**	Claimant's changes are successfully pushed after connecting to the internet  
-**User Stories Refrenced:**	US09.01.01
+**User Stories Referenced:**	US09.01.01
 
     |    Basic Flow
 ----|---------------------
 1   |	User adds or makes changes to expense claims while offline
-2   |	System saves changes
+2   |	System saves changes locally
 3   |  System pushes changes once internet conenctivity is established
