@@ -495,7 +495,7 @@ public void testDetails(){
 ```
 
 ##8 Expense Claims/ Approval
-###8.1 List all expense submitted expense claims
+###8.1 List all submitted expense claims
 **Use Case Name:** ListSubmittedExpenseClaims.  
 **Participating Actors:** Approver.  
 **Goal:** List all submitted expense claims and their details. Details includes: status, claimant name, starting date of travel, destination(s) of travel, claim status, total currency amounts, approver's name.  
@@ -516,7 +516,7 @@ public void testDetails(){
 ----|---------------------
 4   | No claims have been submitted
 
-###8.2 Sort the viewing order of expense claims.
+###8.2 Sort the viewing order of expense claims
 **Use Case Name:** ChangeExpenseClaimListOrder.  
 **Participating Actors:** Approver.  
 **Goal:** Approver can change the listing order of expense claims by date of travel or order of entry. From there it can be further sorted into more recent or oldest.   
@@ -541,7 +541,7 @@ public void testDetails(){
 ----|---------------------
 4   | Invalid travel dates
 
-###8.3 Edit comments and receipts of expense claims.
+###8.3 Edit comments and receipts of expense claims
 **Use Case Name:**	AddToExpenseClaim  
 **Participating Actors:**	Approver  
 **Goal:**	A photographic receipt or comment is added to a expense claim by the approver  
@@ -565,7 +565,7 @@ public void testDetails(){
 7.2  |User types their comment confirms their comment
 
 
-###8.4 Decide the fate of a expense claim  by approving or disapproving it.
+###8.4 Decide the fate of a expense claim  by approving or disapproving it
 **Use Case Name:**	ChangeExpenseClaimStatus  
 **Participating Actors:**	Approver  
 **Goal:**	Change the submitted expense claim status to either approved or unapproved. Afterwards, the approver's name is signed to the expense claim automatically.
