@@ -1,3 +1,8 @@
-Welcome to the Team9Project wiki!
+## Project Part 2
 
-See the [Use Cases](wiki/Use-Cases) page for a list of use cases.
+* [Use Cases](wiki/Use-Cases)
+* [Mockups](wiki/Mockups)
+* [Storyboards](wiki/Storyboards) [not up yet]
+* [Release Planning](wiki/Release-Planning) [not up yet]
+* [Glossary](wiki/Glossary)
+* [Information Sources](wiki/Information-Sources) [does this need to be separate?]
