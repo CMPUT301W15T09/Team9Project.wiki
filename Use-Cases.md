@@ -562,7 +562,7 @@ public void testDetails(){
 8.1  |System attaches the photo to the expense claim
 5.2  |User chooses comment
 6.2  |System opens up a text field for the user
-7.2  |User types their comment and hits ok to confirm their comment
+7.2  |User types their comment confirms their comment
 
 
 ###8.4 Decide the fate of the expense claim  by approving or disapproving it.
@@ -579,3 +579,19 @@ public void testDetails(){
 1   |	User selects an expense claim
 2   |	User scrolls to the bottom to choose approved or not approved
 3   |  System changes the status of the expense claim to the user's choice
+
+##9 Expense Claims/ Offline
+###9.1 Add/edit expense claims offline. When connected with the internet again, have the updated details pushed.
+**Use Case Name:**	WorkOffline  
+**Participating Actors:**	Claimant  
+**Goal:**	Create and change expense claims while offlile. Push changes once connected to internet  
+**Trigger:**	When connectivity to the internet is available.  
+**Precondition:**	User's device is not connected to the internet. Changes to expense claims are made.  
+**Postcondition:**	Claimant's changes are successfully pushed after connecting to the internet  
+**User Stories Refrenced:**	US09.01.01
+
+    |    Basic Flow
+----|---------------------
+1   |	User adds or makes changes to expense claims while offline
+2   |	System saves changes
+3   |  System pushes changes once internet conenctivity is established
