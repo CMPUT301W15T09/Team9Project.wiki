@@ -507,9 +507,9 @@ public void testDetails(){
    |    Basic Flow      
 ---|---------------------
 1  | User logs in as an approver
-2  | User presses button to go to submitted user expense claims list
+2  | User presses button to go view submitted user expense claims list
 3  | System shows a list of expense claims
-4  | User chooses an expense claim to view all info
+4  | User chooses an expense claim to view
 5  | System shows all details of chosen expense claim
 
     |    Exceptions
@@ -568,17 +568,17 @@ public void testDetails(){
 ###8.4 Decide the fate of the expense claim  by approving or disapproving it.
 **Use Case Name:**	ChangeExpenseClaimStatus  
 **Participating Actors:**	Approver  
-**Goal:**	Change the submitted expense claim status to either approved or unapproved  
+**Goal:**	Change the submitted expense claim status to either approved or unapproved. Afterwards, the approver's name is signed to the expense claim automatically.
 **Trigger:**	Approver selects an expense claim which opens up a menu to approve or not approve  
 **Precondition:**	The expense claim is valid and not already approved.  
-**Postcondition:**	The status of the expense claim changes from submitted to approved or not approved.  
+**Postcondition:**	The status of the expense claim changes from submitted to approved or not approved. The approver's name is signed tot he expense claim.  
 **User Stories Refrenced:**	US08.07.01, US08.08.01  
 
     |    Basic Flow
 ----|---------------------
 1   |	User selects an expense claim
 2   |	User scrolls to the bottom to choose approved or not approved
-3   |  System changes the status of the expense claim to the user's choice
+3   |  System changes the status of the expense claim to the user's choice and signing the current approver's name to the expense claim.
 
 ##9 Expense Claims/ Offline
 ###9.1 Add/edit expense claims offline. When connected with the internet again, have the updated details pushed.
