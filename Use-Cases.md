@@ -46,7 +46,7 @@
 **Trigger:** Claimant chooses the "Add Claim" option from the main menu.  
 **Precondition:** Claimant knows name, starting date of travel, and ending date of travel. The ending date of travel must be equal to or later than than the starting date of travel.  
 **Postcondition:** On success, the claimant is returned to the main listing of expense claims and the newly created expense claim will be displayed in the list.  
-**User Stories Referenced:** US01.01.01
+**User Stories Referenced:** US01.01.01, US01.02.01
 
    |    Basic Flow      
 ---|---------------------
@@ -115,7 +115,7 @@
 **Trigger:** Claimant taps on an expense claim from the expense claims list.  
 **Precondition:** Claim is editable (i.e. the claim is in progress or has been returned)  
 **Postcondition:** Detailed information for the claim is displayed and the user can make changes to that information.  
-**User Stories Referenced:** US01.04.01, US03.02.01, US04.01.01, US04.06.01, US04.07.01, US07.01.01  
+**User Stories Referenced:** US01.04.01, US03.01.01, US04.01.01, US04.06.01, US04.07.01, US07.01.01  
 
    |    Basic Flow      
 ---|---------------------
@@ -307,7 +307,7 @@ This is covered in detail in [Section 3](#3-expense-items).
 **Goal:** Claimant can rename a tag in the list of global tags.   
 **Trigger:** Claimant taps and holds on a tag from the list and taps the rename button from the contextual action bar.  
 **Precondition:** Claimant knows the new name they want for the tag.    
-**Postcondition:** Tag name is updated in the list.
+**Postcondition:** Tag name is updated in the list.  
 **User Stories Referenced:** US03.02.01    
 
    |    Basic Flow      
@@ -368,7 +368,7 @@ This is covered in detail in [Section 3](#3-expense-items).
 #### 3.1. Create Expense Item
 
 **Participating Actors:** Claimant  
-**Goal:** Claimant creates an expense item that records the expense category, a textual description, amount spent, unit of currency, incompleteness indicator, the date that the expense was incurred, and an optional photographic receipt.  
+**Goal:** Claimant creates an expense item that records the expense category, a textual description, amount spent, unit of currency, incompleteness indicator, the date that the expense was incurred, and an optional photographic receipt.    
 **Trigger:** Claimant taps the "Add Expense Item" button from the expense claim detail screen.
 **Precondition:** Expense item already exists.  
 **Postcondition:** On success, the claimant is returned to the expense item and the newly created expense item will be created and displayed in the list of expense items.  
@@ -432,7 +432,7 @@ Test 3_2, Test 3_3, Test 3_4
 **Trigger:** Claimant taps on an expense item from the expense items list in the expense claim detail screen.  
 **Precondition:** The expense item exists.  
 **Postcondition:** Detailed information for the expense item is displayed.  
-**User Stories Referenced:** US04.05.01  
+**User Stories Referenced:** US04.05.01, US06.02.01
 
    |    Basic Flow      
 ---|---------------------
@@ -457,7 +457,7 @@ Test 3_5, Test 4_1
 **Trigger:** Claimant taps on an expense item from the expense items list in the expense claim detail screen.  
 **Precondition:** Claim is editable (i.e. the claim is in progress or has been returned) and the expense item exists.  
 **Postcondition:** Detailed information for the item is displayed and the user can make changes to that information.  
-**User Stories Referenced:** US01.04.01, US04.01.01, US04.06.01, US04.07.01, US06.01.01, US06.02.01, US06.03.01, US06.04.01, US07.01.01  
+**User Stories Referenced:** US01.04.01, US04.01.01, US04.06.01, US04.07.01, US06.01.01, US06.03.01, US06.04.01, US07.01.01  
 
    |    Basic Flow      
 ---|---------------------
