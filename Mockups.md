@@ -1,6 +1,9 @@
 ## 1. Expense Claims List
 
-<p align="center"><img src="https://raw.githubusercontent.com/CMPUT301W15T09/Team9Project/master/doc/mockups/claims_list.png" /></p>
+<p align="center">
+<img src="https://raw.githubusercontent.com/CMPUT301W15T09/Team9Project/master/doc/mockups/claims_list_1.png" />
+<img src="https://raw.githubusercontent.com/CMPUT301W15T09/Team9Project/master/doc/mockups/claims_list_2.png" />
+</p>
 
 ## 2. Add Expense Claim
 
