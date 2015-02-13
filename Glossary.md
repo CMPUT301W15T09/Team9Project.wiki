@@ -4,7 +4,7 @@
 
 **Category:** an identifier used to classify the type of expense; consisting of air fare, ground transport, vehicle rental, private automobile, fuel, parking, registration, accommodation, meal, or supplies.
 
-**Claimant:** a User who may use the application to record travel expenses. Possible tasks include:
+**Claimant:** a User who may use the application to record travel expenses. Tasks include:
 * add/edit/delete a travel claim (see Claim)
 * add/edit/delete expense items for that claim (See Expense)
 * set the status of the claim
@@ -12,13 +12,13 @@
 
 **Claim Description:** additional textual description about an expense claim.  
 
-**Claim Name:** used to identify the claim in the list of expense claims.  
+**Claimant Name:** used to identify the claimant that wrote the expense claim.  
 
-**Currency:** the currency type of money used; options include CAD, USD, EUR, GBP, CHF, JPY, or CNY.  
+**Currency:** the currency of money used; options include CAD, USD, EUR, GBP, CHF, JPY, or CNY.  
 
 **Destination:** the location(s) of the expense claim; one or more destinations may be recorded.
 
-**Expense Claim:** contains details such as the claim name, the description of the claim, the list of items recorded in the claim, the status of the claim, and the start and end dates of the claim.
+**Expense Claim:** contains details such as the claimant name, the description of the claim, the list of items recorded in the claim, the status of the claim, and the start and end dates of the claim.
 
 **Expense Description:** additional textual description of an expense item.  
 
@@ -38,4 +38,4 @@
 
 **Tag:** allows the Claimant to filter out his/her claims based on tag groupings. 
     
-**User:** A user is a person who can use the application. The user is able to , , , edit the items, , im, link a receipt to an item and flag an incomplete item. Or they can be an approver which will check details of the claim and be able to change the status to approved. 
+**User:** the application user, either an Approver or Claimant. (see respective terms for more information)
