@@ -428,3 +428,27 @@ Some java code here
     |    Exceptions
 ----|---------------------
 4   | No claims have been submitted
+
+###8.2 Change the order of how expense claims are listed based on starting date of travel.
+**Use Case Name: **	ChangeListOrderDateOfTravel
+**Participating Actors: **	Approver
+**Goal: **	Approver can change the order of how the expense claims listed by start of travel date 
+**Trigger: **	Approver chooses oldest to recent or recent to oldest in sort menu
+**Precondition: **	Valid starting dates on existing expense claims
+**Postcondition: **	All expense claims change the order to Approver's choice
+**User Stories Refrenced: ** US08.02.01
+
+   |    Basic Flow      
+---|---------------------
+1  |User opens the list of all expense claims
+2  |User opens the sort menu
+3  |System shows menu asking what to sort
+4  |User chooses starting travel date
+5  |System shows two buttons, recent first and oldest first
+6  |User chooses an option
+7  |System sorts the expense claims based on user's choice
+
+    |    Exceptions
+----|---------------------
+3   | User chooses the wrong option to sort by
+4   | Invalid travel dates
