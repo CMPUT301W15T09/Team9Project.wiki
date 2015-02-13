@@ -522,7 +522,9 @@ Test 3_7
 4.1b | A visual message is displayed, informing the user that expense items are incomplete.
 4.2b | Application opens to the expense items view without submitting.
 
-**NEED TEST REFERENCES HERE**
+```java
+4_1
+```
 
 #### 4.2. View Approval Details
 
@@ -544,7 +546,9 @@ Test 3_7
 2.1 | Claim details screen is displayed.
 2.2 | No info present for approver name or comments.
 
-**NEED TEST REFERENCES HERE**
+```Java
+4_2
+```
 
 ### 5. Expense Claims/ Approval
 #### 5.1. List All Submitted Expense Claims
