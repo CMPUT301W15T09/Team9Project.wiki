@@ -1,3 +1,5 @@
+**NOTE**: The use cases below are numbered separately from the user stories because there isn't a 1:1 correspondence between use cases and user stories (some use cases encompass multiple user stories). 
+
 ### 1. Expense Claims
 #### 1.1. Create Expense Claim
 
@@ -105,8 +107,8 @@
 
 **NEED TEST REFERENCES HERE**
 
-### 3. Tags
-#### 3.1. Add Alphanumeric Tags to an Expense Claim
+### 2. Tags
+#### 2.1. Add Alphanumeric Tags to an Expense Claim
 
 **Participating Actors:** Claimant    
 **Goal:** Claimant gives a expense claim one more more alphanumeric tags to be organized in groups.    
@@ -133,7 +135,8 @@
 
 **NEED TEST REFERENCES HERE**
 
-#### 3.2.1. Adding a Tag
+#### 2.2. Managing Tags
+##### 2.2.1. Adding a Tag
 
 **Participating Actors:** Claimant    
 **Goal:** Claimant can add a tag to expense.      
@@ -157,7 +160,7 @@
 
 **NEED TEST REFERENCES HERE**
 
-#### 3.2.2. Renaming a Tag
+##### 2.2.2. Renaming a Tag
 
 **Participating Actors:** Claimant    
 **Goal:** Claimant can rename a tag.   
@@ -181,7 +184,7 @@
 
 **NEED TEST REFERENCES HERE**
  
-#### 3.2.3. Deleting a Tag
+##### 2.2.3. Deleting a Tag
 
 **Participating Actors:** Claimant    
 **Goal:** Claimant can delete a tag.    
@@ -204,7 +207,7 @@
 
 **NEED TEST REFERENCES HERE**
 
-#### 3.3. Filter Expense Claims by Tags
+#### 2.3. Filter Expense Claims by Tags
 
 **Participating Actors:** Claimant    
 **Goal:** Claimant wants to display different expense claims depending on filter.     
@@ -227,8 +230,8 @@
 
 **NEED TEST REFERENCES HERE**
 
-### 4. Expense Items
-#### 4.1. Create Expense Item
+### 3. Expense Items
+#### 3.1. Create Expense Item
 
 **Participating Actors:** Claimant  
 **Goal:** Claimant creates an expense item that records the expense category, a textual description, amount spent, unit of currency, incompleteness indicator, the date that the expense was incurred, and an optional photographic receipt.  
@@ -263,7 +266,7 @@
 Test 4_1
 ```
 
-#### 4.2. List Expense Items
+#### 3.2. List Expense Items
 
 **Participating Actors:** Claimant  
 **Goal:** Claimant sees a list of expense items for a claim, in order of entry, showing for each expense item: the date the expense was incurred, the category, the textual description, amount spent, unit of currency, whether there is a photographic receipt, and incompleteness indicator.  
@@ -288,7 +291,7 @@ Test 4_1
 Test 4_2, Test 4_3, Test 4_4
 ```
 
-#### 4.3. View Details for an Expense Item
+#### 3.3. View Details for an Expense Item
 
 **Participating Actors:** Claimant  
 **Goal:** Claimant sees detailed and complete information for an expense item. This includes starting and ending date the expense was incurred, a category, a textual description, category, incompleteness indicator amount spent, unit of currency, and an optional photographic receipt.  
@@ -306,7 +309,7 @@ Test 4_2, Test 4_3, Test 4_4
 Test 4_5, Test 5_1
 ```
 
-#### 4.4. Edit an Expense Item
+#### 3.4. Edit an Expense Item
 
 **Participating Actors:** Claimant  
 **Goal:** Claimant can edit an expense item, including:
@@ -339,7 +342,7 @@ Test 4_5, Test 5_1
 Test 4_6
 ```
 
-#### 4.5. Delete an Expense Item
+#### 3.5. Delete an Expense Item
 
 **Participating Actors:** Claimant  
 **Goal:** Claimant can delete an expense item.  
@@ -359,8 +362,8 @@ Test 4_6
 Test 4_7
 ```
 
-### 7. Claim Statuses
-#### 7.1. Submit Claim 
+### 4. Claim Statuses
+#### 4.1. Submit Claim 
 
 **Participating Actors:** Claimant   
 **Goal:** Claimant submits a claim for approval.  
@@ -387,7 +390,8 @@ Test 4_7
 
 **NEED TEST REFERENCES HERE**
 
-#### 7.2. View Approval Details
+#### 4.2. View Approval Details
+
 **Participating Actors:** Claimant  
 **Goal:** View the details returned by the approver from a submitted claim.  
 **Trigger:** Claimant taps and holds on a claim from the list and taps the details button from the contextual action bar.  
@@ -410,8 +414,8 @@ Test 4_7
 
 **NEED TEST REFERENCES HERE**
 
-### 8. Expense Claims/ Approval
-#### 8.1. List all submitted expense claims
+### 5. Expense Claims/ Approval
+#### 5.1. List all submitted expense claims
 
 **Use Case Name:** ListSubmittedExpenseClaims.  
 **Participating Actors:** Approver.  
@@ -437,7 +441,7 @@ Test 4_7
 Test 8_1
 ```
 
-#### 8.2 Sort the viewing order of expense claims
+#### 5.2 Sort the viewing order of expense claims
 
 **Use Case Name:** ChangeExpenseClaimListOrder.  
 **Participating Actors:** Approver.  
@@ -467,7 +471,7 @@ Test 8_1
 Test 8_2
 ```
 
-#### 8.3 Edit Comments and Receipts of Expense Claims
+#### 5.3 Edit Comments and Receipts of Expense Claims
 **Use Case Name:** AddToExpenseClaim  
 **Participating Actors:** Approver  
 **Goal:** A photographic receipt or comment is added to a expense claim by the approver  
@@ -492,7 +496,7 @@ Test 8_2
 
 **NEED TEST REFERENCES HERE**
 
-#### 8.4 Decide the fate of a expense claim  by approving or disapproving it
+#### 5.4 Decide the fate of a expense claim  by approving or disapproving it
 
 **Use Case Name:** ChangeExpenseClaimStatus  
 **Participating Actors:** Approver  
@@ -510,8 +514,8 @@ Test 8_2
 
 **NEED TEST REFERENCES HERE**
 
-### 9. Expense Claims/ Offline
-#### 9.1 Add/Edit Expense Claims Offline
+### 6. Expense Claims/ Offline
+#### 6.1 Add/Edit Expense Claims Offline
 
 When connected with the internet again, have the updated details pushed.
 
