@@ -656,7 +656,7 @@ Test 5_4_1 and test 5_4_2
 **Participating Actors:** Approver	  
 **Goal:**	Prevent an approver from returning or approving their own expense claims  
 **Trigger:**	Approver attempts to approve their own expense claim they made as a claimant  
-**Precondition:**	The approver has an existing expense claim made by them  
+**Precondition:**	The approver has submitted an existing expense claim made by them and it has not been approved yet  
 **Postcondition:**	The approver is declined the permission to approve their own claim  
 **User Stories Refrenced:**	US08.09.01  
 
