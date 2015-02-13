@@ -531,10 +531,10 @@ public void testDetails(){
 2  | User opens the sort menu
 3  | System shows menu asking what to sort
 4  | User chooses by travel dates
-4b | User chooses by entry date
+4.1 | User chooses by entry date
 5  | System shows two buttons, most recent and oldest
 6  | User chooses most recent
-6b | User chooses oldest
+6.1 | User chooses oldest
 7  | System sorts the expense claims based on user's choice
 
     |    Exceptions
@@ -542,5 +542,40 @@ public void testDetails(){
 4   | Invalid travel dates
 
 ###8.3 Edit comments and receipts of expense claims.
+**Use Case Name:**	AddToExpenseClaim
+**Participating Actors:**	Approver
+**Goal:**	A photographic reciept and/or comment is added to a expense claim
+**Trigger:**	The approver taps the add button and chooses to add a photo or comment
+**Precondition:**	The expense claim is not approved yet.
+**Postcondition:**	A photographic reciept and/or comment is successfully attached to the expense claim.
+**User Stories Refrenced:**	US08.05.01, US08.07.01  
+
+    |    Exceptions
+----|---------------------
+1   |User selects an expense claim from the list
+2   |System opens up the expense claim and its details
+3   |User taps add button
+4   |System spawns a menu with two buttons saying "photo reciept" and "comment"
+5.1  |User chooses photo reciept
+6.1  |System opens photo stream library
+7.1  |User chooses picture and confirms
+8.1  |System attaches the photo to the expense claim
+5.2  |User chooses comment
+6.2  |System opens up a text field for the user
+7.2  |User types their comment and hits ok to confirm their comment
+
 
 ###8.4 Decide the fate of the expense claim  by approving or disapproving it.
+**Use Case Name:**	ChangeExpenseClaimStatus
+**Participating Actors:**	Approver
+**Goal:**	Change the submitted expense claim status to either approved or unapproved
+**Trigger:**	Approver selects an expense claim which opens up a menu to approve or not approve
+**Precondition:**	The expense claim is valid and not already approved.
+**Postcondition:**	The status of the expense claim changes from submitted to approved or not approved.
+**User Stories Refrenced:**	US08.07.01, US08.08.01  
+
+    |    Exceptions
+----|---------------------
+1   |	User selects an expense claim
+2   |	User scrolls to the bottom to choose approved or not approved
+3   |  System changes the status of the expense claim to the user's choice
