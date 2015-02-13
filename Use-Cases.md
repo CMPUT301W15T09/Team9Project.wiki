@@ -299,7 +299,9 @@ This is covered in detail in [Section 3](#3-expense-items).
 4.1 | Application alerts the user that the tag name they enter already exists.
 4.2 | Return to step 3.  
 
-**NEED TEST REFERENCES HERE**
+```java
+Test 2_2
+```
 
 #### 2.3. Renaming a Tag
 
@@ -326,7 +328,9 @@ This is covered in detail in [Section 3](#3-expense-items).
 6.1 | Application alerts the user that the tag name they enter already exists.
 6.2 | Return to step 5.  
 
-**NEED TEST REFERENCES HERE**
+```java
+Test 2_2
+```
  
 #### 2.4. Deleting a Tag
 
@@ -344,7 +348,9 @@ This is covered in detail in [Section 3](#3-expense-items).
 3  | User taps on the delete button from the contextual action bar.
 4  | Tag is removed from the list.
 
-**NEED TEST REFERENCES HERE**
+```java
+Test 2_2
+```
 
 #### 2.5. Filter Expense Claims by Tags
 
@@ -362,7 +368,9 @@ This is covered in detail in [Section 3](#3-expense-items).
 3  | Claimant taps Done button to confirm the filtering options. 
 4  | Application returns to expense claims list filtered by the chosen tags.  
 
-**NEED TEST REFERENCES HERE**
+```java
+Test 2_3
+```
 
 ### 3. Expense Items
 #### 3.1. Create Expense Item
