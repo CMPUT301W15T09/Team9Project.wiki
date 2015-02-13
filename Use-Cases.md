@@ -199,7 +199,7 @@ Some java code here
 Some java code here
 ```
  
-#### 3.2.1 Deleting a tag
+#### 3.2.3 Deleting a tag
 
 **Participating Actors:** Claimant    
 **Goal:** Claimant can delete a tag.    
@@ -207,8 +207,9 @@ Some java code here
 **Precondition:** Claimant has a tag they want to delete.       
 **Postcondition:** On success, tags are shown on the expense.    
 **User Stories Referenced:** US03.02.01
+
    |    Basic Flow       
----|---------------------      
+---|---------------------        
 1  | Claimant chooses “Delete tag” option on a tag.       
 2  | Application displays confirmation dialog box to confirm deletion of tag.      
 3  | Claimant taps the OK button to confirm the deletion of the tag.        
