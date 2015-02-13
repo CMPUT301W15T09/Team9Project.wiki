@@ -363,12 +363,12 @@ Some java code here
 
 ##7 Claim Statuses
 ###7.1 Submit Claim 
-**Participating Actors:** Claimant 
-**Goal:** Claimant submits a claim for approval.
+**Participating Actors:** Claimant   
+**Goal:** Claimant submits a claim for approval.  
 **Trigger:** Claimant taps and holds on a claim from the list and taps the submit button from the contextual action bar.  
-**Precondition:** Claim is complete.
-**Postcondition:** On success, the claim is sent for approval and claim is denoted as submitted.
-User Stories Referenced: US07.01.01, US07.02.01
+**Precondition:** Claim is complete.  
+**Postcondition:** On success, the claim is sent for approval and claim is denoted as submitted.  
+User Stories Referenced: US07.01.01, US07.02.01  
 
    |    Basic Flow      
 ---|---------------------
