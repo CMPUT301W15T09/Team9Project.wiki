@@ -652,7 +652,7 @@ Test 5_4_1 and test 5_4_2
 ```
 
 #### 5.5 Prevent Users from Approving their Own Expense Claims
-**Use Case Name:**	UserTypeCheck  
+**Use Case Name:**	ReturnApprove 
 **Participating Actors:** Approver	  
 **Goal:**	Prevent an approver from returning or approving their own expense claims  
 **Trigger:**	Approver attempts to approve their own expense claim they made as a claimant  
