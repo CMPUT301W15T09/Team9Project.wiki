@@ -388,10 +388,10 @@ User Stories Referenced: US07.01.01, US07.02.01
 
 ###7.2 View Approval Details
 **Participating Actors:** Claimant  
-**Goal:** View the details returned by the approver from a submitted claim.
+**Goal:** View the details returned by the approver from a submitted claim.  
 **Trigger:** Claimant taps and holds on a claim from the list and taps the details button from the contextual action bar.  
 **Precondition:** Claim has been returned from submission.  
-**Postcondition:** On success, the details view of claim is shown with completed fields for approver name and any comments by the approver
+**Postcondition:** On success, the details view of claim is shown with completed fields for approver name and any comments by the approver  
 User Stories Referenced: US07.05.01, US01.03.01 
 
    |    Basic Flow      
