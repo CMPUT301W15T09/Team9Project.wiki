@@ -406,3 +406,25 @@ Some java code here
 4   | Claim has not been returned from approver yet.
 4.1 | Claim details screen is displayed.
 4.2 | No info present for approver name or comments.
+
+##8 Expense Claims/ Approval
+###8.1 List all expense claims submitted for approval
+**Use Case Name:** ListSubmittedExpenseClaims
+**Participating Actors:** Approver
+**Goal:** List all expense claims submitted for approval
+**Trigger:** Click button that lists all unapproved expense claims
+**Precondition:** There are submitted valid unapproved expense claims
+**Postcondition:** On success, Approver sees a list of all unapproved expense claims with all info as well
+**User Stories Refrenced: ** US08.01.01
+
+   |    Basic Flow      
+---|---------------------
+1  | User logs in as an approver
+2  |User presses button to go to submitted user expense claims list
+3  |System shows a list of expense claims
+4  |User chooses an expense claim to view all info
+5  |System shows all details of chosen expense claim
+
+    |    Exceptions
+----|---------------------
+4   | No claims have been submitted
