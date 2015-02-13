@@ -667,6 +667,10 @@ Test 5_4_1 and test 5_4_2
 3   |User attempts to approve their own expense claim
 4   |System rejects the users action and displays a box saying “You cannot approve your own claims”
 
+```java
+Test 5_5
+```
+
 
 ### 6. Expense Claims/ Offline
 #### 6.1 Add/Edit Expense Claims Offline
