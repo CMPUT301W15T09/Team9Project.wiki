@@ -409,13 +409,13 @@ Some java code here
 
 ##8 Expense Claims/ Approval
 ###8.1 List all expense claims submitted for approval
-**Use Case Name:** ListSubmittedExpenseClaims.
-**Participating Actors:** Approver.
-**Goal:** List all expense claims submitted for approval.
-**Trigger:** Click button that lists all unapproved expense claims.
-**Precondition:** There are submitted valid unapproved expense claims.
-**Postcondition:** On success, Approver sees a list of all unapproved expense claims with all info as well.
-**User Stories Refrenced: ** US08.01.01
+**Use Case Name:** ListSubmittedExpenseClaims.  
+**Participating Actors:** Approver.  
+**Goal:** List all expense claims submitted for approval.  
+**Trigger:** Click button that lists all unapproved expense claims.  
+**Precondition:** There are submitted valid unapproved expense claims.  
+**Postcondition:** On success, Approver sees a list of all unapproved expense claims with all info as well.  
+**User Stories Refrenced: ** US08.01.01  
 
    |    Basic Flow      
 ---|---------------------
@@ -430,13 +430,13 @@ Some java code here
 4   | No claims have been submitted
 
 ###8.2 Change the order of how expense claims are listed based on starting date of travel.
-**Use Case Name:**ChangeListOrderDateOfTravel.
-**Participating Actors:**Approver.
-**Goal:**Approver can change the order of how the expense claims listed by start of travel date.
-**Trigger:**Approver chooses oldest to recent or recent to oldest in sort menu.
-**Precondition:**Valid starting dates on existing expense claims.
-**Postcondition:**All expense claims change the order to Approver's choice.
-**User Stories Refrenced:** US08.02.01
+**Use Case Name:**ChangeListOrderDateOfTravel.  
+**Participating Actors:**Approver.  
+**Goal:**Approver can change the order of how the expense claims listed by start of travel date.  
+**Trigger:**Approver chooses oldest to recent or recent to oldest in sort menu.  
+**Precondition:**Valid starting dates on existing expense claims.  
+**Postcondition:**All expense claims change the order to Approver's choice.  
+**User Stories Refrenced:** US08.02.01  
 
    |    Basic Flow      
 ---|---------------------
