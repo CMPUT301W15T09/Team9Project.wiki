@@ -2,6 +2,44 @@
 
 ### Table of Contents
 
+- [Table of Contents](#table-of-contents)
+- [1. Expense Claims](#1-expense-claims)
+  - [1.1. Create Expense Claim](#11-create-expense-claim)
+  - [1.2. List Expense Claims](#12-list-expense-claims)
+  - [1.3. View Details for an Expense Claim](#13-view-details-for-an-expense-claim)
+  - [1.4. Edit an Expense Claim](#14-edit-an-expense-claim)
+    - [1.4.1. Change Travel Dates](#141-change-travel-dates)
+    - [1.4.2. Add/Edit/Delete Expense Items](#142-addeditdelete-expense-items)
+    - [1.4.3. Add Tags](#143-add-tags)
+    - [1.4.4. Delete Tags](#144-delete-tags)
+    - [1.4.5. Add Destinations](#145-add-destinations)
+    - [1.4.6. Delete Destinations](#146-delete-destinations)
+  - [1.5. Delete an Expense Claim](#15-delete-an-expense-claim)
+- [2. Tags](#2-tags)
+  - [2.1. Listing Tags](#21-listing-tags)
+  - [2.2. Adding a Tag](#22-adding-a-tag)
+  - [2.3. Renaming a Tag](#23-renaming-a-tag)
+  - [2.4. Deleting a Tag](#24-deleting-a-tag)
+  - [2.5. Filter Expense Claims by Tags](#25-filter-expense-claims-by-tags)
+- [3. Expense Items](#3-expense-items)
+  - [3.1. Create Expense Item](#31-create-expense-item)
+  - [3.2. List Expense Items](#32-list-expense-items)
+  - [3.3. View Details for an Expense Item](#33-view-details-for-an-expense-item)
+  - [3.4. Edit an Expense Item](#34-edit-an-expense-item)
+  - [3.5. Delete an Expense Item](#35-delete-an-expense-item)
+- [4. Claim Statuses](#4-claim-statuses)
+  - [4.1. Submit Claim](#41-submit-claim)
+  - [4.2. View Approval Details](#42-view-approval-details)
+- [5. Expense Claims/ Approval](#5-expense-claims-approval)
+  - [5.1. List All Submitted Expense Claims](#51-list-all-submitted-expense-claims)
+  - [5.2 Sort the Viewing Order of Expense Claims](#52-sort-the-viewing-order-of-expense-claims)
+  - [5.3 Edit Comments and Receipts of Expense Claims](#53-edit-comments-and-receipts-of-expense-claims)
+  - [5.4 Approve or Disapprove an Expense Claim](#54-approve-or-disapprove-an-expense-claim)
+- [6. Expense Claims/ Offline](#6-expense-claims-offline)
+  - [6.1 Add/Edit Expense Claims Offline](#61-addedit-expense-claims-offline)
+
+### Table of Contents
+
 - [1. Expense Claims](#1-expense-claims)
   - [1.1. Create Expense Claim](#11-create-expense-claim)
   - [1.2. List Expense Claims](#12-list-expense-claims)
@@ -103,9 +141,8 @@
 
 * Changing the starting/ending travel dates
 * Adding/editing/deleting expense items
-* Adding/editing/deleting tags
-* Adding/editing/deleting destinations
-* Changing the status
+* Adding/deleting tags
+* Adding/deleting destinations
 
 **Trigger:** Claimant taps on an expense claim from the expense claims list.  
 **Precondition:** Claim is editable (i.e. the claim is in progress or has been returned)  
@@ -118,6 +155,115 @@
 2  | Detailed information for the expense claim is displayed.
 3  | User makes changes to the information.
 4  | Application persists the changes.
+
+##### 1.4.1. Change Travel Dates
+
+**Participating Actors:** Claimant  
+**Goal:** Claimant can change the starting/ending travel dates of an expense claim.  
+**Trigger:** Claimant taps on a date field.  
+**Precondition:** Claim is editable (i.e. the claim is in progress or has been returned)  
+**Postcondition:** Date field is updated with the new date.    
+**User Stories Referenced:** US04.06.01  
+
+   |    Basic Flow      
+---|---------------------
+1  | Claimant taps on a date field.
+2  | The date picker dialog opens.
+3  | Claimant selects a new date from the date picker.
+4  | Claimant taps the "Done" button.
+5  | Date picker dialog closes, and the date is updated in the date field.
+
+**NEED TEST REFERENCES HERE**
+
+##### 1.4.2. Add/Edit/Delete Expense Items
+
+This is covered in detail in [Section 3](#3-expense-items).
+
+##### 1.4.3. Add Tags
+
+**Participating Actors:** Claimant  
+**Goal:** Claimant can add tags to an expense claim.    
+**Trigger:** Claimant taps on the "Add Tag" button.  
+**Precondition:** Claim is editable (i.e. the claim is in progress or has been returned)  
+**Postcondition:** New tag is added to the list of tags for the expense claim.      
+**User Stories Referenced:** US04.06.01, US03.01.01  
+
+   |    Basic Flow      
+---|---------------------
+1  | Claimant taps on the "Add Tag" button.
+2  | Toast dialog opens containing a text field for the claimant to enter the tag name.
+3  | Claimant enters a tag name.
+4  | Claimant taps the "Done" button.
+5  | Toast dialog closes, and the tag is added to the list of tags for the expense claim.
+
+    |    Exceptions      
+----|---------------------
+4   | If the expense claim has already been tagged with the specified tag name
+4.1 | Application alerts the user that the tag name they enter already exists.
+4.2 | Return to step 3.
+
+**NEED TEST REFERENCES HERE**
+
+##### 1.4.4. Delete Tags 
+
+**Participating Actors:** Claimant  
+**Goal:** Claimant can delete a tag assigned to an expense claim.  
+**Trigger:** Claimant taps and holds on a tag from the list and taps the delete button from the contextual action bar.  
+**Precondition:** None.  
+**Postcondition:** Tag is removed from the list, and does not appear on subsequent launches of the application (i.e. the deletion is persisted)  
+**User Stories Referenced:** US04.06.01
+
+   |    Basic Flow      
+---|---------------------
+1  | Claimant taps and holds on a tag from the list.
+2  | Application shows the contextual action bar.
+3  | User taps on the delete button from the contextual action bar.
+4  | Tag is removed from the list.
+
+**NEED TEST REFERENCES HERE**
+
+##### 1.4.5. Add Destinations
+
+**Participating Actors:** Claimant  
+**Goal:** Claimant can adddestinations to an expense claim.    
+**Trigger:** Claimant taps on the "Add Destination" button.  
+**Precondition:** Claim is editable (i.e. the claim is in progress or has been returned)  
+**Postcondition:** New destination is added to the list of tags for the expense claim.      
+**User Stories Referenced:** US04.06.01
+
+**NEED TEST REFERENCES HERE**
+
+   |    Basic Flow      
+---|---------------------
+1  | Claimant taps on the "Add Destination" button.
+2  | Toast dialog opens containing a text field for the claimant to enter the destination name.
+3  | Claimant enters a destination name.
+4  | Claimant taps the "Done" button.
+5  | Toast dialog closes, and the destination is added to the list of destinations for the expense claim.
+
+    |    Exceptions      
+----|---------------------
+4   | If the expense claim already has a destination with the specified name
+4.1 | Application alerts the user that the destination name they entered already exists.
+4.2 | Return to step 3.
+
+**NEED TEST REFERENCES HERE**
+
+##### 1.4.6. Delete Destinations
+
+**Participating Actors:** Claimant  
+**Goal:** Claimant can delete a destination from an expense claim.  
+**Trigger:** Claimant taps and holds on a destination from the list and taps the delete button from the contextual action bar.  
+**Precondition:** None.  
+**Postcondition:** Destination is removed from the list, and does not appear on subsequent launches of the application (i.e. the deletion is persisted)  
+**User Stories Referenced:** US04.06.01
+
+   |    Basic Flow      
+---|---------------------
+1  | Claimant taps and holds on a destination from the list.
+2  | Application shows the contextual action bar.
+3  | User taps on the delete button from the contextual action bar.
+4  | Destination is removed from the list.
 
 **NEED TEST REFERENCES HERE**
 
@@ -140,125 +286,113 @@
 **NEED TEST REFERENCES HERE**
 
 ### 2. Tags
-#### 2.1. Add Alphanumeric Tags to an Expense Claim
+
+#### 2.1. Listing Tags
 
 **Participating Actors:** Claimant    
-**Goal:** Claimant gives a expense claim one more more alphanumeric tags to be organized in groups.    
-**Trigger:** Claimant chooses the "Add to group” option from the expense.    
-**Precondition:** Claimant already has expense claim and  may or may not have a tag name already created and a claim group that they want to add to.    
-**Postcondition:** On success, the claimant is returned to the main listing of expense claims with the tag added, and tags shown and group shown.    
-**User Stories Referenced:** US03.01.01
-
-   |    Basic Flow      
----|---------------------     
-1  | Application displays **empty** field to add a new group name.    
-2  | Claimant taps the field and enters the name of the group.    
-3  | Claimant taps OK button to confirm selection of the name.    
-4  | Application returns to the view of the expense.     
-
-    |    Exceptions        
-----|---------------------     
-1   | If claimant wishes to add a new group claimant taps ‘Add to Existing Group’ Button.     
-1.1 | Application displays existing groups to select from.     
-1.2 | Claimant taps the group to add to.     
-1.4 | Application returns to view of the expense.     
-3   | Claimant taps Cancel button.     
-3.1 | Application to returns to view of the expense.     
-
-**NEED TEST REFERENCES HERE**
-
-#### 2.2. Managing Tags
-##### 2.2.1. Adding a Tag
-
-**Participating Actors:** Claimant    
-**Goal:** Claimant can add a tag to expense.      
-**Trigger:** Claimant chooses the “Manage tags” option from the expense.     
-**Precondition:** Claimant has tags they want to add.       
-**Postcondition:** On success, tags are shown on the expense.    
+**Goal:** Claimant sees a list of global tags used by expense claims.  
+**Trigger:** Claimant chooses the “Manage Tags” option from the expense claim list options menu.        
+**Precondition:** None.       
+**Postcondition:** Application shows a list of global tags.  
 **User Stories Referenced:** US03.02.01
     
-   |    Basic Flow       
----|---------------------      
-1  | Claimant chooses “Add a New Tag” Option.      
-2  | Application displays an **empty** field for tag.      
-3  | Claimant taps the tags field and enters the tag name.      
-4  | Claimant taps the OK button to confirm the addition of the tag.      
-5  | Application returns to the view of tags.      
+   |    Basic Flow      
+---|---------------------
+1  | Claimant chooses the “Manage Tags” option from the expense claim list options menu.
+2  | Claimant sees a list of tags.
 
     |    Exceptions      
-----|---------------------      
-4   | If claimant taps Cancel button instead of OK button.     
-4.1 | Application returns to view of expense without adding a tag.     
+----|---------------------
+2   | If claimant has no tags.
+2.1 | Placeholder message is displayed indicating that the user should add a tag.
+2.2 | User adds a tag (Use Case 2.2)
+2.2 | Application returns to step 2.
+
+#### 2.2. Adding a Tag
+
+**Participating Actors:** Claimant    
+**Goal:** Claimant can add a tag to the global list of tags.    
+**Trigger:** Claimant taps "Add Tag" button in the list of global tags.       
+**Precondition:** Claimant knows the tag they want to add.       
+**Postcondition:** On success, the newly added tag is displayed in the list.  
+**User Stories Referenced:** US03.02.01
+    
+   |    Basic Flow      
+---|---------------------
+1  | Claimant taps on the "Add Tag" button from the "Manage Tags" screen.
+2  | Toast dialog opens containing a text field for the claimant to enter the tag name.
+3  | Claimant enters a tag name.
+4  | Claimant taps the "Done" button.
+5  | Toast dialog closes, and the tag is added to the list of tags for the expense claim.
+
+    |    Exceptions      
+----|---------------------
+4   | If the specified tag name already exists
+4.1 | Application alerts the user that the tag name they enter already exists.
+4.2 | Return to step 3.  
 
 **NEED TEST REFERENCES HERE**
 
-##### 2.2.2. Renaming a Tag
+#### 2.3. Renaming a Tag
 
 **Participating Actors:** Claimant    
-**Goal:** Claimant can rename a tag.   
-**Trigger:** Claimant chooses the “Manage tags” option from the expense.    
-**Precondition:** Claimant has tags they want to rename.    
-**Postcondition:** On success, tags are shown on the expense.    
+**Goal:** Claimant can rename a tag in the list of global tags.   
+**Trigger:** Claimant taps and holds on a tag from the list and taps the rename button from the contextual action bar.  
+**Precondition:** Claimant knows the new name they want for the tag.    
+**Postcondition:** Tag name is updated in the list.
 **User Stories Referenced:** US03.02.01    
 
    |    Basic Flow      
----|---------------------      
-1  | Claimant chooses “Rename Tag” option on a tag.     
-2  | Application displays the existing field for tag.      
-3  | Claimant taps the tags field and edits the tag name.     
-4  | Claimant taps the OK button to confirm the renaming of the tag.      
-5  | Application returns to the view of tags.     
+---|---------------------
+1  | Claimant taps and holds on a tag from the list.
+2  | Application shows the contextual action bar.
+3  | User taps on the rename button from the contextual action bar.
+4  | Toast dialog opens containing a text field for the claimant to enter the tag name. The field is already filled with the existing tag name.
+5  | Claimant enters a tag name.
+6  | Claimant taps the "Done" button.
+7  | Toast dialog closes, and the tag name is updated.
 
-    |    Exceptions       
-----|---------------------      
-4   | If claimant taps Cancel button instead of OK button.     
-4.1 | Application returns to view of tags without renaming a tag.     
+    |    Exceptions      
+----|---------------------
+6   | If the specified tag name already exists
+6.1 | Application alerts the user that the tag name they enter already exists.
+6.2 | Return to step 5.  
 
 **NEED TEST REFERENCES HERE**
  
-##### 2.2.3. Deleting a Tag
+#### 2.4. Deleting a Tag
 
 **Participating Actors:** Claimant    
-**Goal:** Claimant can delete a tag.    
-**Trigger:** Claimant chooses the “Manage tags” option from the expense.    
-**Precondition:** Claimant has a tag they want to delete.       
-**Postcondition:** On success, tags are shown on the expense.    
+**Goal:** Claimant can delete a tag from the global list of tags.    
+**Trigger:** Claimant taps and holds on a tag from the list and taps the delete button from the contextual action bar.  
+**Precondition:** None.  
+**Postcondition:** Tag is removed from the list, and does not appear on subsequent launches of the application (i.e. the deletion is persisted) 
 **User Stories Referenced:** US03.02.01
 
-   |    Basic Flow       
----|---------------------        
-1  | Claimant chooses “Delete tag” option on a tag.       
-2  | Application displays confirmation dialog box to confirm deletion of tag.      
-3  | Claimant taps the OK button to confirm the deletion of the tag.        
-5  | Application returns to the view of tags.      
-
-    |    Exceptions       
-----|---------------------       
-3   | If claimant taps Cancel button instead of OK button.     
-3.1 | Application returns to view of tags without deleting a tag.     
+   |    Basic Flow      
+---|---------------------
+1  | Claimant taps and holds on a tag from the list.
+2  | Application shows the contextual action bar.
+3  | User taps on the delete button from the contextual action bar.
+4  | Tag is removed from the list.
 
 **NEED TEST REFERENCES HERE**
 
-#### 2.3. Filter Expense Claims by Tags
+#### 2.5. Filter Expense Claims by Tags
 
 **Participating Actors:** Claimant    
-**Goal:** Claimant wants to display different expense claims depending on filter.     
-**Trigger:** Claimant chooses the “Filter expenses” from the expense menu.    
-**Precondition:** Claimant already has expenses with tags added and knows what tags they want to filter for.      
-**Postcondition:** On success, the claimant is returned with the list of expenses with the tags they wanted.      
+**Goal:** Claimant sees expense claims grouped by a selected set of tags.  
+**Trigger:** Claimant chooses the “Filter” option from the expense claim list options menu.  
+**Precondition:** Claimant knows the tags to filter by.       
+**Postcondition:** The expense claims list is filtered using the chosen tags.  
 **User Stories Referenced:** US03.03.01
 
    |    Basic Flow      
 ---|---------------------       
-1  | Application displays **empty** field to filter expenses.      
-2  | Claimant taps the field and enters the tag wanted.      
-3  | Claimant taps OK button to confirm selection.     
-4  | Application returns to view of expenses with the selected tag.     
-
-    |    Exceptions      
-----|---------------------      
-3   | If claimant taps Cancel button instead of OK button.     
-3.1 | Application returns to view of expenses without being filtered.     
+1  | Claimant chooses the “Filter” option from the expense claim list options menu.      
+2  | Claimant taps on the tags they want to filter by to "check" them.
+3  | Claimant taps Done button to confirm the filtering options. 
+4  | Application returns to expense claims list filtered by the chosen tags.  
 
 **NEED TEST REFERENCES HERE**
 
@@ -267,9 +401,9 @@
 
 **Participating Actors:** Claimant  
 **Goal:** Claimant creates an expense item that records the expense category, a textual description, amount spent, unit of currency, incompleteness indicator, the date that the expense was incurred, and an optional photographic receipt.  
-**Trigger:** Claimant chooses the "Add Item" option from the expense menu.  
-**Precondition:** Claim item already exists.  
-**Postcondition:** On success, the claimant is returned to the claim item and the newly created expense item will be created and displayed in the list of expense items.  
+**Trigger:** Claimant taps the "Add Expense Item" button from the expense claim detail screen.
+**Precondition:** Expense item already exists.  
+**Postcondition:** On success, the claimant is returned to the expense item and the newly created expense item will be created and displayed in the list of expense items.  
 **User Stories Referenced:** US04.01.01, US04.02.01, US04.03.01, US06.01.01, US06.04.01  
 
    |    Basic Flow      
@@ -327,7 +461,7 @@ Test 4_2, Test 4_3, Test 4_4
 
 **Participating Actors:** Claimant  
 **Goal:** Claimant sees detailed and complete information for an expense item. This includes starting and ending date the expense was incurred, a category, a textual description, category, incompleteness indicator amount spent, unit of currency, and an optional photographic receipt.  
-**Trigger:** Claimant taps on an expense item from the expense items list.  
+**Trigger:** Claimant taps on an expense item from the expense items list in the expense claim detail screen.  
 **Precondition:** The expense item exists.  
 **Postcondition:** Detailed information for the expense item is displayed.  
 **User Stories Referenced:** US04.05.01  
@@ -352,7 +486,7 @@ Test 4_5, Test 5_1
 * Changing the amount spent and unit of currency
 * Add/Edit/Delete any attached photographic receipt
 
-**Trigger:** Claimant taps on an expense item from the expense items list.  
+**Trigger:** Claimant taps on an expense item from the expense items list in the expense claim detail screen.  
 **Precondition:** Claim is editable (i.e. the claim is in progress or has been returned) and the expense item exists.  
 **Postcondition:** Detailed information for the item is displayed and the user can make changes to that information.  
 **User Stories Referenced:** US01.04.01, US04.01.01, US04.06.01, US04.07.01, US06.01.01, US06.02.01, US06.03.01, US06.04.01, US07.01.01  
@@ -380,7 +514,7 @@ Test 4_6
 **Goal:** Claimant can delete an expense item.  
 **Trigger:** Claimant taps and holds on an expense item from the list and taps the delete button from the contextual action bar.  
 **Precondition:** Claim is editable (i.e. the claim is in progress or has been returned) and the expense item exists.  
-**Postcondition:** Expense is removed from the list, and does not appear on subsequent launches of the application (i.e. the deletion is persisted)  
+**Postcondition:** Expense item is removed from the list, and does not appear on subsequent launches of the application (i.e. the deletion is persisted)  
 **User Stories Referenced:** US01.04.01, US04.07.01  
 
    |    Basic Flow      
@@ -426,30 +560,27 @@ Test 4_7
 
 **Participating Actors:** Claimant  
 **Goal:** View the details returned by the approver from a submitted claim.  
-**Trigger:** Claimant taps and holds on a claim from the list and taps the details button from the contextual action bar.  
-**Precondition:** Claim has been returned from submission.  
-**Postcondition:** On success, the details view of claim is shown with completed fields for approver name and any comments by the approver  
+**Trigger:** Claimant taps on an expense claim from the expense claims list.  
+**Precondition:** Claim has been returned from submission and the approver has added comments.    
+**Postcondition:** The details view of claim is shown with completed fields for approver name and any comments by the approver  
 **User Stories Referenced:** US07.05.01, US01.03.01 
 
    |    Basic Flow      
 ---|---------------------
-1  | Claimant taps and holds on a claim item from the list.
-2  | Application shows the contextual action bar.
-3  | User taps on the details button from the contextual action bar.
-4  | Claim details screen is displayed with completed info.
+1  | Claimant taps on an expense claim from the expense claims list.
+2  | Claim details screen is displayed with approver name and comments.
 
     |    Exceptions
 ----|---------------------
-4   | Claim has not been returned from approver yet.
-4.1 | Claim details screen is displayed.
-4.2 | No info present for approver name or comments.
+2   | Claim has not been returned from approver yet.
+2.1 | Claim details screen is displayed.
+2.2 | No info present for approver name or comments.
 
 **NEED TEST REFERENCES HERE**
 
 ### 5. Expense Claims/ Approval
-#### 5.1. List all submitted expense claims
+#### 5.1. List All Submitted Expense Claims
 
-**Use Case Name:** ListSubmittedExpenseClaims.  
 **Participating Actors:** Approver.  
 **Goal:** List all submitted expense claims and their details. Details includes: status, claimant name, starting date of travel, destination(s) of travel, claim status, total currency amounts, approver's name.  
 **Trigger:** Approver taps button that lists all expense claims.   
@@ -473,9 +604,8 @@ Test 4_7
 Test 8_1
 ```
 
-#### 5.2 Sort the viewing order of expense claims
+#### 5.2 Sort the Viewing Order of Expense Claims
 
-**Use Case Name:** ChangeExpenseClaimListOrder.  
 **Participating Actors:** Approver.  
 **Goal:** Approver can change the listing order of expense claims by date of travel or order of entry. From there it can be further sorted into more recent or oldest.   
 **Trigger:** Approver taps sort button in the list of expense claims.   
@@ -504,7 +634,7 @@ Test 8_2
 ```
 
 #### 5.3 Edit Comments and Receipts of Expense Claims
-**Use Case Name:** AddToExpenseClaim  
+
 **Participating Actors:** Approver  
 **Goal:** A photographic receipt or comment is added to a expense claim by the approver  
 **Trigger:** Approver taps the add button.   
@@ -528,9 +658,8 @@ Test 8_2
 
 **NEED TEST REFERENCES HERE**
 
-#### 5.4 Decide the fate of a expense claim  by approving or disapproving it
+#### 5.4 Approve or Disapprove an Expense Claim
 
-**Use Case Name:** ChangeExpenseClaimStatus  
 **Participating Actors:** Approver  
 **Goal:** Change the submitted expense claim status to either approved or unapproved. Afterwards, the approver's name is signed to the expense claim automatically.
 **Trigger:** Approver selects an expense claim which opens up a menu to approve or not approve    
@@ -551,7 +680,6 @@ Test 8_2
 
 When connected with the internet again, have the updated details pushed.
 
-**Use Case Name:** WorkOffline  
 **Participating Actors:** Claimant  
 **Goal:** Create and change expense claims while offlile. Push changes once connected to internet  
 **Trigger:** When connectivity to the internet is available.  
