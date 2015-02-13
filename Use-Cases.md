@@ -49,7 +49,7 @@
 #### 1.3. View Details for an Expense Claim
 
 **Participating Actors:** Claimant  
-**Goal:** Claimant sees detailed and complete information for an expense claim. This includes starting and ending dates of travel, destination(s) of travel, status, tags, a listing of expense items, total currency amounts, and comments from an approver if the claim was approved or returned.
+**Goal:** Claimant sees detailed and complete information for an expense claim. This includes starting and ending dates of travel, destination(s) of travel, status, tags, a listing of expense items, total currency amounts, and comments from an approver if the claim was approved or returned.  
 **Trigger:** Claimant taps on an expense claim from the expense claims list.  
 **Precondition:** None.  
 **Postcondition:** Detailed information for the expense claim is displayed.  
@@ -230,7 +230,7 @@
 ### 4. Expense Items
 #### 4.1. Create Expense Item
 
-**Participating Actors:** Claimant
+**Participating Actors:** Claimant  
 **Goal:** Claimant creates an expense item that records the expense category, a textual description, amount spent, unit of currency, incompleteness indicator, the date that the expense was incurred, and an optional photographic receipt.  
 **Trigger:** Claimant chooses the "Add Item" option from the expense menu.  
 **Precondition:** Claim item already exists.  
@@ -433,7 +433,9 @@ Test 4_7
 ----|---------------------
 4   | No claims have been submitted
 
-**NEED TEST REFERENCES HERE**
+```java
+Test 8_1
+```
 
 #### 8.2 Sort the viewing order of expense claims
 
@@ -461,7 +463,9 @@ Test 4_7
 ----|---------------------
 4   | Invalid travel dates
 
-**NEED TEST REFERENCES HERE**
+```java
+Test 8_2
+```
 
 #### 8.3 Edit Comments and Receipts of Expense Claims
 **Use Case Name:** AddToExpenseClaim  
