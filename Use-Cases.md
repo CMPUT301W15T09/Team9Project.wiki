@@ -360,3 +360,28 @@ Some java code here
 ```java
 Some java code here
 ```
+
+##7 Claim Statuses
+###7.1 Submit Claim 
+**Participating Actors:** Claimant 
+**Goal:** Claimant submits a claim for approval.
+**Trigger:** Claimant taps and holds on a claim from the list and taps the submit button from the contextual action bar.  
+**Precondition:** Claim is complete.
+**Postcondition:** On success, the claim is sent for approval and claim is denoted as submitted.
+User Stories Referenced: US07.01.01, US07.02.01
+
+   |    Basic Flow      
+---|---------------------
+1  | Claimant taps and holds on a claim item from the list.
+2  | Application shows the contextual action bar.
+3  | User taps on the submit button from the contextual action bar.
+4  | Claim is submitted for approval and denoted as such.
+
+     |    Exceptions
+-----|---------------------
+4a   | If the claimant tries to submit an incomplete claim.
+4.1a | A visual message is displayed, informing the user that the claim is incomplete.
+4.2a | Application returns to the claims view without submitting.
+4b   | The claimant tries to submit a claim with incomplete expense items
+4.1b | A visual message is displayed, informing the user that expense items are incomplete.
+4.2b | Application opens to the expense items view without submitting.
