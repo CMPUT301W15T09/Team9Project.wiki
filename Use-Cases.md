@@ -651,6 +651,23 @@ Test 5_3_1 and test 5_3_2
 Test 5_4_1 and test 5_4_2
 ```
 
+#### 5.5 Prevent Users from Approving their Own Expense Claims
+**Use Case Name:**	UserTypeCheck  
+**Participating Actors:** Approver	  
+**Goal:**	Prevent an approver from returning or approving their own expense claims  
+**Trigger:**	Approver attempts to approve their own expense claim they made as a claimant  
+**Precondition:**	The approver has an existing expense claim made by them  
+**Postcondition:**	The approver is declined the permission to approve their own claim  
+**User Stories Refrenced:**	US08.09.01  
+
+    |    Basic Flow
+----|---------------------
+1   |User makes an expense claim as a claimant
+2   |User switches to an Approver
+3   |User attempts to approve their own expense claim
+4   |System rejects the users action and displays a box saying “You cannot approve your own claims”
+
+
 ### 6. Expense Claims/ Offline
 #### 6.1 Add/Edit Expense Claims Offline
 
