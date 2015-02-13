@@ -407,6 +407,27 @@ Some java code here
 4.1 | Claim details screen is displayed.
 4.2 | No info present for approver name or comments.
 
+```java
+public void testDetails(){
+		String name = "Joe";
+		String comment = "Try again";
+		ExpenseClaim claim = new ExpenseClaim("Test Claim","Test",new Date(), new Date(), ExpenseClaim.Status.IN_PROGRESS);
+		claim.setApproverName(name); //to be implemented
+		claim.setComment(comment); //to be implemented
+		ExpenseClaimDetailActivity activity = loadClaim(claim);
+		assertEquals("Name complete?", activity.findViewById(R.id.tv_ApproverName), name);
+		assertEquals("Comments complete?", activity.findViewById(R.id.tv_comments), name);
+		
+	}
+	
+	private ExpenseClaimDetailActivity loadClaim(ExpenseClaim claim){
+		Intent intent = new Intent();
+		intent.putExtra(ExpenseClaimDetailActivity.EXTRA_EXPENSE_CLAIM, claim);
+		setActivityIntent(intent);
+		return (ExpenseClaimDetailActivity) getActivity();
+		
+```
+
 ##8 Expense Claims/ Approval
 ###8.1 List all expense claims submitted.
 **Use Case Name:** ListSubmittedExpenseClaims.  
