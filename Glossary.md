@@ -30,6 +30,8 @@
 
 **Incompleteness Flag:** an indicator to the Claimant that an item is incomplete and requires attending to.
 
+**Photographic Receipt Indicator:** indicates that the expense item has an image of a receipt attached.
+ 
 **Push Online:** Claimants may upload the information to the online database when Internet connectivity is available.
 
 **Receipt:** an image file of the receipt of an expense may be attached to an expense item. The receipt can be accessed by clicking on the image next to the expense item.
