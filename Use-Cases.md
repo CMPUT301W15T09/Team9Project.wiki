@@ -643,7 +643,7 @@ Test 5_3_1 and test 5_3_2
 #### 5.4 Approve or Disapprove an Expense Claim
 
 **Participating Actors:** Approver  
-**Goal:** Change the submitted expense claim status to either approved or unapproved. Afterwards, the approver's name is signed to the expense claim automatically.
+**Goal:** Change the submitted expense claim status to either approved or unapproved. Afterwards, the approver's name is signed to the expense claim automatically.           
 **Trigger:** Approver selects an expense claim which opens up a menu to approve or disapproved   
 **Precondition:** The expense claim is valid and not already approved.  
 **Postcondition:** The status of the expense claim changes from submitted to approved or disapproved. The approver's name is signed tot he expense claim.  
@@ -660,7 +660,7 @@ Test 5_4_1 and test 5_4_2
 ```
 
 #### 5.5 Prevent Users from Approving their Own Expense Claims
-**Use Case Name:**	ReturnApprove 
+**Use Case Name:**	ReturnApprove        
 **Participating Actors:** Approver	  
 **Goal:**	Prevent an approver from returning or approving their own expense claims  
 **Trigger:**	Approver attempts to approve their own expense claim they made as a claimant  
