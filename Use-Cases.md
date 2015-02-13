@@ -397,7 +397,7 @@ This is covered in detail in [Section 3](#3-expense-items).
 8.1  | Application returns to claim summary without adding the new expense item.
 
 ```java
-Test 4_1
+Test 3_1
 ```
 
 #### 3.2. List Expense Items
@@ -422,7 +422,7 @@ Test 4_1
 2.2 | Application returns to step 2.  
 
 ```java
-Test 4_2, Test 4_3, Test 4_4
+Test 3_2, Test 3_3, Test 3_4
 ```
 
 #### 3.3. View Details for an Expense Item
@@ -440,7 +440,7 @@ Test 4_2, Test 4_3, Test 4_4
 2  | Detailed information for the expense item is displayed.
 
 ```java
-Test 4_5, Test 5_1
+Test 3_5, Test 4_1
 ```
 
 #### 3.4. Edit an Expense Item
@@ -473,7 +473,7 @@ Test 4_5, Test 5_1
 3.2 | Application returns to the expense detail view without making changes.
 
 ```java
-Test 4_6
+Test 3_6
 ```
 
 #### 3.5. Delete an Expense Item
@@ -493,7 +493,7 @@ Test 4_6
 4  | Expense is removed from the list.
 
 ```java
-Test 4_7
+Test 3_7
 ```
 
 ### 4. Claim Statuses
