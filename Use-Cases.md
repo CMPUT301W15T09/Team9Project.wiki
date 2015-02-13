@@ -287,7 +287,7 @@ Test 4_1
 2.2 | Application returns to step 2.  
 
 ```java
-Some java code here
+Test 4_2, Test 4_3, Test 4_4
 ```
 
 #### 4.3. View Details for an Expense Item
@@ -305,7 +305,7 @@ Some java code here
 2  | Detailed information for the expense item is displayed.
 
 ```java
-Some java code here
+Test 4_5, Test 5_1
 ```
 
 #### 4.4. Edit an Expense Item
@@ -338,7 +338,7 @@ Some java code here
 3.2 | Application returns to the expense detail view without making changes.
 
 ```java
-Some java code here
+Test 4_6
 ```
 
 #### 4.5. Delete an Expense Item
@@ -358,7 +358,7 @@ Some java code here
 4  | Expense is removed from the list.
 
 ```java
-Some java code here
+Test 4_7
 ```
 
 ##7 Claim Statuses
