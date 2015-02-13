@@ -1,4 +1,4 @@
-#Terms
+###Terms
 
 **Approver:** a User who may view all recorded expense claims and the individual expense items, but may not edit them. Approvers may approve or return expense claims, and set their name as the approver of the claim. They may leave comments but not edit the information.
 
