@@ -334,7 +334,7 @@ This is covered in detail in [Section 3](#3-expense-items).
 **Goal:** Claimant can delete a tag from the global list of tags.    
 **Trigger:** Claimant taps and holds on a tag from the list and taps the delete button from the contextual action bar.  
 **Precondition:** None.  
-**Postcondition:** Tag is removed from the list, and does not appear on subsequent launches of the application (i.e. the deletion is persisted) 
+**Postcondition:** Tag is removed from the list, and does not appear on subsequent launches of the application (i.e. the deletion is persisted)  
 **User Stories Referenced:** US03.02.01
 
    |    Basic Flow      
@@ -369,7 +369,7 @@ This is covered in detail in [Section 3](#3-expense-items).
 
 **Participating Actors:** Claimant  
 **Goal:** Claimant creates an expense item that records the expense category, a textual description, amount spent, unit of currency, incompleteness indicator, the date that the expense was incurred, and an optional photographic receipt.    
-**Trigger:** Claimant taps the "Add Expense Item" button from the expense claim detail screen.
+**Trigger:** Claimant taps the "Add Expense Item" button from the expense claim detail screen.  
 **Precondition:** Expense item already exists.  
 **Postcondition:** On success, the claimant is returned to the expense item and the newly created expense item will be created and displayed in the list of expense items.  
 **User Stories Referenced:** US04.01.01, US04.02.01, US04.03.01, US06.01.01, US06.04.01  
@@ -569,7 +569,7 @@ Test 3_7
 4   | No claims have been submitted
 
 ```java
-Test 7_1
+Test 5_1
 ```
 
 #### 5.2 Sort the Viewing Order of Expense Claims
@@ -598,7 +598,7 @@ Test 7_1
 4   | Invalid travel dates
 
 ```java
-Test 7_2
+Test 5_2_1 and test 5_2_2
 ```
 
 #### 5.3 Edit Comments and Receipts of Expense Claims
@@ -606,7 +606,7 @@ Test 7_2
 **Participating Actors:** Approver  
 **Goal:** A photographic receipt or comment is added to a expense claim by the approver  
 **Trigger:** Approver taps the add button.   
-**Precondition:** The expense claim is not approved yet.    
+**Precondition:** The expense claim is still under the "submitted" status.   
 **Postcondition:** A photographic receipt or comment is successfully attached to the expense claim.  
 **User Stories Referenced:** US08.05.01, US08.07.01  
 
@@ -624,24 +624,28 @@ Test 7_2
 6.2  |System opens up a text field for the user
 7.2  |User types their comment confirms their comment
 
-**NEED TEST REFERENCES HERE**
+```java
+Test 5_3_1 and test 5_3_2
+```
 
 #### 5.4 Approve or Disapprove an Expense Claim
 
 **Participating Actors:** Approver  
 **Goal:** Change the submitted expense claim status to either approved or unapproved. Afterwards, the approver's name is signed to the expense claim automatically.
-**Trigger:** Approver selects an expense claim which opens up a menu to approve or not approve    
+**Trigger:** Approver selects an expense claim which opens up a menu to approve or disapproved   
 **Precondition:** The expense claim is valid and not already approved.  
-**Postcondition:** The status of the expense claim changes from submitted to approved or not approved. The approver's name is signed tot he expense claim.  
+**Postcondition:** The status of the expense claim changes from submitted to approved or disapproved. The approver's name is signed tot he expense claim.  
 **User Stories Referenced:** US08.07.01, US08.08.01  
 
     |    Basic Flow
 ----|---------------------
 1   |	User selects an expense claim
-2   |	User opens a menu to decide approved or not approved
+2   |	User opens a menu to decide approve or disapprove
 3   |  System changes the status of the expense claim to the user's choice and signing the current approver's name to the expense claim.
 
-**NEED TEST REFERENCES HERE**
+```java
+Test 5_4_1 and test 5_4_2
+```
 
 ### 6. Expense Claims/ Offline
 #### 6.1 Add/Edit Expense Claims Offline
