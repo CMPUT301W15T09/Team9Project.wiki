@@ -38,38 +38,6 @@
 - [6. Expense Claims/ Offline](#6-expense-claims-offline)
   - [6.1 Add/Edit Expense Claims Offline](#61-addedit-expense-claims-offline)
 
-### Table of Contents
-
-- [1. Expense Claims](#1-expense-claims)
-  - [1.1. Create Expense Claim](#11-create-expense-claim)
-  - [1.2. List Expense Claims](#12-list-expense-claims)
-  - [1.3. View Details for an Expense Claim](#13-view-details-for-an-expense-claim)
-  - [1.4. Edit an Expense Claim](#14-edit-an-expense-claim)
-  - [1.5. Delete an Expense Claim](#15-delete-an-expense-claim)
-- [2. Tags](#2-tags)
-  - [2.1. Add Alphanumeric Tags to an Expense Claim](#21-add-alphanumeric-tags-to-an-expense-claim)
-  - [2.2. Managing Tags](#22-managing-tags)
-    - [2.2.1. Adding a Tag](#221-adding-a-tag)
-    - [2.2.2. Renaming a Tag](#222-renaming-a-tag)
-    - [2.2.3. Deleting a Tag](#223-deleting-a-tag)
-  - [2.3. Filter Expense Claims by Tags](#23-filter-expense-claims-by-tags)
-- [3. Expense Items](#3-expense-items)
-  - [3.1. Create Expense Item](#31-create-expense-item)
-  - [3.2. List Expense Items](#32-list-expense-items)
-  - [3.3. View Details for an Expense Item](#33-view-details-for-an-expense-item)
-  - [3.4. Edit an Expense Item](#34-edit-an-expense-item)
-  - [3.5. Delete an Expense Item](#35-delete-an-expense-item)
-- [4. Claim Statuses](#4-claim-statuses)
-  - [4.1. Submit Claim](#41-submit-claim)
-  - [4.2. View Approval Details](#42-view-approval-details)
-- [5. Expense Claims/ Approval](#5-expense-claims-approval)
-  - [5.1. List all submitted expense claims](#51-list-all-submitted-expense-claims)
-  - [5.2 Sort the viewing order of expense claims](#52-sort-the-viewing-order-of-expense-claims)
-  - [5.3 Edit Comments and Receipts of Expense Claims](#53-edit-comments-and-receipts-of-expense-claims)
-  - [5.4 Decide the fate of a expense claim  by approving or disapproving it](#54-decide-the-fate-of-a-expense-claim--by-approving-or-disapproving-it)
-- [6. Expense Claims/ Offline](#6-expense-claims-offline)
-  - [6.1 Add/Edit Expense Claims Offline](#61-addedit-expense-claims-offline)
-
 ### 1. Expense Claims
 #### 1.1. Create Expense Claim
 
