@@ -276,6 +276,10 @@ This is covered in detail in [Section 3](#3-expense-items).
 2.2 | User adds a tag (Use Case 2.2)
 2.2 | Application returns to step 2.
 
+```java
+Test 2_1
+```
+
 #### 2.2. Adding a Tag
 
 **Participating Actors:** Claimant    
@@ -300,7 +304,7 @@ This is covered in detail in [Section 3](#3-expense-items).
 4.2 | Return to step 3.  
 
 ```java
-Test 2_2
+Test 2_3
 ```
 
 #### 2.3. Renaming a Tag
@@ -329,7 +333,7 @@ Test 2_2
 6.2 | Return to step 5.  
 
 ```java
-Test 2_2
+Test 2_3
 ```
  
 #### 2.4. Deleting a Tag
@@ -349,7 +353,7 @@ Test 2_2
 4  | Tag is removed from the list.
 
 ```java
-Test 2_2
+Test 2_3
 ```
 
 #### 2.5. Filter Expense Claims by Tags
@@ -369,7 +373,7 @@ Test 2_2
 4  | Application returns to expense claims list filtered by the chosen tags.  
 
 ```java
-Test 2_3
+Test 2_4
 ```
 
 ### 3. Expense Items
