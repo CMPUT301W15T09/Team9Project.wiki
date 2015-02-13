@@ -368,7 +368,7 @@ Some java code here
 **Trigger:** Claimant taps and holds on a claim from the list and taps the submit button from the contextual action bar.  
 **Precondition:** Claim is complete.  
 **Postcondition:** On success, the claim is sent for approval and claim is denoted as submitted.  
-User Stories Referenced: US07.01.01, US07.02.01  
+**User Stories Referenced:** US07.01.01, US07.02.01  
 
    |    Basic Flow      
 ---|---------------------
@@ -392,7 +392,7 @@ User Stories Referenced: US07.01.01, US07.02.01
 **Trigger:** Claimant taps and holds on a claim from the list and taps the details button from the contextual action bar.  
 **Precondition:** Claim has been returned from submission.  
 **Postcondition:** On success, the details view of claim is shown with completed fields for approver name and any comments by the approver  
-User Stories Referenced: US07.05.01, US01.03.01 
+**User Stories Referenced:** US07.05.01, US01.03.01 
 
    |    Basic Flow      
 ---|---------------------
