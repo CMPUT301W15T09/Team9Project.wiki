@@ -569,7 +569,7 @@ Test 3_7
 4   | No claims have been submitted
 
 ```java
-Test 8_1
+Test 7_1
 ```
 
 #### 5.2 Sort the Viewing Order of Expense Claims
@@ -598,7 +598,7 @@ Test 8_1
 4   | Invalid travel dates
 
 ```java
-Test 8_2
+Test 7_2
 ```
 
 #### 5.3 Edit Comments and Receipts of Expense Claims
@@ -661,4 +661,6 @@ When connected with the internet again, have the updated details pushed.
 2   |	System saves changes locally
 3   |  System pushes changes once internet conenctivity is established
 
-**NEED TEST REFERENCES HERE**
+```java
+Test 8_1
+```
