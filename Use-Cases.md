@@ -495,11 +495,11 @@ public void testDetails(){
 ```
 
 ##8 Expense Claims/ Approval
-###8.1 List all expense claims submitted.
+###8.1 List all expense submitted expense claims
 **Use Case Name:** ListSubmittedExpenseClaims.  
 **Participating Actors:** Approver.  
-**Goal:** List all expense claims submitted and their details. Details includes: status, claimant name, starting date of travel, destination(s) of travel, claim status, total currency amounts, approver's name.  
-**Trigger:** Click button that lists all expense claims.   
+**Goal:** List all submitted expense claims and their details. Details includes: status, claimant name, starting date of travel, destination(s) of travel, claim status, total currency amounts, approver's name.  
+**Trigger:** Approver taps button that lists all expense claims.   
 **Precondition:** There are submitted valid expense claims.  
 **Postcondition:** On success, Approver sees a list of all expense claims that contains all information about it as well.  
 **User Stories Referenced:** US08.01.01,  US08.03.01  
@@ -544,8 +544,8 @@ public void testDetails(){
 ###8.3 Edit comments and receipts of expense claims.
 **Use Case Name:**	AddToExpenseClaim  
 **Participating Actors:**	Approver  
-**Goal:**	A photographic receipt or comment is added to a expense claim  
-**Trigger:**	The approver taps the add button and chooses to add a photo or comment   
+**Goal:**	A photographic receipt or comment is added to a expense claim by the approver  
+**Trigger:**	Approver taps the add button.   
 **Precondition:**	The expense claim is not approved yet.    
 **Postcondition:**	A photographic receipt or comment is successfully attached to the expense claim.  
 **User Stories Referenced:**	US08.05.01, US08.07.01  
@@ -565,7 +565,7 @@ public void testDetails(){
 7.2  |User types their comment confirms their comment
 
 
-###8.4 Decide the fate of the expense claim  by approving or disapproving it.
+###8.4 Decide the fate of a expense claim  by approving or disapproving it.
 **Use Case Name:**	ChangeExpenseClaimStatus  
 **Participating Actors:**	Approver  
 **Goal:**	Change the submitted expense claim status to either approved or unapproved. Afterwards, the approver's name is signed to the expense claim automatically.
