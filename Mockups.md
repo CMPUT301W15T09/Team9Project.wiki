@@ -22,3 +22,15 @@
 <img src="https://raw.githubusercontent.com/CMPUT301W15T09/Team9Project/master/doc/mockups/tags_1.png" />
 <img src="https://raw.githubusercontent.com/CMPUT301W15T09/Team9Project/master/doc/mockups/tags_2.png" />
 </p>
+
+## 5. Adding/Editing Expense Items
+<p align="center">
+<img src="https://raw.githubusercontent.com/CMPUT301W15T09/Team9Project/master/doc/mockups/Add_Expense.png" />
+<img src="https://raw.githubusercontent.com/CMPUT301W15T09/Team9Project/master/doc/mockups/Add_Expense_1.jpg" />
+</p>
+
+## 6. Filtering Tags
+<p align="center">
+<img src="https://raw.githubusercontent.com/CMPUT301W15T09/Team9Project/master/doc/mockups/Filter_Tags.jpg" />
+<img src="https://raw.githubusercontent.com/CMPUT301W15T09/Team9Project/master/doc/mockups/Filter_Tags_1.jpg" />
+</p>
