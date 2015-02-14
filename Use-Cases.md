@@ -33,9 +33,10 @@
 - [5. Expense Claims/ Approval](#5-expense-claims-approval)
   - [5.1. List All Submitted Expense Claims](#51-list-all-submitted-expense-claims)
   - [5.2. Sort the Viewing Order of Expense Claims](#52-sort-the-viewing-order-of-expense-claims)
-  - [5.3. Edit Comments and Receipts of Expense Claims](#53-edit-comments-and-receipts-of-expense-claims)
-  - [5.4. Approve or Return an Expense Claim](#54-approve-or-return-an-expense-claim)
-  - [5.5. Prevent Users from Approving their Own Expense Claims](#55-prevent-users-from-approving-their-own-expense-claims)
+  - [5.3. View Receipt on an Expense Item] (#53-view-receipt-on-an-expense-item)  
+  - [5.4  Edit Comments of Expense Claims](#54-edit-comments-on-expense-claims)
+  - [5.5. Approve or Return an Expense Claim](#54-approve-or-return-an-expense-claim)
+  - [5.6. Prevent Users from Approving their Own Expense Claims](#55-prevent-users-from-approving-their-own-expense-claims)
 - [6. Expense Claims/ Offline](#6-expense-claims-offline)
   - [6.1 Add/Edit Expense Claims Offline](#61-addedit-expense-claims-offline)
 
@@ -581,6 +582,7 @@ This is covered in detail in [Section 3](#3-expense-items).
 7  | Application sorts the expense claims based on user's choice
 
 #### 5.3. View Receipt on an Expense Item   
+
 **Participating Actors:** Approver    
 **Goal:** Receipts on expense items can be viewed by an approver.   
 **Trigger:** Approver selects "view receipt" from the contextual menu.   
