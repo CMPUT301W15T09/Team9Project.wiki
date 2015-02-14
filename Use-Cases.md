@@ -34,7 +34,7 @@
   - [5.1. List All Submitted Expense Claims](#51-list-all-submitted-expense-claims)
   - [5.2. Sort the Viewing Order of Expense Claims](#52-sort-the-viewing-order-of-expense-claims)
   - [5.3. Edit Comments and Receipts of Expense Claims](#53-edit-comments-and-receipts-of-expense-claims)
-  - [5.4. Approve or Disapprove an Expense Claim](#54-approve-or-disapprove-an-expense-claim)
+  - [5.4. Approve or Return an Expense Claim](#54-approve-or-return-an-expense-claim)
   - [5.5. Prevent Users from Approving their Own Expense Claims](#55-prevent-users-from-approving-their-own-expense-claims)
 - [6. Expense Claims/ Offline](#6-expense-claims-offline)
   - [6.1 Add/Edit Expense Claims Offline](#61-addedit-expense-claims-offline)
@@ -560,7 +560,7 @@ This is covered in detail in [Section 3](#3-expense-items).
 #### 5.2. Sort the Viewing Order of Expense Claims
 
 **Participating Actors:** Approver.  
-**Goal:** Approver can change the listing order of expense claims by date of travel or order of entry. From there it can be further sorted into more recent or oldest.   
+**Goal:** Approver can change the listing order of expense claims by date of travel or order of entry and change the order of sorting between descending and ascending.  
 **Trigger:** Approver taps sort button in the list of expense claims.   
 **Precondition:** Valid dates on existing expense claims.  
 **Postcondition:** The expense claims list changes the order to Approver's choice.  
@@ -569,19 +569,15 @@ This is covered in detail in [Section 3](#3-expense-items).
 
    |    Basic Flow      
 ---|---------------------
-1  | User opens the list of all expense claims
-2  | User opens the sort menu
-3  | System shows menu asking what to sort
-4  | User chooses by travel dates
-4.1 | User chooses by entry date
-5  | System shows two buttons, most recent and oldest
-6  | User chooses most recent
-6.1 | User chooses oldest
-7  | System sorts the expense claims based on user's choice
-
-    |    Exceptions
-----|---------------------
-4   | Invalid travel dates
+1  | Approver opens the application
+2  | Approver taps the "Sort" button in the action bar for the expense claims list
+3  | Application shows menu containing sorting options
+4  | Approver chooses **Date of Travel** or **Order of Entry**
+4.1 | Approver chooses **Order of Entry**
+5  | Application shows another menu with the options **Ascending** and **Descending**
+6  | Approver chooses **Ascending**
+6.1 | Approver chooses **Descending**
+7  | Application sorts the expense claims based on user's choice
 
 #### 5.3. Edit Comments and Receipts of Expense Claims
 
@@ -607,21 +603,21 @@ This is covered in detail in [Section 3](#3-expense-items).
 6.2  |System opens up a text field for the user
 7.2  |User types their comment confirms their comment
 
-#### 5.4. Approve or Disapprove an Expense Claim
+#### 5.4. Approve or Return an Expense Claim
 
 **Participating Actors:** Approver  
-**Goal:** Change the submitted expense claim status to either approved or unapproved. Afterwards, the approver's name is signed to the expense claim automatically.           
-**Trigger:** Approver selects an expense claim, which opens up a menu to approve or disapprove   
+**Goal:** Change the submitted expense claim status to either approved or returned. Afterwards, the approver's name is signed to the expense claim automatically.           
+**Trigger:** Approver taps the "Approve" or "Return" buttons in the detail screen for the expense claim.
 **Precondition:** The expense claim is valid and not already approved.  
-**Postcondition:** The status of the expense claim changes from submitted to approved or disapproved. The approver's name is signed to the expense claim.  
+**Postcondition:** The status of the expense claim changes from submitted to approved or returned. The approver's name is signed to the expense claim.  
 **User Stories Referenced:** US08.07.01, US08.08.01, US07.03.01, US07.04.01   
 **Tests Referenced:** ApprovalTests - Test 5.4.1, 5.4.2  
 
     |    Basic Flow
 ----|---------------------
-1   | User selects an expense claim
-2   | User opens a menu to decide approve or disapprove
-3   | System changes the status of the expense claim to the user's choice and signing the current approver's name to the expense claim.
+1   | Approver selects an expense claim from the list to open the detail screen
+2   | Approver taps the "Approve" or "Return" button to approve or return the claim
+3   | System changes the status of the expense claim based on the option selected and signs the current approver's name to the expense claim.
 
 #### 5.5. Prevent Users from Approving their Own Expense Claims
    
