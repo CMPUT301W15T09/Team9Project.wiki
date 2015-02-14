@@ -82,7 +82,7 @@
 ----|---------------------
 2   | If claimant has no expense claims
 2.1 | Placeholder message is displayed indicating that the user should add an expense claim.
-2.2 | User adds an expense claim (Use Case 1.1)
+2.2 | Claimant adds an expense claim (Use Case 1.1)
 2.2 | Application returns to step 2.
 
 #### 1.3. View Details for an Expense Claim
@@ -119,7 +119,7 @@
 ---|---------------------
 1  | Claimant taps on an editable expense claim from the expense claims list.
 2  | Detailed information for the expense claim is displayed.
-3  | User makes changes to the information.
+3  | Claimant makes changes to the information.
 4  | Application persists the changes.
 
 ##### 1.4.1. Change Travel Dates
@@ -182,7 +182,7 @@ This is covered in detail in [Section 3](#3-expense-items).
 ---|---------------------
 1  | Claimant taps and holds on a tag from the list.
 2  | Application shows the contextual action bar.
-3  | User taps on the delete button from the contextual action bar.
+3  | Claimant taps on the delete button from the contextual action bar.
 4  | Tag is removed from the list.
 
 ##### 1.4.5. Add Destinations
@@ -223,7 +223,7 @@ This is covered in detail in [Section 3](#3-expense-items).
 ---|---------------------
 1  | Claimant taps and holds on a destination from the list.
 2  | Application shows the contextual action bar.
-3  | User taps on the delete button from the contextual action bar.
+3  | Claimant taps on the delete button from the contextual action bar.
 4  | Destination is removed from the list.
 
 #### 1.5. Delete an Expense Claim
@@ -240,7 +240,7 @@ This is covered in detail in [Section 3](#3-expense-items).
 ---|---------------------
 1  | Claimant taps and holds on an expense claim from the list.
 2  | Application shows the contextual action bar.
-3  | User taps on the delete button from the contextual action bar.
+3  | Claimant taps on the delete button from the contextual action bar.
 4  | Claim is removed from the list.
 
 #### 1.6. Persist Expense Claim Data
@@ -281,7 +281,7 @@ This is covered in detail in [Section 3](#3-expense-items).
 ----|---------------------
 2   | If claimant has no tags.
 2.1 | Placeholder message is displayed indicating that the user should add a tag.
-2.2 | User adds a tag (Use Case 2.2)
+2.2 | Claimant adds a tag (Use Case 2.2)
 2.2 | Application returns to step 2.
 
 #### 2.2. Adding a Tag
@@ -322,7 +322,7 @@ This is covered in detail in [Section 3](#3-expense-items).
 ---|---------------------
 1  | Claimant taps and holds on a tag from the list.
 2  | Application shows the contextual action bar.
-3  | User taps on the rename button from the contextual action bar.
+3  | Claimant taps on the rename button from the contextual action bar.
 4  | Toast dialog opens containing a text field for the claimant to enter the tag name. The field is already filled with the existing tag name.
 5  | Claimant enters a tag name.
 6  | Claimant taps the "Done" button.
@@ -348,7 +348,7 @@ This is covered in detail in [Section 3](#3-expense-items).
 ---|---------------------
 1  | Claimant taps and holds on a tag from the list.
 2  | Application shows the contextual action bar.
-3  | User taps on the delete button from the contextual action bar.
+3  | Claimant taps on the delete button from the contextual action bar.
 4  | Tag is removed from the list.
 
 #### 2.5. Filter Expense Claims by Tags
@@ -421,7 +421,7 @@ This is covered in detail in [Section 3](#3-expense-items).
 ----|---------------------
 2   | If claimant has no expense claims  
 2.1 | No expense items are listed.  
-2.2 | User adds an expense item (Use Case 4.1)  
+2.2 | Claimant adds an expense item (Use Case 4.1)  
 2.2 | Application returns to step 2.  
 
 #### 3.3. View Details for an Expense Item
@@ -460,7 +460,7 @@ This is covered in detail in [Section 3](#3-expense-items).
 ---|---------------------
 1  | Claimant taps on an editable expense item from the expense items list.
 2  | Detailed information for the expense item is displayed.
-3  | User makes changes to the information.
+3  | Claimant makes changes to the information.
 4  | Application persists the changes.
 
     |    Exceptions
@@ -483,7 +483,7 @@ This is covered in detail in [Section 3](#3-expense-items).
 ---|---------------------
 1  | Claimant taps and holds on an expense item from the list.
 2  | Application shows the contextual action bar.
-3  | User taps on the delete button from the contextual action bar.
+3  | Claimant taps on the delete button from the contextual action bar.
 4  | Expense is removed from the list.
 
 ### 4. Claim Statuses
@@ -501,7 +501,7 @@ This is covered in detail in [Section 3](#3-expense-items).
 ---|---------------------
 1  | Claimant taps and holds on a claim item from the list.
 2  | Application shows the contextual action bar.
-3  | User taps on the submit button from the contextual action bar.
+3  | Claimant taps on the submit button from the contextual action bar.
 4  | Claim is submitted for approval and denoted as such.
 
      |    Exceptions
@@ -539,23 +539,26 @@ This is covered in detail in [Section 3](#3-expense-items).
 
 **Participating Actors:** Approver.  
 **Goal:** List all submitted expense claims and their details. Details includes: status, claimant name, starting date of travel, destination(s) of travel, claim status, total currency amounts, approver's name.  
-**Trigger:** Approver taps button that lists all expense claims.   
+**Trigger:** Approver selects "View Submitted Claims" option from the expense claims list menu
 **Precondition:** There are submitted valid expense claims.  
-**Postcondition:** On success, Approver sees a list of all expense claims that contains all information about it as well.  
+**Postcondition:** On success, Approver sees a list of all submitted expense claims.
 **User Stories Referenced:** US08.01.01, US08.03.01  
 **Tests Referenced:** ApprovalTests - Test 5.1  
 
    |    Basic Flow      
 ---|---------------------
-1  | User logs in as an approver
-2  | User presses button to go view submitted user expense claims list
-3  | System shows a list of expense claims
-4  | User chooses an expense claim to view
-5  | System shows all details of chosen expense claim
+1  | Approver logs in as an approver
+2  | Approver presses button to go view submitted user expense claims list
+3  | Application shows a list of expense claims
+4  | Approver chooses an expense claim to view
+5  | Application shows all details of chosen expense claim
 
-    |    Exceptions
+    |    Exceptions      
 ----|---------------------
-4   | No claims have been submitted
+4   | If there are no expense claims
+4.1 | Placeholder message is displayed indicating that there are no submitted expense claims.
+4.2 | Claimant adds and submits an expense claim (Use Case 1.1, 4.1)
+4.2 | Application returns to step 2.
 
 #### 5.2. Sort the Viewing Order of Expense Claims
 
@@ -591,17 +594,17 @@ This is covered in detail in [Section 3](#3-expense-items).
 
     |    Basic Flow
 ----|---------------------
-1   |User selects an expense claim from the list
-2   |System opens up the expense claim and its details
-3   |User taps add button
-4   |System spawns a menu with two buttons saying "photo reciept" and "comment"
-5.1  |User chooses photo reciept
-6.1  |System opens photo stream library
-7.1  |User chooses picture and confirms
-8.1  |System attaches the photo to the expense claim
-5.2  |User chooses comment
-6.2  |System opens up a text field for the user
-7.2  |User types their comment confirms their comment
+1   | Approver selects an expense claim from the list
+2   | Application opens up the expense claim and its details
+3   | Approver taps add button
+4   | Application spawns a menu with two buttons saying "photo reciept" and "comment"
+5.1 | Approver chooses photo reciept
+6.1 | Application opens photo stream library
+7.1 | Approver chooses picture and confirms
+8.1 | Application attaches the photo to the expense claim
+5.2 | Approver chooses comment
+6.2 | Application opens up a text field for the user
+7.2 | Approver types their comment confirms their comment
 
 #### 5.4. Approve or Return an Expense Claim
 
@@ -631,10 +634,10 @@ This is covered in detail in [Section 3](#3-expense-items).
 
     |    Basic Flow
 ----|---------------------
-1   |User makes an expense claim as a claimant
-2   |User switches to an Approver
-3   |User attempts to approve their own expense claim
-4   |System rejects the users action and displays a box saying “You cannot approve your own claims”
+1   | Claimant creates an expense claim
+2   | Claimant switches to an Approver
+3   | Claimant attempts to approve their own expense claim
+4   | Application rejects the users action and displays a box saying “You cannot approve your own claims”
 
 ### 6. Expense Claims/ Offline
 #### 6.1 Add/Edit Expense Claims Offline
@@ -651,6 +654,6 @@ When connected with the internet again, have the updated details pushed.
 
     |    Basic Flow
 ----|---------------------
-1   |	User adds or makes changes to expense claims while offline
-2   |	System saves changes locally
-3   |  System pushes changes once internet conenctivity is established
+1   | Claimant adds or makes changes to expense claims while offline
+2   | Application saves changes locally
+3   | Application pushes changes once internet conenctivity is established
