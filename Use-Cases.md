@@ -242,6 +242,23 @@ This is covered in detail in [Section 3](#3-expense-items).
 3  | User taps on the delete button from the contextual action bar.
 4  | Claim is removed from the list.
 
+#### 1.6. Persist Expense Claim Data
+
+**Participating Actors:** Claimant  
+**Goal:** Claimant can quit the application without losing any data.
+**Trigger:** Claimant quits the application.
+**Precondition:** None.  
+**Postcondition:** When the application is launched again, all of the data will be remembered.
+**User Stories Referenced:** US01.06.01  
+**Tests Referenced:** ExpenseClaimTests - Test 1.6 
+
+   |    Basic Flow      
+---|---------------------
+1  | Claimant enters some data.
+2  | Claimant quits the application
+3  | Claimant opens the application.
+4  | The entered data is still remembered.
+
 ### 2. Tags
 
 #### 2.1. Listing Tags
