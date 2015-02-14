@@ -377,7 +377,7 @@ This is covered in detail in [Section 3](#3-expense-items).
 **Trigger:** Claimant taps the "Add Expense Item" button from the expense claim detail screen.  
 **Precondition:** Expense item already exists.  
 **Postcondition:** On success, the claimant is returned to the expense item and the newly created expense item will be created and displayed in the list of expense items.  
-**User Stories Referenced:** US04.01.01, US04.02.01, US04.03.01, US06.01.01, US06.04.01  
+**User Stories Referenced:** US04.01.01, US04.02.01, US04.03.01, US04.08.01, US06.01.01, US06.04.01  
 **Tests Referenced:** ExpenseItemTests - Test 3.1  
 
    |    Basic Flow      
