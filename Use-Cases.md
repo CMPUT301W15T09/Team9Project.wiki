@@ -539,9 +539,9 @@ This is covered in detail in [Section 3](#3-expense-items).
 
 **Participating Actors:** Approver.  
 **Goal:** List all submitted expense claims and their details. Details includes: status, claimant name, starting date of travel, destination(s) of travel, claim status, total currency amounts, approver's name.  
-**Trigger:** Approver selects "View Submitted Claims" option from the expense claims list menu
+**Trigger:** Approver selects "View Submitted Claims" option from the expense claims list menu  
 **Precondition:** There are submitted valid expense claims.  
-**Postcondition:** On success, Approver sees a list of all submitted expense claims.
+**Postcondition:** On success, Approver sees a list of all submitted expense claims.  
 **User Stories Referenced:** US08.01.01, US08.03.01  
 **Tests Referenced:** ApprovalTests - Test 5.1  
 
@@ -610,7 +610,7 @@ This is covered in detail in [Section 3](#3-expense-items).
 
 **Participating Actors:** Approver  
 **Goal:** Change the submitted expense claim status to either approved or returned. Afterwards, the approver's name is signed to the expense claim automatically.           
-**Trigger:** Approver taps the "Approve" or "Return" buttons in the detail screen for the expense claim.
+**Trigger:** Approver taps the "Approve" or "Return" buttons in the detail screen for the expense claim.  
 **Precondition:** The expense claim is valid and not already approved.  
 **Postcondition:** The status of the expense claim changes from submitted to approved or returned. The approver's name is signed to the expense claim.  
 **User Stories Referenced:** US08.07.01, US08.08.01, US07.03.01, US07.04.01   
