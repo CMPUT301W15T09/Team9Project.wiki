@@ -46,7 +46,8 @@
 **Trigger:** Claimant chooses the "Add Claim" option from the main menu.  
 **Precondition:** Claimant knows name, starting date of travel, and ending date of travel. The ending date of travel must be equal to or later than than the starting date of travel.  
 **Postcondition:** On success, the claimant is returned to the main listing of expense claims and the newly created expense claim will be displayed in the list.  
-**User Stories Referenced:** US01.01.01, US01.02.01
+**User Stories Referenced:** US01.01.01, US01.02.01  
+**Tests Referenced:** ExpenseClaimTests - Test 1.1  
 
    |    Basic Flow      
 ---|---------------------
@@ -61,8 +62,6 @@
 4   | If claimant taps Cancel button instead of Done button
 4.1 | Application returns to main expenses list without adding the new expense claim.
 
-**NEED TEST REFERENCES HERE**
-
 #### 1.2. List Expense Claims
 
 **Participating Actors:** Claimant  
@@ -71,6 +70,7 @@
 **Precondition:** Claimant has added at least one expense claim.  
 **Postcondition:** List of expense claims is displayed.  
 **User Stories Referenced:** US02.01.01, US02.02.01  
+**Tests Referenced:** ExpenseClaimTests - Test 1.2 
 
    |    Basic Flow      
 ---|---------------------
@@ -84,8 +84,6 @@
 2.2 | User adds an expense claim (Use Case 1.1)
 2.2 | Application returns to step 2.
 
-**NEED TEST REFERENCES HERE**
-
 #### 1.3. View Details for an Expense Claim
 
 **Participating Actors:** Claimant  
@@ -94,13 +92,12 @@
 **Precondition:** None.  
 **Postcondition:** Detailed information for the expense claim is displayed.  
 **User Stories Referenced:** US01.03.01  
+**Tests Referenced:** ExpenseClaimTests - Test 1.3 
 
    |    Basic Flow      
 ---|---------------------
 1  | Claimant taps on an expense claim from the expense claims list.
 2  | Detailed information for the expense claim is displayed.
-
-**NEED TEST REFERENCES HERE**
 
 #### 1.4. Edit an Expense Claim
 
@@ -132,6 +129,7 @@
 **Precondition:** Claim is editable (i.e. the claim is in progress or has been returned)  
 **Postcondition:** Date field is updated with the new date.    
 **User Stories Referenced:** US04.06.01  
+**Tests Referenced:** ExpenseClaimTests - Test 1.4.1 
 
    |    Basic Flow      
 ---|---------------------
@@ -140,8 +138,6 @@
 3  | Claimant selects a new date from the date picker.
 4  | Claimant taps the "Done" button.
 5  | Date picker dialog closes, and the date is updated in the date field.
-
-**NEED TEST REFERENCES HERE**
 
 ##### 1.4.2. Add/Edit/Delete Expense Items
 
@@ -155,6 +151,7 @@ This is covered in detail in [Section 3](#3-expense-items).
 **Precondition:** Claim is editable (i.e. the claim is in progress or has been returned)  
 **Postcondition:** New tag is added to the list of tags for the expense claim.      
 **User Stories Referenced:** US04.06.01, US03.01.01  
+**Tests Referenced:** ExpenseClaimTests - Test 1.4.3 
 
    |    Basic Flow      
 ---|---------------------
@@ -170,8 +167,6 @@ This is covered in detail in [Section 3](#3-expense-items).
 4.1 | Application alerts the user that the tag name they enter already exists.
 4.2 | Return to step 3.
 
-**NEED TEST REFERENCES HERE**
-
 ##### 1.4.4. Delete Tags 
 
 **Participating Actors:** Claimant  
@@ -179,7 +174,8 @@ This is covered in detail in [Section 3](#3-expense-items).
 **Trigger:** Claimant taps and holds on a tag from the list and taps the delete button from the contextual action bar.  
 **Precondition:** None.  
 **Postcondition:** Tag is removed from the list, and does not appear on subsequent launches of the application (i.e. the deletion is persisted)  
-**User Stories Referenced:** US04.06.01
+**User Stories Referenced:** US04.06.01  
+**Tests Referenced:** ExpenseClaimTests - Test 1.4.4 
 
    |    Basic Flow      
 ---|---------------------
@@ -188,8 +184,6 @@ This is covered in detail in [Section 3](#3-expense-items).
 3  | User taps on the delete button from the contextual action bar.
 4  | Tag is removed from the list.
 
-**NEED TEST REFERENCES HERE**
-
 ##### 1.4.5. Add Destinations
 
 **Participating Actors:** Claimant  
@@ -197,9 +191,8 @@ This is covered in detail in [Section 3](#3-expense-items).
 **Trigger:** Claimant taps on the "Add Destination" button.  
 **Precondition:** Claim is editable (i.e. the claim is in progress or has been returned)  
 **Postcondition:** New destination is added to the list of tags for the expense claim.      
-**User Stories Referenced:** US04.06.01
-
-**NEED TEST REFERENCES HERE**
+**User Stories Referenced:** US04.06.01  
+**Tests Referenced:** ExpenseClaimTests - Test 1.4.5 
 
    |    Basic Flow      
 ---|---------------------
@@ -215,8 +208,6 @@ This is covered in detail in [Section 3](#3-expense-items).
 4.1 | Application alerts the user that the destination name they entered already exists.
 4.2 | Return to step 3.
 
-**NEED TEST REFERENCES HERE**
-
 ##### 1.4.6. Delete Destinations
 
 **Participating Actors:** Claimant  
@@ -224,7 +215,8 @@ This is covered in detail in [Section 3](#3-expense-items).
 **Trigger:** Claimant taps and holds on a destination from the list and taps the delete button from the contextual action bar.  
 **Precondition:** None.  
 **Postcondition:** Destination is removed from the list, and does not appear on subsequent launches of the application (i.e. the deletion is persisted)  
-**User Stories Referenced:** US04.06.01
+**User Stories Referenced:** US04.06.01  
+**Tests Referenced:** ExpenseClaimTests - Test 1.4.6 
 
    |    Basic Flow      
 ---|---------------------
@@ -232,8 +224,6 @@ This is covered in detail in [Section 3](#3-expense-items).
 2  | Application shows the contextual action bar.
 3  | User taps on the delete button from the contextual action bar.
 4  | Destination is removed from the list.
-
-**NEED TEST REFERENCES HERE**
 
 #### 1.5. Delete an Expense Claim
 
@@ -243,6 +233,7 @@ This is covered in detail in [Section 3](#3-expense-items).
 **Precondition:** None.  
 **Postcondition:** Claim is removed from the list, and does not appear on subsequent launches of the application (i.e. the deletion is persisted)  
 **User Stories Referenced:** US01.05.01  
+**Tests Referenced:** ExpenseClaimTests - Test 1.5 
 
    |    Basic Flow      
 ---|---------------------
@@ -250,8 +241,6 @@ This is covered in detail in [Section 3](#3-expense-items).
 2  | Application shows the contextual action bar.
 3  | User taps on the delete button from the contextual action bar.
 4  | Claim is removed from the list.
-
-**NEED TEST REFERENCES HERE**
 
 ### 2. Tags
 
@@ -262,7 +251,8 @@ This is covered in detail in [Section 3](#3-expense-items).
 **Trigger:** Claimant chooses the “Manage Tags” option from the expense claim list options menu.        
 **Precondition:** None.       
 **Postcondition:** Application shows a list of global tags.  
-**User Stories Referenced:** US03.02.01
+**User Stories Referenced:** US03.02.01  
+**Tests Referenced:** ClaimTagsTests - Test 2.1 
     
    |    Basic Flow      
 ---|---------------------
@@ -276,10 +266,6 @@ This is covered in detail in [Section 3](#3-expense-items).
 2.2 | User adds a tag (Use Case 2.2)
 2.2 | Application returns to step 2.
 
-```java
-Test 2_1
-```
-
 #### 2.2. Adding a Tag
 
 **Participating Actors:** Claimant    
@@ -287,7 +273,8 @@ Test 2_1
 **Trigger:** Claimant taps "Add Tag" button in the list of global tags.       
 **Precondition:** Claimant knows the tag they want to add.       
 **Postcondition:** On success, the newly added tag is displayed in the list.  
-**User Stories Referenced:** US03.02.01
+**User Stories Referenced:** US03.02.01  
+**Tests Referenced:** ClaimTagsTests - Test 2.2 
     
    |    Basic Flow      
 ---|---------------------
@@ -303,10 +290,6 @@ Test 2_1
 4.1 | Application alerts the user that the tag name they enter already exists.
 4.2 | Return to step 3.  
 
-```java
-Test 2_3
-```
-
 #### 2.3. Renaming a Tag
 
 **Participating Actors:** Claimant    
@@ -314,7 +297,8 @@ Test 2_3
 **Trigger:** Claimant taps and holds on a tag from the list and taps the rename button from the contextual action bar.  
 **Precondition:** Claimant knows the new name they want for the tag.    
 **Postcondition:** Tag name is updated in the list.  
-**User Stories Referenced:** US03.02.01    
+**User Stories Referenced:** US03.02.01  
+**Tests Referenced:** ClaimTagsTests - Test 2.3   
 
    |    Basic Flow      
 ---|---------------------
@@ -332,10 +316,6 @@ Test 2_3
 6.1 | Application alerts the user that the tag name they enter already exists.
 6.2 | Return to step 5.  
 
-```java
-Test 2_3
-```
- 
 #### 2.4. Deleting a Tag
 
 **Participating Actors:** Claimant    
@@ -343,7 +323,8 @@ Test 2_3
 **Trigger:** Claimant taps and holds on a tag from the list and taps the delete button from the contextual action bar.  
 **Precondition:** None.  
 **Postcondition:** Tag is removed from the list, and does not appear on subsequent launches of the application (i.e. the deletion is persisted)  
-**User Stories Referenced:** US03.02.01
+**User Stories Referenced:** US03.02.01  
+**Tests Referenced:** ClaimTagsTests - Test 2.4 
 
    |    Basic Flow      
 ---|---------------------
@@ -351,10 +332,6 @@ Test 2_3
 2  | Application shows the contextual action bar.
 3  | User taps on the delete button from the contextual action bar.
 4  | Tag is removed from the list.
-
-```java
-Test 2_3
-```
 
 #### 2.5. Filter Expense Claims by Tags
 
@@ -372,9 +349,7 @@ Test 2_3
 3  | Claimant taps Done button to confirm the filtering options. 
 4  | Application returns to expense claims list filtered by the chosen tags.  
 
-```java
-Test 2_4
-```
+**NEEDS TEST**
 
 ### 3. Expense Items
 #### 3.1. Create Expense Item
@@ -385,6 +360,7 @@ Test 2_4
 **Precondition:** Expense item already exists.  
 **Postcondition:** On success, the claimant is returned to the expense item and the newly created expense item will be created and displayed in the list of expense items.  
 **User Stories Referenced:** US04.01.01, US04.02.01, US04.03.01, US06.01.01, US06.04.01  
+**Tests Referenced:** ExpenseItemTests - Test 3.1  
 
    |    Basic Flow      
 ---|---------------------
@@ -408,10 +384,6 @@ Test 2_4
 8    | If claimant taps Cancel button instead of Done button
 8.1  | Application returns to claim summary without adding the new expense item.
 
-```java
-Test 3_1
-```
-
 #### 3.2. List Expense Items
 
 **Participating Actors:** Claimant  
@@ -420,6 +392,7 @@ Test 3_1
 **Precondition:** Claimant has added at least one expense item.  
 **Postcondition:** List of expense items is displayed.  
 **User Stories Referenced:** US05.01.01  
+**Tests Referenced:** ExpenseItemTests - Test 3.2, 3.3, 3.4  
 
    |    Basic Flow      
 ---|---------------------
@@ -433,10 +406,6 @@ Test 3_1
 2.2 | User adds an expense item (Use Case 4.1)  
 2.2 | Application returns to step 2.  
 
-```java
-Test 3_2, Test 3_3, Test 3_4
-```
-
 #### 3.3. View Details for an Expense Item
 
 **Participating Actors:** Claimant  
@@ -444,16 +413,13 @@ Test 3_2, Test 3_3, Test 3_4
 **Trigger:** Claimant taps on an expense item from the expense items list in the expense claim detail screen.  
 **Precondition:** The expense item exists.  
 **Postcondition:** Detailed information for the expense item is displayed.  
-**User Stories Referenced:** US04.05.01, US06.02.01
+**User Stories Referenced:** US04.05.01, US06.02.01  
+**Tests Referenced:** ExpenseItemTests - Test 3.5, ClaimStatusTests - Test 4.1  
 
    |    Basic Flow      
 ---|---------------------
 1  | Claimant taps on an expense item from the expense items list.
 2  | Detailed information for the expense item is displayed.
-
-```java
-Test 3_5, Test 4_1
-```
 
 #### 3.4. Edit an Expense Item
 
@@ -470,6 +436,7 @@ Test 3_5, Test 4_1
 **Precondition:** Claim is editable (i.e. the claim is in progress or has been returned) and the expense item exists.  
 **Postcondition:** Detailed information for the item is displayed and the user can make changes to that information.  
 **User Stories Referenced:** US01.04.01, US04.01.01, US04.06.01, US04.07.01, US06.01.01, US06.03.01, US06.04.01, US07.01.01  
+**Tests Referenced:** ExpenseItemTests - Test 3.6  
 
    |    Basic Flow      
 ---|---------------------
@@ -484,10 +451,6 @@ Test 3_5, Test 4_1
 3.1 | A visual message is displayed, informing the user that the file is too large and was not saved.
 3.2 | Application returns to the expense detail view without making changes.
 
-```java
-Test 3_6
-```
-
 #### 3.5. Delete an Expense Item
 
 **Participating Actors:** Claimant  
@@ -496,6 +459,7 @@ Test 3_6
 **Precondition:** Claim is editable (i.e. the claim is in progress or has been returned) and the expense item exists.  
 **Postcondition:** Expense item is removed from the list, and does not appear on subsequent launches of the application (i.e. the deletion is persisted)  
 **User Stories Referenced:** US01.04.01, US04.07.01  
+**Tests Referenced:** ExpenseItemTests - Test 3.7  
 
    |    Basic Flow      
 ---|---------------------
@@ -503,10 +467,6 @@ Test 3_6
 2  | Application shows the contextual action bar.
 3  | User taps on the delete button from the contextual action bar.
 4  | Expense is removed from the list.
-
-```java
-Test 3_7
-```
 
 ### 4. Claim Statuses
 #### 4.1. Submit Claim 
@@ -517,6 +477,7 @@ Test 3_7
 **Precondition:** Claim is complete.  
 **Postcondition:** On success, the claim is sent for approval and claim is denoted as submitted.  
 **User Stories Referenced:** US07.01.01, US07.02.01  
+**Tests Referenced:** ClaimStatusTests - Test 4.1   
 
    |    Basic Flow      
 ---|---------------------
@@ -534,10 +495,6 @@ Test 3_7
 4.1b | A visual message is displayed, informing the user that expense items are incomplete.
 4.2b | Application opens to the expense items view without submitting.
 
-```java
-Test 4_1
-```
-
 #### 4.2. View Approval Details
 
 **Participating Actors:** Claimant  
@@ -545,7 +502,8 @@ Test 4_1
 **Trigger:** Claimant taps on an expense claim from the expense claims list.  
 **Precondition:** Claim has been returned from submission and the approver has added comments.    
 **Postcondition:** The details view of claim is shown with completed fields for approver name and any comments by the approver  
-**User Stories Referenced:** US07.05.01, US01.03.01 
+**User Stories Referenced:** US07.05.01, US01.03.01  
+**Tests Referenced:** ClaimStatusTests - Test 4.2  
 
    |    Basic Flow      
 ---|---------------------
@@ -558,10 +516,6 @@ Test 4_1
 2.1 | Claim details screen is displayed.
 2.2 | No info present for approver name or comments.
 
-```Java
-Test 4_2
-```
-
 ### 5. Expense Claims/ Approval
 #### 5.1. List All Submitted Expense Claims
 
@@ -570,7 +524,8 @@ Test 4_2
 **Trigger:** Approver taps button that lists all expense claims.   
 **Precondition:** There are submitted valid expense claims.  
 **Postcondition:** On success, Approver sees a list of all expense claims that contains all information about it as well.  
-**User Stories Referenced:** US08.01.01,  US08.03.01  
+**User Stories Referenced:** US08.01.01, US08.03.01  
+**Tests Referenced:** ApprovalTests - Test 5.1  
 
    |    Basic Flow      
 ---|---------------------
@@ -584,10 +539,6 @@ Test 4_2
 ----|---------------------
 4   | No claims have been submitted
 
-```java
-Test 5_1
-```
-
 #### 5.2 Sort the Viewing Order of Expense Claims
 
 **Participating Actors:** Approver.  
@@ -596,6 +547,7 @@ Test 5_1
 **Precondition:** Valid dates on existing expense claims.  
 **Postcondition:** The expense claims list changes the order to Approver's choice.  
 **User Stories Referenced:** US08.02.01, US08.04.01  
+**Tests Referenced:** ApprovalTests - Test 5.2.1, 5.2.2  
 
    |    Basic Flow      
 ---|---------------------
@@ -613,10 +565,6 @@ Test 5_1
 ----|---------------------
 4   | Invalid travel dates
 
-```java
-Test 5_2_1 and test 5_2_2
-```
-
 #### 5.3 Edit Comments and Receipts of Expense Claims
 
 **Participating Actors:** Approver  
@@ -625,6 +573,7 @@ Test 5_2_1 and test 5_2_2
 **Precondition:** The expense claim is still under the "submitted" status.   
 **Postcondition:** A photographic receipt or comment is successfully attached to the expense claim.  
 **User Stories Referenced:** US08.05.01, US08.07.01  
+**Tests Referenced:** ApprovalTests - Test 5.3.1, 5.3.2  
 
     |    Basic Flow
 ----|---------------------
@@ -640,10 +589,6 @@ Test 5_2_1 and test 5_2_2
 6.2  |System opens up a text field for the user
 7.2  |User types their comment confirms their comment
 
-```java
-Test 5_3_1 and test 5_3_2
-```
-
 #### 5.4 Approve or Disapprove an Expense Claim
 
 **Participating Actors:** Approver  
@@ -652,6 +597,7 @@ Test 5_3_1 and test 5_3_2
 **Precondition:** The expense claim is valid and not already approved.  
 **Postcondition:** The status of the expense claim changes from submitted to approved or disapproved. The approver's name is signed tot he expense claim.  
 **User Stories Referenced:** US08.07.01, US08.08.01, US07.03.01, US07.04.01  
+**Tests Referenced:** ApprovalTests - Test 5.4.1, 5.4.2  
 
     |    Basic Flow
 ----|---------------------
@@ -659,18 +605,15 @@ Test 5_3_1 and test 5_3_2
 2   |	User opens a menu to decide approve or disapprove
 3   |  System changes the status of the expense claim to the user's choice and signing the current approver's name to the expense claim.
 
-```java
-Test 5_4_1 and test 5_4_2
-```
-
 #### 5.5 Prevent Users from Approving their Own Expense Claims
-**Use Case Name:**	ReturnApprove        
+**Use Case Name:** ReturnApprove        
 **Participating Actors:** Approver	  
-**Goal:**	Prevent an approver from returning or approving their own expense claims  
-**Trigger:**	Approver attempts to approve their own expense claim they made as a claimant  
-**Precondition:**	The approver has submitted an existing expense claim made by them and it has not been approved yet  
-**Postcondition:**	The approver is declined the permission to approve their own claim  
-**User Stories Refrenced:**	US08.09.01  
+**Goal:** Prevent an approver from returning or approving their own expense claims  
+**Trigger:** Approver attempts to approve their own expense claim they made as a claimant  
+**Precondition:** The approver has submitted an existing expense claim made by them and it has not been approved yet  
+**Postcondition:** The approver is declined the permission to approve their own claim  
+**User Stories Refrenced:** US08.09.01  
+**Tests Referenced:** ApprovalTests - Test 5.5  
 
     |    Basic Flow
 ----|---------------------
@@ -678,11 +621,6 @@ Test 5_4_1 and test 5_4_2
 2   |User switches to an Approver
 3   |User attempts to approve their own expense claim
 4   |System rejects the users action and displays a box saying “You cannot approve your own claims”
-
-```java
-Test 5_5
-```
-
 
 ### 6. Expense Claims/ Offline
 #### 6.1 Add/Edit Expense Claims Offline
@@ -694,14 +632,11 @@ When connected with the internet again, have the updated details pushed.
 **Trigger:** When connectivity to the internet is available.  
 **Precondition:** User's device is not connected to the internet. Changes to expense claims are made.  
 **Postcondition:** Claimant's changes are successfully pushed after connecting to the internet  
-**User Stories Referenced:** US09.01.01
+**User Stories Referenced:** US09.01.01  
+**Tests Referenced:** OfflineTests - Test 6.1  
 
     |    Basic Flow
 ----|---------------------
 1   |	User adds or makes changes to expense claims while offline
 2   |	System saves changes locally
 3   |  System pushes changes once internet conenctivity is established
-
-```java
-Test 6_1
-```
