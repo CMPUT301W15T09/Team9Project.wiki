@@ -367,8 +367,6 @@ This is covered in detail in [Section 3](#3-expense-items).
 3  | Claimant taps Done button to confirm the filtering options. 
 4  | Application returns to expense claims list filtered by the chosen tags.  
 
-**NEEDS TEST**
-
 ### 3. Expense Items
 #### 3.1. Create Expense Item
 
