@@ -607,24 +607,24 @@ This is covered in detail in [Section 3](#3-expense-items).
 6.2  |System opens up a text field for the user
 7.2  |User types their comment confirms their comment
 
-#### 5.4 Approve or Disapprove an Expense Claim
+#### 5.4. Approve or Disapprove an Expense Claim
 
 **Participating Actors:** Approver  
 **Goal:** Change the submitted expense claim status to either approved or unapproved. Afterwards, the approver's name is signed to the expense claim automatically.           
-**Trigger:** Approver selects an expense claim which opens up a menu to approve or disapproved   
+**Trigger:** Approver selects an expense claim, which opens up a menu to approve or disapprove   
 **Precondition:** The expense claim is valid and not already approved.  
-**Postcondition:** The status of the expense claim changes from submitted to approved or disapproved. The approver's name is signed tot he expense claim.  
+**Postcondition:** The status of the expense claim changes from submitted to approved or disapproved. The approver's name is signed to the expense claim.  
 **User Stories Referenced:** US08.07.01, US08.08.01, US07.03.01, US07.04.01   
 **Tests Referenced:** ApprovalTests - Test 5.4.1, 5.4.2  
 
     |    Basic Flow
 ----|---------------------
-1   |	User selects an expense claim
-2   |	User opens a menu to decide approve or disapprove
-3   |  System changes the status of the expense claim to the user's choice and signing the current approver's name to the expense claim.
+1   | User selects an expense claim
+2   | User opens a menu to decide approve or disapprove
+3   | System changes the status of the expense claim to the user's choice and signing the current approver's name to the expense claim.
 
 #### 5.5 Prevent Users from Approving their Own Expense Claims
-**Use Case Name:** ReturnApprove        
+   
 **Participating Actors:** Approver	  
 **Goal:** Prevent an approver from returning or approving their own expense claims  
 **Trigger:** Approver attempts to approve their own expense claim they made as a claimant  
