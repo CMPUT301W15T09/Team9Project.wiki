@@ -32,10 +32,10 @@
   - [4.2. View Approval Details](#42-view-approval-details)
 - [5. Expense Claims/ Approval](#5-expense-claims-approval)
   - [5.1. List All Submitted Expense Claims](#51-list-all-submitted-expense-claims)
-  - [5.2 Sort the Viewing Order of Expense Claims](#52-sort-the-viewing-order-of-expense-claims)
-  - [5.3 Edit Comments and Receipts of Expense Claims](#53-edit-comments-and-receipts-of-expense-claims)
-  - [5.4 Approve or Disapprove an Expense Claim](#54-approve-or-disapprove-an-expense-claim)
-  - [5.5 Prevent Users from Approving their Own Expense Claims](#55-prevent-users-from-approving-their-own-expense-claims)
+  - [5.2. Sort the Viewing Order of Expense Claims](#52-sort-the-viewing-order-of-expense-claims)
+  - [5.3. Edit Comments and Receipts of Expense Claims](#53-edit-comments-and-receipts-of-expense-claims)
+  - [5.4. Approve or Disapprove an Expense Claim](#54-approve-or-disapprove-an-expense-claim)
+  - [5.5. Prevent Users from Approving their Own Expense Claims](#55-prevent-users-from-approving-their-own-expense-claims)
 - [6. Expense Claims/ Offline](#6-expense-claims-offline)
   - [6.1 Add/Edit Expense Claims Offline](#61-addedit-expense-claims-offline)
 
@@ -557,7 +557,7 @@ This is covered in detail in [Section 3](#3-expense-items).
 ----|---------------------
 4   | No claims have been submitted
 
-#### 5.2 Sort the Viewing Order of Expense Claims
+#### 5.2. Sort the Viewing Order of Expense Claims
 
 **Participating Actors:** Approver.  
 **Goal:** Approver can change the listing order of expense claims by date of travel or order of entry. From there it can be further sorted into more recent or oldest.   
@@ -583,7 +583,7 @@ This is covered in detail in [Section 3](#3-expense-items).
 ----|---------------------
 4   | Invalid travel dates
 
-#### 5.3 Edit Comments and Receipts of Expense Claims
+#### 5.3. Edit Comments and Receipts of Expense Claims
 
 **Participating Actors:** Approver  
 **Goal:** A photographic receipt or comment is added to a expense claim by the approver  
@@ -623,7 +623,7 @@ This is covered in detail in [Section 3](#3-expense-items).
 2   | User opens a menu to decide approve or disapprove
 3   | System changes the status of the expense claim to the user's choice and signing the current approver's name to the expense claim.
 
-#### 5.5 Prevent Users from Approving their Own Expense Claims
+#### 5.5. Prevent Users from Approving their Own Expense Claims
    
 **Participating Actors:** Approver	  
 **Goal:** Prevent an approver from returning or approving their own expense claims  
