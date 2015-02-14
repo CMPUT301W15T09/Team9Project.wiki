@@ -580,31 +580,38 @@ This is covered in detail in [Section 3](#3-expense-items).
 6.1 | Approver chooses **Descending**
 7  | Application sorts the expense claims based on user's choice
 
-#### 5.3. Edit Comments and Receipts of Expense Claims
+#### 5.3. View Receipt on an Expense Item   
+**Participating Actors:** Approver    
+**Goal:** Receipts on expense items can be viewed by an approver.   
+**Trigger:** Approver selects "view receipt" from the contextual menu.   
+**Precondition:** The expense claim is marked as "submitted."   
+**Postcondition:** The attached receipt is opened for viewing.   
+**User Stories Referenced:** US08.05.01    
+**Tests Referenced:** ApprovalTests - Test 5.3.2   
 
-**Participating Actors:** Approver  
-**Goal:** A photographic receipt or comment is added to a expense claim by the approver  
-**Trigger:** Approver taps the add button.   
-**Precondition:** The expense claim is still under the "submitted" status.   
-**Postcondition:** A photographic receipt or comment is successfully attached to the expense claim.  
-**User Stories Referenced:** US08.05.01, US08.06.01    
-**Tests Referenced:** ApprovalTests - Test 5.3.1, 5.3.2  
+   |    Basic Flow       
+---|---------------------   
+1  | Approver taps on an Expense Item   
+2  | Approver long-presses the receipt image and selects "view receipt" from the contextual pop-up menu.   
+3  | A large view of the receipt is displayed on screen for close viewing.   
 
-    |    Basic Flow
-----|---------------------
-1   | Approver selects an expense claim from the list
-2   | Application opens up the expense claim and its details
-3   | Approver taps add button
-4   | Application spawns a menu with two buttons saying "photo reciept" and "comment"
-5.1 | Approver chooses photo reciept
-6.1 | Application opens photo stream library
-7.1 | Approver chooses picture and confirms
-8.1 | Application attaches the photo to the expense claim
-5.2 | Approver chooses comment
-6.2 | Application opens up a text field for the user
-7.2 | Approver types their comment confirms their comment
+#### 5.4. Edit Comments of Expense Claims   
 
-#### 5.4. Approve or Return an Expense Claim
+**Participating Actors:** Approver   
+**Goal:** Comments can be made to a submitted expense claim by an approver.   
+**Trigger:** Approver taps in the comment field of the expense claim.    
+**Precondition:** The expense claim is marked as "submitted."   
+**Postcondition:** Approver comments are successfully attached to the expense claim.   
+**User Stories Referenced:** US08.06.01    
+**Tests Referenced:** ApprovalTests - Test 5.3.1   
+
+   |    Basic Flow   
+---|---------------------   
+1  | Approver selects an expense claim from the list.   
+2  | Application opens up the expense claim and its details.   
+3  | Approver taps in the comment field at the bottom of the screen and adds or edits their comment.   
+
+#### 5.5. Approve or Return an Expense Claim   
 
 **Participating Actors:** Approver  
 **Goal:** Change the submitted expense claim status to either approved or returned. Afterwards, the approver's name is signed to the expense claim automatically.           
@@ -616,11 +623,11 @@ This is covered in detail in [Section 3](#3-expense-items).
 
     |    Basic Flow
 ----|---------------------
-1   | Approver selects an expense claim from the list to open the detail screen
-2   | Approver taps the "Approve" or "Return" button to approve or return the claim
+1   | Approver selects an expense claim from the list to open the detail screen.
+2   | Approver taps the "Approve" or "Return" button to approve or return the claim.
 3   | System changes the status of the expense claim based on the option selected and signs the current approver's name to the expense claim.
 
-#### 5.5. Prevent Users from Approving their Own Expense Claims
+#### 5.6. Prevent Users from Approving their Own Expense Claims
    
 **Participating Actors:** Approver	  
 **Goal:** Prevent an approver from returning or approving their own expense claims  
