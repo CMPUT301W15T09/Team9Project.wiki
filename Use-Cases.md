@@ -2,7 +2,6 @@
 
 ### Table of Contents
 
-- [Table of Contents](#table-of-contents)
 - [1. Expense Claims](#1-expense-claims)
   - [1.1. Create Expense Claim](#11-create-expense-claim)
   - [1.2. List Expense Claims](#12-list-expense-claims)
@@ -15,6 +14,7 @@
     - [1.4.5. Add Destinations](#145-add-destinations)
     - [1.4.6. Delete Destinations](#146-delete-destinations)
   - [1.5. Delete an Expense Claim](#15-delete-an-expense-claim)
+  - [1.6. Persist Expense Claim Data](#16-persist-expense-claim-data)
 - [2. Tags](#2-tags)
   - [2.1. Listing Tags](#21-listing-tags)
   - [2.2. Adding a Tag](#22-adding-a-tag)
@@ -35,6 +35,7 @@
   - [5.2 Sort the Viewing Order of Expense Claims](#52-sort-the-viewing-order-of-expense-claims)
   - [5.3 Edit Comments and Receipts of Expense Claims](#53-edit-comments-and-receipts-of-expense-claims)
   - [5.4 Approve or Disapprove an Expense Claim](#54-approve-or-disapprove-an-expense-claim)
+  - [5.5 Prevent Users from Approving their Own Expense Claims](#55-prevent-users-from-approving-their-own-expense-claims)
 - [6. Expense Claims/ Offline](#6-expense-claims-offline)
   - [6.1 Add/Edit Expense Claims Offline](#61-addedit-expense-claims-offline)
 
