@@ -1,5 +1,7 @@
 ###Terms
 
+**Application:** The expense tracker application for Android being developed in this project.
+
 **Approver:** a User who may view all recorded expense claims and the individual expense items, but may not edit them. Approvers may approve or return expense claims, and set their name as the approver of the claim. They may leave comments but not edit the information.
 
 **Category:** an identifier used to classify the type of expense; consisting of air fare, ground transport, vehicle rental, private automobile, fuel, parking, registration, accommodation, meal, or supplies.
