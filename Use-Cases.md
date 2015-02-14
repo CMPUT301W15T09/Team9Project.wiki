@@ -34,7 +34,7 @@
   - [5.1. List All Submitted Expense Claims](#51-list-all-submitted-expense-claims)
   - [5.2. Sort the Viewing Order of Expense Claims](#52-sort-the-viewing-order-of-expense-claims)
   - [5.3. View Receipt on an Expense Item] (#53-view-receipt-on-an-expense-item)  
-  - [5.4  Edit Comments of Expense Claims](#54-edit-comments-on-expense-claims)
+  - [5.4  Edit Comments of Expense Claims](#54-edit-comments-of-expense-claims)  
   - [5.5. Approve or Return an Expense Claim](#54-approve-or-return-an-expense-claim)
   - [5.6. Prevent Users from Approving their Own Expense Claims](#55-prevent-users-from-approving-their-own-expense-claims)
 - [6. Expense Claims/ Offline](#6-expense-claims-offline)
