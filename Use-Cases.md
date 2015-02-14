@@ -590,7 +590,7 @@ This is covered in detail in [Section 3](#3-expense-items).
 **Trigger:** Approver taps the add button.   
 **Precondition:** The expense claim is still under the "submitted" status.   
 **Postcondition:** A photographic receipt or comment is successfully attached to the expense claim.  
-**User Stories Referenced:** US08.05.01, US08.07.01  
+**User Stories Referenced:** US08.05.01, US08.06.01    
 **Tests Referenced:** ApprovalTests - Test 5.3.1, 5.3.2  
 
     |    Basic Flow
@@ -614,7 +614,7 @@ This is covered in detail in [Section 3](#3-expense-items).
 **Trigger:** Approver selects an expense claim which opens up a menu to approve or disapproved   
 **Precondition:** The expense claim is valid and not already approved.  
 **Postcondition:** The status of the expense claim changes from submitted to approved or disapproved. The approver's name is signed tot he expense claim.  
-**User Stories Referenced:** US08.07.01, US08.08.01, US07.03.01, US07.04.01  
+**User Stories Referenced:** US08.07.01, US08.08.01, US07.03.01, US07.04.01   
 **Tests Referenced:** ApprovalTests - Test 5.4.1, 5.4.2  
 
     |    Basic Flow
