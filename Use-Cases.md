@@ -360,6 +360,7 @@ This is covered in detail in [Section 3](#3-expense-items).
 **Precondition:** Claimant knows the tags to filter by.       
 **Postcondition:** The expense claims list is filtered using the chosen tags.  
 **User Stories Referenced:** US03.03.01
+**Tests Referenced:** ClaimTagsTests - Test 2.5 
 
    |    Basic Flow      
 ---|---------------------       
