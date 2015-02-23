@@ -1,1 +1,1 @@
-![UML Diagram](https://raw.githubusercontent.com/CMPUT301W15T09/Team9Project/master/doc/UML.png)
+[![UML Diagram](https://raw.githubusercontent.com/CMPUT301W15T09/Team9Project/master/doc/UML.png)](https://raw.githubusercontent.com/CMPUT301W15T09/Team9Project/master/doc/UML.png)
