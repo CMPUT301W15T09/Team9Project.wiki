@@ -67,11 +67,11 @@
 #### 1.2. List Expense Claims
 
 **Participating Actors:** Claimant  
-**Goal:** Claimant sees a list of expense claims ordered by starting date in ascending order, each of which shows the starting date of travel, destination(s) of travel, status, tags, and total currency amounts.  
+**Goal:** Claimant sees a list of expense claims ordered by starting date in ascending order, each of which shows the starting date of travel, destination(s) of travel, status, tags, total currency amounts, and colour coded claims based off the distance of the first destination geolocation to the home geolocation.
 **Trigger:** Claimant opens the application.  
 **Precondition:** Claimant has added at least one expense claim.  
 **Postcondition:** List of expense claims is displayed.  
-**User Stories Referenced:** US02.01.01, US02.02.01  
+**User Stories Referenced:** US02.01.01, US02.02.01, US02.03.01  
 **Tests Referenced:** ExpenseClaimTests - Test 1.2 
 
    |    Basic Flow      
@@ -85,6 +85,7 @@
 2.1 | Placeholder message is displayed indicating that the user should add an expense claim.
 2.2 | Claimant adds an expense claim (Use Case 1.1)
 2.2 | Application returns to step 2.
+
 
 #### 1.3. View Details for an Expense Claim
 
@@ -227,6 +228,29 @@ This is covered in detail in [Section 3](#3-expense-items).
 3  | Claimant taps on the delete button from the contextual action bar.
 4  | Destination is removed from the list.
 
+##### 1.4.7. Attach Geolocation
+
+**Participating Actors:** Claimant  
+**Goal:** Claimant attaches a geolocation to their expense claim by GPS or manually choosing from a map.  
+**Trigger:** Claimant taps "Attach Geolocation" button in the top right drop down menu. Then they choose either "Current location" (v.i.a GPS) or "Manually" (v.i.a map).  
+**Precondition:** None.  
+**Postcondition:** The chosen geolocation is attached to the expense claim.  
+**User Stories Referenced:** US01.07.01  
+**Tests Referenced:** ExpenseClaimTests - Test 1.4.7 
+
+   |    Basic Flow      
+---|---------------------
+1  | Claimant taps the "Attach Geolocation" button. 
+2  | Application asks "Current location" or "Manually"
+3.1| Claimant chooses "Current location". 
+4.1| Application takes current location by GPS.
+3.2| Claimant chooses "Manually".
+4.2| Application takes user to a map for them to choose a location.
+4.3| User chooses taps a location from the map.
+5  | Application shows the chosen location in decimal form and asks the user to accept or cancel.
+6  | Claimant taps on accept.
+7  | Geolocation is attached to the expense claim.
+
 #### 1.5. Delete an Expense Claim
 
 **Participating Actors:** Claimant  
@@ -359,7 +383,7 @@ This is covered in detail in [Section 3](#3-expense-items).
 **Trigger:** Claimant chooses the “Filter” option from the expense claim list options menu.  
 **Precondition:** Claimant knows the tags to filter by.       
 **Postcondition:** The expense claims list is filtered using the chosen tags.  
-**User Stories Referenced:** US03.03.01
+**User Stories Referenced:** US03.03.01  
 **Tests Referenced:** ClaimTagsTests - Test 2.5 
 
    |    Basic Flow      
@@ -405,7 +429,7 @@ This is covered in detail in [Section 3](#3-expense-items).
 #### 3.2. List Expense Items
 
 **Participating Actors:** Claimant  
-**Goal:** Claimant sees a list of expense items for a claim, in order of entry, showing for each expense item: the date the expense was incurred, the category, the textual description, amount spent, unit of currency, whether there is a photographic receipt, and incompleteness indicator.  
+**Goal:** Claimant sees a list of expense items for a claim, in order of entry, showing for each expense item: the date the expense was incurred, the category, the textual description, amount spent, unit of currency, whether there is a photographic receipt, whether there is an attached geolocation, and incompleteness indicator.  
 **Trigger:** Claimant taps on an expense claim from the expense claims list.  
 **Precondition:** Claimant has added at least one expense item.  
 **Postcondition:** List of expense items is displayed.  
@@ -449,11 +473,12 @@ This is covered in detail in [Section 3](#3-expense-items).
 * Changing the date incurred
 * Changing the amount spent and unit of currency
 * Add/Edit/Delete any attached photographic receipt
+* Attach a Geolocation by GPS or map
 
 **Trigger:** Claimant taps on an expense item from the expense items list in the expense claim detail screen.  
 **Precondition:** Claim is editable (i.e. the claim is in progress or has been returned) and the expense item exists.  
 **Postcondition:** Detailed information for the item is displayed and the user can make changes to that information.  
-**User Stories Referenced:** US01.04.01, US04.01.01, US04.06.01, US04.07.01, US06.01.01, US06.03.01, US06.04.01, US07.01.01  
+**User Stories Referenced:** US01.04.01, US04.01.01, US04.06.01, US04.09.01, US04.07.01, US06.01.01, US06.03.01, US06.04.01, US07.01.01  
 **Tests Referenced:** ExpenseItemTests - Test 3.6  
 
    |    Basic Flow      
@@ -637,7 +662,7 @@ This is covered in detail in [Section 3](#3-expense-items).
 **Trigger:** Approver attempts to approve their own expense claim they made as a claimant  
 **Precondition:** The approver has submitted an existing expense claim made by them and it has not been approved yet  
 **Postcondition:** The approver is declined the permission to approve their own claim  
-**User Stories Refrenced:** US08.09.01  
+**User Stories Referenced:** US08.09.01  
 **Tests Referenced:** ApprovalTests - Test 5.5  
 
     |    Basic Flow
@@ -650,10 +675,8 @@ This is covered in detail in [Section 3](#3-expense-items).
 ### 6. Expense Claims/ Offline
 #### 6.1 Add/Edit Expense Claims Offline
 
-When connected with the internet again, have the updated details pushed.
-
 **Participating Actors:** Claimant  
-**Goal:** Create and change expense claims while offlile. Push changes once connected to internet  
+**Goal:** Create and change expense claims while offline. Push changes once connected to internet  
 **Trigger:** When connectivity to the internet is available.  
 **Precondition:** User's device is not connected to the internet. Changes to expense claims are made.  
 **Postcondition:** Claimant's changes are successfully pushed after connecting to the internet  
@@ -664,4 +687,32 @@ When connected with the internet again, have the updated details pushed.
 ----|---------------------
 1   | Claimant adds or makes changes to expense claims while offline
 2   | Application saves changes locally
-3   | Application pushes changes once internet conenctivity is established
+3   | Application pushes changes once internet connectivity is established
+
+### 7. Geolocation
+#### 7.1 Set Geolocation
+
+**Participating Actors:** Claimant  
+**Goal:** Set a geolocation by specifying by a mobile device (GPS) or map.  
+**Trigger:** User   
+**Precondition:** User's device has GPS functionality and expense claims or items preexist.   
+**Postcondition:** Claimant's geolocation successfully attached to their expense claim or item.     
+**User Stories Referenced:** US10.01.01, US10.02.01  
+**Tests Referenced:** GeolocationTests - Test 7.1  
+
+    |    Basic Flow
+----|---------------------
+
+
+#### 7.2 View Attached Geolocations in a Map
+
+**Participating Actors:** Claimant  
+**Goal:** View an attached geolocation on a map.  
+**Trigger:** User   
+**Precondition:** User has expense claims or items with attached geolocations.
+**Postcondition:** Claimant successfully views attached geolocation on a map.      
+**User Stories Referenced:** US10.03.01  
+**Tests Referenced:** GeolocationTests - Test 7.2  
+
+    |    Basic Flow
+----|---------------------
