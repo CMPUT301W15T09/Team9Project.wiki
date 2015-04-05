@@ -14,3 +14,4 @@
 ## Project Part 5
 
 * [JDeodorant Refactoring](wiki/JDeodorant-Refactoring)
+* [GreenAdvisor Power Usage Estimation](wiki/GreenAdvisor-Power-Usage-Estimation)
