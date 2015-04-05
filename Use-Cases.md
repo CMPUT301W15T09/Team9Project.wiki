@@ -13,6 +13,7 @@
     - [1.4.4. Delete Tags](#144-delete-tags)
     - [1.4.5. Add Destinations](#145-add-destinations)
     - [1.4.6. Delete Destinations](#146-delete-destinations)
+    - [1.4.7. Attach Geolocation to destination](#147-attach-geolocation-to-destination)
   - [1.5. Delete an Expense Claim](#15-delete-an-expense-claim)
   - [1.6. Persist Expense Claim Data](#16-persist-expense-claim-data)
 - [2. Tags](#2-tags)
@@ -26,6 +27,7 @@
   - [3.2. List Expense Items](#32-list-expense-items)
   - [3.3. View Details for an Expense Item](#33-view-details-for-an-expense-item)
   - [3.4. Edit an Expense Item](#34-edit-an-expense-item)
+    - [3.4.1 Attach Geolocation to Expense Item](#341-attach-geolocation-to-expense-item)
   - [3.5. Delete an Expense Item](#35-delete-an-expense-item)
 - [4. Claim Statuses](#4-claim-statuses)
   - [4.1. Submit Claim](#41-submit-claim)
@@ -39,6 +41,8 @@
   - [5.6. Prevent Users from Approving their Own Expense Claims](#55-prevent-users-from-approving-their-own-expense-claims)
 - [6. Expense Claims/ Offline](#6-expense-claims-offline)
   - [6.1 Add/Edit Expense Claims Offline](#61-addedit-expense-claims-offline)
+- [7. Geolocation] (#7-geolocation)
+  - [7.1 View Attached Geolocations in a Map](#71-view-attached-geolocations-in-a-map)
 
 ### 1. Expense Claims
 #### 1.1. Create Expense Claim
@@ -68,7 +72,7 @@
 
 **Participating Actors:** Claimant  
 **Goal:** Claimant sees a list of expense claims ordered by starting date in ascending order, each of which shows the starting date of travel, destination(s) of travel, status, tags, total currency amounts, and colour coded claims based off the distance of the first destination geolocation to the home geolocation.
-**Trigger:** Claimant opens the application.  
+**Trigger:** Claimant opens the application.    
 **Precondition:** Claimant has added at least one expense claim.  
 **Postcondition:** List of expense claims is displayed.  
 **User Stories Referenced:** US02.01.01, US02.02.01, US02.03.01  
@@ -228,28 +232,41 @@ This is covered in detail in [Section 3](#3-expense-items).
 3  | Claimant taps on the delete button from the contextual action bar.
 4  | Destination is removed from the list.
 
-##### 1.4.7. Attach Geolocation
+##### 1.4.7. Attach Geolocation to destination
 
 **Participating Actors:** Claimant  
-**Goal:** Claimant attaches a geolocation to their expense claim by GPS or manually choosing from a map.  
-**Trigger:** Claimant taps "Attach Geolocation" button in the top right drop down menu. Then they choose either "Current location" (v.i.a GPS) or "Manually" (v.i.a map).  
-**Precondition:** None.  
-**Postcondition:** The chosen geolocation is attached to the expense claim.  
-**User Stories Referenced:** US01.07.01  
-**Tests Referenced:** ExpenseClaimTests - Test 1.4.7 
+**Goal:** Attach a geolocation on a destination by specifying by a mobile device (GPS) or map.  
+**Trigger:** User   
+**Precondition:** User's device has GPS functionality and a expense claim preexists.    
+**Postcondition:** Claimant's geolocation successfully attached to their destination.       
+**User Stories Referenced:** US01.07.01, US10.01.01, US10.02.01   
+**Tests Referenced:** GeolocationTests - Test 1.4.7  
 
-   |    Basic Flow      
----|---------------------
-1  | Claimant taps the "Attach Geolocation" button. 
-2  | Application asks "Current location" or "Manually"
-3.1| Claimant chooses "Current location". 
-4.1| Application takes current location by GPS.
-3.2| Claimant chooses "Manually".
-4.2| Application takes user to a map for them to choose a location.
-4.3| User chooses taps a location from the map.
-5  | Application shows the chosen location in decimal form and asks the user to accept or cancel.
-6  | Claimant taps on accept.
-7  | Geolocation is attached to the expense claim.
+    |    Basic Flow
+----|---------------------
+1   | User is adding a destination (see 1.4.5 use case)
+2   | System opens a toast dialog to add a destination. It also contains a map icon.
+3   | User taps the map icon
+4   | System opens up a dialog with 2 options: **Current location | Manually by maps**
+5.1 | User chooses Current location
+6.1 | System selects the user's current location v.i.a GPS
+5.2 | User chooses **Manually by maps**
+6.2 | System takes the user to Google Maps app
+7.2 | User uses maps to find the location they wish to attach to the destination and confirms their selection
+8.2 | System takes the user back to the expense tracker app
+9   | User confirms their destination and attaches it to the destination
+
+    |    Exceptions      
+----|---------------------
+5.2 | User selects Current location but does not have GPS functionality
+5.2 | System tells the user "GPS is unavailable. Select manually?"
+5.3a| User chooses **Yes**
+5.3b| User chooses **Cancel**
+5.4a| System takes user to Google Maps
+5.4b| System returns to the add destination dialog
+7   | User confirms their destination that does not have a geolocation set
+7.1 | System sends a toast saying "Geolocation must be set before adding"
+7.1 | User selects a geolocation and confirms their destination again
 
 #### 1.5. Delete an Expense Claim
 
@@ -494,6 +511,30 @@ This is covered in detail in [Section 3](#3-expense-items).
 3.1 | A visual message is displayed, informing the user that the file is too large and was not saved.
 3.2 | Application returns to the expense detail view without making changes.
 
+##### 3.4.1 Attach Geolocation to Expense Item
+
+**Participating Actors:** Claimant  
+**Goal:** Set a geolocation by specifying by a mobile device (GPS) or map.  
+**Trigger:** User   
+**Precondition:** User's device has GPS functionality, also that expense claims and items preexist.   
+**Postcondition:** Claimant's geolocation successfully attached to their expense item.     
+**User Stories Referenced:** US04.09.01,  US10.02.01  
+**Tests Referenced:** GeolocationTests - Test 3.6.1  
+
+    |    Basic Flow
+----|---------------------
+1   | User adds a new expense item or opens up an existing expense item. 
+2   | User opens up the top right drop down menu
+3   | User taps the **Attach Geolocation** button
+4   | System opens up a dialog with 2 options: **Current location | Manually by maps**
+5.1 | User chooses Current location
+6.1 | System selects the user's current location v.i.a GPS
+5.2 | User chooses **Manually by maps**
+6.2 | System takes the user to Google Maps app
+7.2 | User uses maps to find the location they wish to attach to the expense item and confirms their selection
+8.2 | System takes the user back to the expense tracker app
+9   | User confirms their destination and attaches it to the expense item
+
 #### 3.5. Delete an Expense Item
 
 **Participating Actors:** Claimant  
@@ -690,29 +731,22 @@ This is covered in detail in [Section 3](#3-expense-items).
 3   | Application pushes changes once internet connectivity is established
 
 ### 7. Geolocation
-#### 7.1 Set Geolocation
-
-**Participating Actors:** Claimant  
-**Goal:** Set a geolocation by specifying by a mobile device (GPS) or map.  
-**Trigger:** User   
-**Precondition:** User's device has GPS functionality and expense claims or items preexist.   
-**Postcondition:** Claimant's geolocation successfully attached to their expense claim or item.     
-**User Stories Referenced:** US10.01.01, US10.02.01  
-**Tests Referenced:** GeolocationTests - Test 7.1  
-
-    |    Basic Flow
-----|---------------------
-
-
-#### 7.2 View Attached Geolocations in a Map
+#### 7.1. View Attached Geolocations in a Map
 
 **Participating Actors:** Claimant  
 **Goal:** View an attached geolocation on a map.  
 **Trigger:** User   
-**Precondition:** User has expense claims or items with attached geolocations.
+**Precondition:** User has destinations or expense items with attached geolocations.
 **Postcondition:** Claimant successfully views attached geolocation on a map.      
 **User Stories Referenced:** US10.03.01  
-**Tests Referenced:** GeolocationTests - Test 7.2  
+**Tests Referenced:** GeolocationTests - Test 7.1  
 
     |    Basic Flow
 ----|---------------------
+1   | User selects a destination or expense item they want to view the geolocation of
+2   | User taps the map icon (only available if an attached geolocation exists)
+3   | System opens up Google Maps app
+4   | System centers the map on a pin of the geolocaiton the user choose to view
+5   | User returns to the expense tracker app by tapping the **back** button on their phone
+6   | System takes the user back to the expense tracker app
+
