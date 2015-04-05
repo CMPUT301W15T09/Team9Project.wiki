@@ -585,14 +585,14 @@ This is covered in detail in [Section 3](#3-expense-items).
 **Goal:** View the details returned by the approver from a submitted claim.  
 **Trigger:** Claimant taps on an expense claim from the expense claims list.  
 **Precondition:** Claim has been returned from submission and the approver has added comments.    
-**Postcondition:** The details view of claim is shown with completed fields for approver name and any comments by the approver  
+**Postcondition:** The details view of claim is shown with completed fields for approver name and any comments by the approver ordered by most recent first  
 **User Stories Referenced:** US07.05.01, US01.03.01  
 **Tests Referenced:** ClaimStatusTests - Test 4.2  
 
    |    Basic Flow      
 ---|---------------------
 1  | Claimant taps on an expense claim from the expense claims list.
-2  | Claim details screen is displayed with approver name and comments.
+2  | Claim details screen is displayed with approver name and comments ordered by most recent first.
 
     |    Exceptions
 ----|---------------------
