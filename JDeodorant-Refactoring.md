@@ -16,6 +16,8 @@ This refactoring was implemented because there were clearly two distinct tasks t
 
 This refactoring was implemented because most of the data that this method relied on was inside `ElasticSearchDocumentID`. Therefore, it made sense to make this a method inside `ElasticSearchDocumentID` instead of `ElasticSearchAPIClient` and just pass the one parameter (`baseURL`) that was necessary from `ElasticSearchAPIClient`.
 
+**[Commit (d8967d15d50ec817524374627b2776bc2832a221)](https://github.com/CMPUT301W15T09/Team9Project/commit/d8967d15d50ec817524374627b2776bc2832a221)**
+
 ## Not Done
 
 ### Replace Type Code With State/Strategy
@@ -24,8 +26,6 @@ This refactoring was implemented because most of the data that this method relie
 ![Replace Type Code](https://raw.githubusercontent.com/CMPUT301W15T09/Team9Project/master/doc/jdeodorant/not-done1.png)
 
 This refactoring was not implemented because the code that the `switch` statement was conditionalizing was relevant to a particular piece of UI in the `ExpenseClaimDetailActivity` and nothing else. It would not have made sense to change this `enum` into an object and implement getters for the `openDialog` title inside the specialized subclasses because that information is not useful outside of this particular context. If the code being conditionalized was of general use throughout the application, it would have made sense to convert this `enum` into an abstract class and specialized subclasses in order to adopt a more object-oriented design pattern.
-
-**[Commit (d8967d15d50ec817524374627b2776bc2832a221)](https://github.com/CMPUT301W15T09/Team9Project/commit/d8967d15d50ec817524374627b2776bc2832a221)**
 
 ### Extract Class (God Class)
 **`NetworkStateListener.getNetworkState()`**
