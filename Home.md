@@ -10,3 +10,7 @@
 
 * [UML](wiki/UML)
 * [Release Planning](wiki/Release-Planning)
+
+## Project Part 5
+
+* [JDeodorant Refactoring](wiki/JDeodorant-Refactoring)
