@@ -6,4 +6,4 @@
 * **[OkHttp](http://square.github.io/okhttp/) 2.3.0** - HTTP library with a clean & flexible API and built-in support for HTTP/2, SPDY, silent retry, and asynchronous execution.
 	* **[Okio](https://github.com/square/okio) 1.3.0** - Dependency of OkHttp.
 	* **[MockWebServer](https://github.com/square/okhttp/tree/master/mockwebserver) 2.3.0** - Used for unit testing HTTP requests.
-
+* **[Google Play Services Library](https://developer.android.com/google/play-services/index.html) 7.0** - Used for Google Maps API v2.
