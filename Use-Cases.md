@@ -27,7 +27,7 @@
   - [3.2. List Expense Items](#32-list-expense-items)
   - [3.3. View Details for an Expense Item](#33-view-details-for-an-expense-item)
   - [3.4. Edit an Expense Item](#34-edit-an-expense-item)
-    - [3.4.1 Attach Geolocation to Expense Item](#341-attach-geolocation-to-expense-item)
+    - [3.4.1 Optionally Attach Geolocation to Expense Item](#341-optionally-attach-geolocation-to-expense-item)
   - [3.5. Delete an Expense Item](#35-delete-an-expense-item)
 - [4. Claim Statuses](#4-claim-statuses)
   - [4.1. Submit Claim](#41-submit-claim)
@@ -36,7 +36,7 @@
   - [5.1. List All Submitted Expense Claims](#51-list-all-submitted-expense-claims)
   - [5.2. Sort the Viewing Order of Expense Claims](#52-sort-the-viewing-order-of-expense-claims)
   - [5.3. View Receipt on an Expense Item] (#53-view-receipt-on-an-expense-item)  
-  - [5.4. Edit Comments of Expense Claims](#54-edit-comments-of-expense-claims)  
+  - [5.4. Add Comments to an Expense Claims](#54-Add-comments-to-an-expense-claims)  
   - [5.5. Approve or Return an Expense Claim](#54-approve-or-return-an-expense-claim)
   - [5.6. Prevent Users from Approving their Own Expense Claims](#55-prevent-users-from-approving-their-own-expense-claims)
 - [6. Expense Claims/ Offline](#6-expense-claims-offline)
@@ -95,7 +95,7 @@
 #### 1.3. View Details for an Expense Claim
 
 **Participating Actors:** Claimant  
-**Goal:** Claimant sees detailed and complete information for an expense claim. This includes starting and ending dates of travel, destination(s) of travel, status, tags, a listing of expense items, total currency amounts, and comments from an approver if the claim was approved or returned.  
+**Goal:** Claimant sees detailed and complete information for an expense claim. This includes starting and ending dates of travel, destination(s) of travel, status, tags, a listing of expense items, total currency amounts, and comments from approvers if the claim was approved or returned.  
 **Trigger:** Claimant taps on an expense claim from the expense claims list.  
 **Precondition:** None.  
 **Postcondition:** Detailed information for the expense claim is displayed.  
@@ -248,26 +248,15 @@ This is covered in detail in [Section 3](#3-expense-items).
 1   | User is adding a destination (see 1.4.5 use case)
 2   | System opens a toast dialog to add a destination. It also contains a geolocation button.
 3   | User taps the **geolocation button**
-4   | System opens up a Google Maps
-5.1 | User chooses Current location
-6.1 | System selects the user's current location v.i.a GPS
-5.2 | User chooses **Manually by maps**
-6.2 | System takes the user to Google Maps app
-7.2 | User uses maps to find the location they wish to attach to the destination and confirms their selection
-8.2 | System takes the user back to the expense tracker app
-9   | User confirms their destination and attaches it to the destination
+4   | System takes the user to Google Maps
+5   | User uses maps to find the location they wish to attach to the destination and confirms their selection
+6   | System takes the user back to the expense tracker app
+7   | User confirms their destination and attaches it to the destination
 
     |    Exceptions      
 ----|---------------------
-5.2 | User selects Current location but does not have GPS functionality
-5.2 | System tells the user "GPS is unavailable. Select manually?"
-5.3a| User chooses **Yes**
-5.3b| User chooses **Cancel**
-5.4a| System takes user to Google Maps
-5.4b| System returns to the add destination dialog
-7   | User confirms their destination that does not have a geolocation set
-7.1 | System sends a toast saying "Geolocation must be set before adding"
-7.1 | User selects a geolocation and confirms their destination again
+4   | User has no internet connection
+5   | System uses the device's GPS instead and gets the user's current location
 
 #### 1.5. Delete an Expense Claim
 
@@ -491,7 +480,7 @@ This is covered in detail in [Section 3](#3-expense-items).
 * Changing the date incurred
 * Changing the amount spent and unit of currency
 * Add/Edit/Delete any attached photographic receipt
-* Attach a Geolocation by GPS or map
+* Change the attached a Geolocation by GPS or map
 
 **Trigger:** Claimant taps on an expense item from the expense items list in the expense claim detail screen.  
 **Precondition:** Claim is editable (i.e. the claim is in progress or has been returned) and the expense item exists.  
@@ -512,12 +501,12 @@ This is covered in detail in [Section 3](#3-expense-items).
 3.1 | A visual message is displayed, informing the user that the file is too large and was not saved.
 3.2 | Application returns to the expense detail view without making changes.
 
-##### 3.4.1 Attach Geolocation to Expense Item
+##### 3.4.1 Optionally Attach Geolocation to Expense Item
 
 **Participating Actors:** Claimant  
 **Goal:** Set a geolocation by specifying by a mobile device (GPS) or map.  
 **Trigger:** User   
-**Precondition:** User's device has GPS functionality, also that expense claims and items preexist.   
+**Precondition:** User's device has GPS functionality, also that expense claims and their respective expense items preexist.   
 **Postcondition:** Claimant's geolocation successfully attached to their expense item.     
 **User Stories Referenced:** US04.09.01,  US10.02.01  
 **Tests Referenced:** GeolocationTests - Test 3.6.1  
@@ -525,16 +514,16 @@ This is covered in detail in [Section 3](#3-expense-items).
     |    Basic Flow
 ----|---------------------
 1   | User adds a new expense item or opens up an existing expense item. 
-2   | User opens up the top right drop down menu
-3   | User taps the **Attach Geolocation** button
-4   | System opens up a dialog with 2 options: **Current location | Manually by maps**
-5.1 | User chooses Current location
-6.1 | System selects the user's current location v.i.a GPS
-5.2 | User chooses **Manually by maps**
-6.2 | System takes the user to Google Maps app
-7.2 | User uses maps to find the location they wish to attach to the expense item and confirms their selection
-8.2 | System takes the user back to the expense tracker app
-9   | User confirms their destination and attaches it to the expense item
+2   | User taps the **Attach Geolocation** button
+3   | System takes the user to Google Maps app
+4   | User uses maps to find the location they wish to attach to the expense item and confirms their selection
+5   | System takes the user back to the expense tracker app
+6   | User confirms their destination and it is attached to the expense item
+
+    |    Exceptions      
+----|---------------------
+3   | User has no internet connection
+4   | System uses the device's GPS instead and gets the user's current location
 
 #### 3.5. Delete an Expense Item
 
@@ -665,13 +654,13 @@ This is covered in detail in [Section 3](#3-expense-items).
 2  | Approver long-presses the receipt image and selects "view receipt" from the contextual pop-up menu.   
 3  | A large view of the receipt is displayed on screen for close viewing.   
 
-#### 5.4. Edit Comments of Expense Claims   
+#### 5.4. Add Comments to an Expense Claims   
 
 **Participating Actors:** Approver   
-**Goal:** Comments can be made to a submitted expense claim by an approver.   
-**Trigger:** Approver taps in the comment field of the expense claim.    
+**Goal:** Comments added to a submitted expense claim by an approver is added to a list of existing expense claims.   
+**Trigger:** Approver taps in the **Add Comment** button in the top right drop-down menu of the expense claim.    
 **Precondition:** The expense claim is marked as "submitted."   
-**Postcondition:** Approver comments are successfully attached to the expense claim.   
+**Postcondition:** Approver's comment is successfully added to the list of comments and attached to the expense claim.   
 **User Stories Referenced:** US08.06.01    
 **Tests Referenced:** ApprovalTests - Test 5.3.1   
 
@@ -679,13 +668,16 @@ This is covered in detail in [Section 3](#3-expense-items).
 ---|---------------------   
 1  | Approver selects an expense claim from the list.   
 2  | Application opens up the expense claim and its details.   
-3  | Approver taps in the comment field at the bottom of the screen and adds or edits their comment.   
+3  | Approver opens the top right drop down menu and taps **Add Comment**
+4  | System takes the user to a new layout 
+5  | Approver writes their comment, chooses the status of the expense claim and taps the accept button
+6  | System successfully adds the comment to the list of comments  
 
 #### 5.5. Approve or Return an Expense Claim   
 
 **Participating Actors:** Approver  
 **Goal:** Change the submitted expense claim status to either approved or returned. Afterwards, the approver's name is signed to the expense claim automatically.           
-**Trigger:** Approver taps the "Approve" or "Return" buttons in the detail screen for the expense claim.  
+**Trigger:** Approver chooses "Approve" or "Return" from the spinner when they are adding a comment to an expense item.    
 **Precondition:** The expense claim is valid and not already approved.  
 **Postcondition:** The status of the expense claim changes from submitted to approved or returned. The approver's name is signed to the expense claim.  
 **User Stories Referenced:** US08.07.01, US08.08.01, US07.03.01, US07.04.01   
@@ -694,8 +686,10 @@ This is covered in detail in [Section 3](#3-expense-items).
     |    Basic Flow
 ----|---------------------
 1   | Approver selects an expense claim from the list to open the detail screen.
-2   | Approver taps the "Approve" or "Return" button to approve or return the claim.
-3   | System changes the status of the expense claim based on the option selected and signs the current approver's name to the expense claim.
+2   | Approver opens the top right drop down menu and taps **Add Comment** button.
+3   | Approver taps spinner and chooses "Approve" or "Return" to approve or return the claim.
+4   | Approver adds their comment
+5   | System changes the status of the expense claim based on the option selected and signs the current approver's name to the comment and expense claim.
 
 #### 5.6. Prevent Users from Approving their Own Expense Claims
    
@@ -745,7 +739,7 @@ This is covered in detail in [Section 3](#3-expense-items).
     |    Basic Flow
 ----|---------------------
 1   | User selects a destination or expense item they want to view the geolocation of
-2   | User taps the **geolocation** button(only available if an attached geolocation exists)
+2   | User taps the **geolocation** button
 3   | System opens up Google Maps app
 4   | System centers the map on a pin of the geolocaiton the user choose to view
 5   | User returns to the expense tracker app by tapping the **back** button on their phone
@@ -778,3 +772,5 @@ This is covered in detail in [Section 3](#3-expense-items).
 4   | User taps the **geolocation** button
 5   | User selects a new home geolocation
 6   | System replaces the old home geolocation with the new home geolocation
+4.1 | User has no internet connection
+5.1 | System uses the device's GPS instead and gets the user's current location
