@@ -246,9 +246,9 @@ This is covered in detail in [Section 3](#3-expense-items).
     |    Basic Flow
 ----|---------------------
 1   | User is adding a destination (see 1.4.5 use case)
-2   | System opens a toast dialog to add a destination. It also contains a map icon.
-3   | User taps the map icon
-4   | System opens up a dialog with 2 options: **Current location | Manually by maps**
+2   | System opens a toast dialog to add a destination. It also contains a geolocation button.
+3   | User taps the **geolocation button**
+4   | System opens up a Google Maps
 5.1 | User chooses Current location
 6.1 | System selects the user's current location v.i.a GPS
 5.2 | User chooses **Manually by maps**
@@ -745,7 +745,7 @@ This is covered in detail in [Section 3](#3-expense-items).
     |    Basic Flow
 ----|---------------------
 1   | User selects a destination or expense item they want to view the geolocation of
-2   | User taps the map icon (only available if an attached geolocation exists)
+2   | User taps the **geolocation** button(only available if an attached geolocation exists)
 3   | System opens up Google Maps app
 4   | System centers the map on a pin of the geolocaiton the user choose to view
 5   | User returns to the expense tracker app by tapping the **back** button on their phone
@@ -755,7 +755,7 @@ This is covered in detail in [Section 3](#3-expense-items).
 
 **Participating Actors:** Claimant  
 **Goal:** Attach a home geolocation to the current claimant.  
-**Trigger:** Claimant taps the **set home geolocation** button     
+**Trigger:** Claimant opens the application for the first time       
 **Precondition:** Claimant's device has GPS functionality or Google Maps.  
 **Postcondition:** Claimant attaches a home geolocation to them self.      
 **User Stories Referenced:** US10.01.01   
@@ -763,18 +763,18 @@ This is covered in detail in [Section 3](#3-expense-items).
 
     |    Basic Flow
 ----|---------------------
-1   | Claimant opens the drop down menu and taps **set home geolocation**
-2   | System prompts the user to choose between GPS or Google Maps services
-3.1 | Claimant chooses GPS
-4.1 | System selects the current geolocation the claimant is at
-5.1 | Claimant confirms the selection
-3.2 | Claimant chooses Google Maps
-4.2 | System takes the user to the Google maps app
-5.2 | User selects a location from Google Maps and confirms the selection
+1   | Claimant opens application for the first time
+2   | System prompts the claimant for a username and a home geolocation
+3   | Claimant taps the **home geolocation** button
+4   | System opens Google Maps services
+5   | Claimant chooses the desired geolocation and confirms their selection
 6   | Geolocation is attached to the claimant as a home geolocaiton
 
     |    Exceptions      
 ----|---------------------
 1   | A home geolocation already exists
+2   | User opens the top right drop down menu and opens **User settings**
+3   | System takes the user to **User settings**
+4   | User taps the **geolocation** button
 5   | User selects a new home geolocation
 6   | System replaces the old home geolocation with the new home geolocation
