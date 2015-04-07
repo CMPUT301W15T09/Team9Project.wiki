@@ -763,9 +763,18 @@ This is covered in detail in [Section 3](#3-expense-items).
 
     |    Basic Flow
 ----|---------------------
+1   | Claimant opens the drop down menu and taps **set home geolocation**
+2   | System prompts the user to choose between GPS or Google Maps services
+3.1 | Claimant chooses GPS
+4.1 | System selects the current geolocation the claimant is at
+5.1 | Claimant confirms the selection
+3.2 | Claimant chooses Google Maps
+4.2 | System takes the user to the Google maps app
+5.2 | User selects a location from Google Maps and confirms the selection
+6   | Geolocation is attached to the claimant as a home geolocaiton
 
     |    Exceptions      
 ----|---------------------
-   | A home geolocation already exists
-   | User selects a new home geolocation
-   | System replaces the old home geolocation with the new home geolocation
+1   | A home geolocation already exists
+5   | User selects a new home geolocation
+6   | System replaces the old home geolocation with the new home geolocation
