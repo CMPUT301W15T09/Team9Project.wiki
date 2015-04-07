@@ -13,6 +13,7 @@
 
 ## Project Part 5
 
+* [Release Planning](wiki/Release-Planning)
 * [JDeodorant Refactoring](wiki/JDeodorant-Refactoring)
 * [GreenAdvisor Power Use Estimation](wiki/GreenAdvisor-Power-Use-Estimation)
 * [Reuse Statement](wiki/Reuse-Statement)
