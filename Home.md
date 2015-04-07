@@ -9,7 +9,6 @@
 ## Project Part 3
 
 * [UML](wiki/UML)
-* [Release Planning](wiki/Release-Planning)
 
 ## Project Part 5
 
