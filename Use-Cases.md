@@ -43,6 +43,7 @@
   - [6.1 Add/Edit Expense Claims Offline](#61-addedit-expense-claims-offline)
 - [7. Geolocation] (#7-geolocation)
   - [7.1 View Attached Geolocations in a Map](#71-view-attached-geolocations-in-a-map)
+  - [7.2 Set a Home Geolocation for the User](#72-set-a-home-geolocation-for-the-user)
 
 ### 1. Expense Claims
 #### 1.1. Create Expense Claim
@@ -239,7 +240,7 @@ This is covered in detail in [Section 3](#3-expense-items).
 **Trigger:** User   
 **Precondition:** User's device has GPS functionality and a expense claim preexists.    
 **Postcondition:** Claimant's geolocation successfully attached to their destination.       
-**User Stories Referenced:** US01.07.01, US10.01.01, US10.02.01   
+**User Stories Referenced:** US01.07.01, US10.02.01   
 **Tests Referenced:** GeolocationTests - Test 1.4.7  
 
     |    Basic Flow
@@ -750,3 +751,21 @@ This is covered in detail in [Section 3](#3-expense-items).
 5   | User returns to the expense tracker app by tapping the **back** button on their phone
 6   | System takes the user back to the expense tracker app
 
+#### 7.2. Set a Home Geolocation for the User
+
+**Participating Actors:** Claimant  
+**Goal:** Attach a home geolocation to the current claimant.  
+**Trigger:** Claimant taps the **set home geolocation** button     
+**Precondition:** Claimant's device has GPS functionality or Google Maps.  
+**Postcondition:** Claimant attaches a home geolocation to them self.      
+**User Stories Referenced:** US10.01.01   
+**Tests Referenced:** GeolocationTests - Test 7.2  
+
+    |    Basic Flow
+----|---------------------
+
+    |    Exceptions      
+----|---------------------
+   | A home geolocation already exists
+   | User selects a new home geolocation
+   | System replaces the old home geolocation with the new home geolocation
